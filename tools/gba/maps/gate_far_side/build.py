@@ -195,6 +195,12 @@ def column(e, ts, words, border, tree, art):
         col[:(gy + 1) * 16] = src[:(gy + 1) * 16]
         col[(gy + 7) * 16:] = src[(gy + 7) * 16:]
         items = []
+        # the row of trees under the gate runs on past the far stairs: its tips, from the same column
+        tip = ts.entries(int(words[gy + 6, e['like']]) & 1023)[4:]
+        for q in range(4):
+            rgb, op = ts.quad(tip[q])
+            sl = np.s_[(gy + 6) * 16 + (q // 2) * 8:(gy + 6) * 16 + (q // 2) * 8 + 8, (q % 2) * 8:(q % 2) * 8 + 8]
+            e.setdefault('_tip', []).append((sl, rgb, op))
     if e['cut']:
         items.append((gy * 16 + 104, 'gate', X0, gy * 16))
     for _, kind, x, y in sorted(items):
@@ -205,6 +211,8 @@ def column(e, ts, words, border, tree, art):
         p = part[ys.start - y:ys.stop - y]
         m = p[..., 3] > 0
         col[ys][m] = p[..., :3][m]
+    for sl, rgb, op in e.pop('_tip', []):
+        col[sl][op] = rgb[op]
     return col, (r0, r1), lawn, sorted(set(trees))
 
 def solve_cell(ts, target, lawn_mid, cache):

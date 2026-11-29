@@ -40,3 +40,10 @@ showing it: capture the screen with the player on the stair cell.
 - Nothing inside the map changes. `tools/gba/maps/gate_far_side/build.py ENGINE` builds the column as a
   solid strip map joined as a connection, from tiles the tileset already has. Add the map's gate to its
   `EDGES` list. Done for Route 31, Route 36 and both Violet gates.
+
+## Checks before showing any gate (owner review, 2026-11-29)
+
+- Both sides of every gate follow this rule, the route side as well as the town side. Route 31's own gate
+  had no row under it until 2026-11-29 (`tools/gba/maps/gate_far_side/route31_under_row.py`).
+- Capture the player standing on each stair cell. The player must be drawn on top of the stairs: stair
+  cells use the covered layer type, never normal.
