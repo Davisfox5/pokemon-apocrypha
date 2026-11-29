@@ -3,7 +3,7 @@
     python3 tools/gba/maps/fuchsia_city/compose.py ENGINE_CHECKOUT
 
 Follows the approved plan (gba/maps/plans/KantoFuchsiaCity.md) and the owner's answers of 2026-11-23:
-plain HGSS Fuchsia, no story changes yet. The Mart is HGSS's own model (owner, 2026-11-29).
+plain HGSS Fuchsia, no story changes yet. The Mart is the owner-locked shared Mart M01 (owner, 2026-11-29).
 
     lawn         FireRed's grass (general_frlg 0x001, tufts 0x008/0x009)
     pen lawn     FireRed's pale lawn and its own edge pieces (general_frlg 0x0BD-0x0CF), on the cells HGSS
@@ -15,7 +15,7 @@ plain HGSS Fuchsia, no story changes yet. The Mart is HGSS's own model (owner, 2
                  ledger (elements.py); nothing is copied from an HGSS render
     trees        Cherrygrove's tree (clear background) on every root in trees.json
     flowers      FireRed's flower (0x004), red and white, on HGSS's flower cells
-    buildings    each HGSS model's sprite (sprites.py), the owner-locked C06 Center; top layer
+    buildings    each HGSS model's sprite (sprites.py), the owner-locked C06 Center and M01 Mart; top layer
     signs        HGSS's sign models; top layer
 
 Writes source/compose/compose.npz (bottom RGB, top RGBA) and evidence/compose.png, compare.png.
@@ -102,6 +102,10 @@ def ground(engine):
         for x in range(1, W - 1):
             if g[y][x] == 's' and int(road[y - 1, x]) + int(road[y + 1, x]) + int(road[y, x - 1]) + int(road[y, x + 1]) >= 3:
                 road[y, x] = True
+    for y in range(1, H - 1):                            # a one-cell spur of road (the strip HGSS shows beside the Gym)
+        for x in range(1, W - 1):                        # is lawn here: one cell cannot carry the road's border
+            if road[y, x] and int(road[y - 1, x]) + int(road[y + 1, x]) + int(road[y, x - 1]) + int(road[y, x + 1]) == 1:
+                print('road spur drawn as lawn:', (x, y)); road[y, x] = False
     solid = np.array([[c in 'HDCX' for c in r] for r in g])
     # a building cell hides the ground's edge only where its art really covers the cell; where a footprint
     # cell shows lawn (beside a sprite, between two of them), the road and the pen lawn keep their border
@@ -139,7 +143,9 @@ def ground(engine):
                 c = tuple(img[yy, xx].tolist())
                 cl[yy, xx] = 0 if c in dirt and c not in gr else 1 if c in gr else 2
         cls[k] = cl
-    rin = lambda x, y: (not (0 <= x < W and 0 <= y < H)) or bool(road[y, x] or solid[y, x])
+    # the road keeps its border along every building front, as FireRed's towns do; it runs in only under
+    # the hall's steps and the gatehouse's
+    rin = lambda x, y: (not (0 <= x < W and 0 <= y < H)) or bool(road[y, x] or (solid[y, x] and (g[y][x] == 'C' or x >= 57)))
     for y in range(H):
         for x in range(W):
             if not road[y, x]:
@@ -206,6 +212,10 @@ def put(dst, img, X, Y, depth=None, foot=0):
     if depth is not None:
         depth[y0:y1, x0:x1][m] = foot
 
+# The shared Mart is 7 cells wide; with its door on HGSS's (13, 32) its east end would stand on the road
+# (17, 30-32), so it stands one cell west: door (12, 32), the road's (12, 33) before it.
+MART_ORIGIN = (10, 27)
+
 MIRRORED = ('hall', 'gym', 'route15_gate', 'house_pink')
 
 # name, sprite, left edge (px), the row its foot stands on
@@ -226,11 +236,13 @@ def places(engine):
             return (name, np.concatenate([np.zeros((pad, img.shape[1], 4), np.uint8), img], 0), X, int(round(z1)) - 1 if row is None else row)
         X = int(round((x0 + x1) * 8 - img.shape[1] / 2)) + dx
         return (name if nth == 0 else f'{name}_{nth}', img, X, int(round(z1)) - 1 if row is None else row)
-    out = [centred('mart', 39), centred('hall', 295), centred('gym', 300), centred('house_red', 297), centred('house_pink', 298, 0),
+    out = [centred('hall', 295), centred('gym', 300), centred('house_red', 297), centred('house_pink', 298, 0),
            centred('house_pink', 298, 1), centred('warden_house', 299), centred('route15_gate', 247, row=40),    # its steps on the gate mouths (57, 38-39)
            centred('city_sign', 29), centred('notice_board', 31), centred('gym_sign', 33), centred('house_sign', 30)]
     c06 = np.array(Image.open(ROOT / 'gba/art/johto-center/source/building.png').convert('RGBA'))
     out.append(('pokemon_center', c06, 23 * 16, 55))          # 5x5, door tile (2, 4) on HGSS's Center door (25, 55)
+    m01 = np.array(Image.open(ROOT / 'gba/art/johto-mart/source/building.png').convert('RGBA'))
+    out.append(('mart', m01, MART_ORIGIN[0] * 16, MART_ORIGIN[1] + 5))   # 7x6, its door tile (2, 5)
     return out
 
 def compose(engine):

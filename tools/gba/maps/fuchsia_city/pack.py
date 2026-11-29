@@ -14,7 +14,7 @@ evidence/pack.json reports how many pixels kept their exact 5-bit colour.
 
 Traversal: HGSS's permissions (trace/traversal.json) in Gen 3 terms. Open ground elevation 3; ponds
 MB_POND_WATER at elevation 1; ledges MB_JUMP_WEST/EAST/SOUTH; every door and gate mouth solid until its
-interior exists. The Mart is HGSS's model on HGSS's cells.
+interior exists. The Mart is the shared M01 (7x6) at compose.MART_ORIGIN, door (12, 32).
 """
 from __future__ import annotations
 import json, re, struct, sys
@@ -153,6 +153,10 @@ def traversal(engine):
                 pass                                        # solid
             elif foot[(x, y)] == 'walk' or c in 'gldfuca':               # the cut tree and the Apricorn tree are objects; their cells are open, as in HGSS
                 col[y, x], elev[y, x] = 0, 3
+    mx, my = Cm.MART_ORIGIN                                 # the shared Mart: roof row open behind it, five wall rows solid
+    for y in range(my + 1, my + 6):
+        for x in range(mx, mx + 7):
+            col[y, x], elev[y, x], beh[y, x] = 1, 0, 0
     return beh, col, elev
 
 def main(engine):

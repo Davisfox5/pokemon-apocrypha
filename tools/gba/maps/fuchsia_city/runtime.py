@@ -29,7 +29,7 @@ WALK = ([(DOWN, 'S')] * 22 + [(LEFT, 'W')] * 28 + [(RIGHT, 'E')] * 28 + [(UP, 'N
 WALK_START = (30, 20)
 BLOCKS = [  # (x, y, key, tag): the player stands at x, y and must not move
     (30, 20, UP, 'hall-door-solid'), (25, 56, UP, 'center-door-solid'), (11, 56, UP, 'gym-door-solid'),
-    (16, 56, UP, 'house-door-solid'), (38, 52, UP, 'warden-door-solid'), (13, 33, UP, 'mart-door-solid'),
+    (16, 56, UP, 'house-door-solid'), (38, 52, UP, 'warden-door-solid'), (12, 33, UP, 'mart-door-solid'),
     (56, 39, RIGHT, 'route15-gate-solid'), (19, 60, DOWN, 'route19-gate-solid'), (15, 27, UP, 'pen-blocks'),
     (36, 40, DOWN, 'pond-fence-blocks'),
 ]

@@ -86,8 +86,9 @@ Sources as built, where they differ from the table (each still one source per li
   lines of the table below marked FRLG give each one's pieces.
 - Road: `sek_fe03`, the west half of the texture (32 px period across, 64 down).
 - Hall, Gym, Route 15 gatehouse and the pink house are drawn as their west half mirrored (symmetric models).
-- Mart: HGSS's own model (models 39 + 15) on HGSS's cells, as the table says. The owner asked for it on 2026-11-29
-  in place of FireRed's Mart.
+- Mart: the owner-locked shared Mart M01 (`gba/art/johto-mart/source/building.png`, 7x6), asked for by the owner on
+  2026-11-29. It stands on x 10-16 rows 27-32 with its door on (12, 32), one cell west of HGSS's door, so that its
+  east end clears the road at x 17. Roof row 27 is open behind it; rows 28-32 are solid.
 
 ### Story brief (change plot step 1)
 
@@ -182,8 +183,8 @@ hidden Nugget, the cut tree and Apricorn objects' scripts.
 ## G4 Gate
 
 `evidence/gate/KantoFuchsiaCity.gate.json`: build, glitch, budget, seams, warps, walk, porymap all pass.
-Budget: 761 of 1,024 tiles, 414 metatiles, 13 palettes; 93.2% of pixels keep their exact 5-bit colour
-(`evidence/pack.json`); the C06 Center is exact. Walk: 108 cells in `adapt_walk`, each kind explained in the
+Budget: 777 of 1,024 tiles, 421 metatiles, 13 palettes; 93.2% of pixels keep their exact 5-bit colour
+(`evidence/pack.json`); the C06 Center is exact. Walk: 123 cells in `adapt_walk`, each kind explained in the
 gate file's notes.
 
 ## G5 Self-review
@@ -222,3 +223,6 @@ cut tree and Apricorn tree are not placed (objects, out of this pass).
   up a row so its steps stand on the gate mouths (57, 38-39) where the road meets it; road and pen-lawn borders
   now follow what is really drawn (a building cell hides a border only where its art covers the cell, the south
   road end at (19-20, 60) is closed, signs standing in the road stand on road); the Mart is HGSS's model.
+- 2026-11-29, second note: "Road is better." Two fixes: the road keeps its border along every building front
+  (it runs in only under the hall's and the gatehouse's steps), and the one-cell road spur at (7, 55) beside the
+  Gym is drawn as lawn; the Mart is the shared M01, not HGSS's model.
