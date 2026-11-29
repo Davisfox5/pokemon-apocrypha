@@ -76,6 +76,9 @@ int main(int argc,char**argv){
  step(LEFT);frames(240,0);at(ROUTE36_NUM,75,20,"west-gate-to-route-36");shot("route-36-from-gate");
  step(RIGHT);frames(240,0);at(WEST_NUM,1,5,"route-36-to-west-gate");
  for(int i=0;i<10;i++)step(RIGHT);step(RIGHT);frames(240,0);at(VIOLET_NUM,6,29,"west-gate-to-violet");
+ // on each gate's stair cell the screen shows one column past the map's edge: the gate's far end, no border trees
+ go(VIOLET,6,29);at(VIOLET_NUM,6,29,"west-gate-stair");shot("west-gate-stair");
+ go(VIOLET,73,57);at(VIOLET_NUM,73,57,"east-gate-stair");shot("east-gate-stair");
  // the house by the east gate: the paving reaches its door step, the door opens onto its interior
  go(VIOLET,70,44);step(UP);at(VIOLET_NUM,70,43,"house-door-step");shot("house-door");
  door(70,42,"House6");
