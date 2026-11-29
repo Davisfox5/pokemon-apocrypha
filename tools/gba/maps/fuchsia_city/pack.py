@@ -14,8 +14,7 @@ evidence/pack.json reports how many pixels kept their exact 5-bit colour.
 
 Traversal: HGSS's permissions (trace/traversal.json) in Gen 3 terms. Open ground elevation 3; ponds
 MB_POND_WATER at elevation 1; ledges MB_JUMP_WEST/EAST/SOUTH; every door and gate mouth solid until its
-interior exists. The Mart is FireRed's 4x4 with its door on HGSS's (13, 32), so it stands on x 11-14
-(HGSS: x 12-15, plus the roof's back row); those cells are the gate file's adapt_walk.
+interior exists. The Mart is HGSS's model on HGSS's cells.
 """
 from __future__ import annotations
 import json, re, struct, sys
@@ -34,7 +33,6 @@ ART = ROOT / 'gba/art/kanto-fuchsia'
 SRC, EV = ART / 'source', ART / 'evidence'
 PRIMARY, SECONDARY, LAYOUT = 'kanto_fuchsia', 'fuchsia_city_kanto', 'KantoFuchsiaCity'
 NBANKS, NCOL = 13, 15
-MART = (11, 14, 29, 32)
 
 def behaviors(engine):
     names = re.findall(r'^\s+(MB_[A-Z0-9_]+),', (engine / 'include/constants/metatile_behaviors.h').read_text(), re.M)
@@ -155,12 +153,6 @@ def traversal(engine):
                 pass                                        # solid
             elif foot[(x, y)] == 'walk' or c in 'gldfuca':               # the cut tree and the Apricorn tree are objects; their cells are open, as in HGSS
                 col[y, x], elev[y, x] = 0, 3
-    x0, x1, y0, y1 = MART
-    for y in range(28, 33):
-        for x in range(11, 17):
-            if g[y][x] in 'HDXg':
-                inside = x0 <= x <= x1 and y0 <= y <= y1
-                col[y, x], elev[y, x] = (1, 0) if inside else (0, 3)
     return beh, col, elev
 
 def main(engine):

@@ -86,7 +86,8 @@ Sources as built, where they differ from the table (each still one source per li
   lines of the table below marked FRLG give each one's pieces.
 - Road: `sek_fe03`, the west half of the texture (32 px period across, 64 down).
 - Hall, Gym, Route 15 gatehouse and the pink house are drawn as their west half mirrored (symmetric models).
-- Mart: FRLG (answer 2).
+- Mart: HGSS's own model (models 39 + 15) on HGSS's cells, as the table says. The owner asked for it on 2026-11-29
+  in place of FireRed's Mart.
 
 ### Story brief (change plot step 1)
 
@@ -181,8 +182,8 @@ hidden Nugget, the cut tree and Apricorn objects' scripts.
 ## G4 Gate
 
 `evidence/gate/KantoFuchsiaCity.gate.json`: build, glitch, budget, seams, warps, walk, porymap all pass.
-Budget: 730 of 1,024 tiles, 404 metatiles, 13 palettes; 93.2% of pixels keep their exact 5-bit colour
-(`evidence/pack.json`); the C06 Center is exact. Walk: 117 cells in `adapt_walk`, each kind explained in the
+Budget: 761 of 1,024 tiles, 414 metatiles, 13 palettes; 93.2% of pixels keep their exact 5-bit colour
+(`evidence/pack.json`); the C06 Center is exact. Walk: 108 cells in `adapt_walk`, each kind explained in the
 gate file's notes.
 
 ## G5 Self-review
@@ -217,3 +218,7 @@ cut tree and Apricorn tree are not placed (objects, out of this pass).
 - 2026-11-24: build turned down. Owner: the terrain was still copied and pasted, and the steps were done out of
   order (converted first, looked second). Rebuilt: layout and spacing from the ledger first, then pens, ponds,
   rock, ledges and fences as FRLG pieces that fit the cells. Sent for review.
+- 2026-11-29: owner: "pretty good ... a good start". Three fixes asked for and made: the Route 15 gatehouse moved
+  up a row so its steps stand on the gate mouths (57, 38-39) where the road meets it; road and pen-lawn borders
+  now follow what is really drawn (a building cell hides a border only where its art covers the cell, the south
+  road end at (19-20, 60) is closed, signs standing in the road stand on road); the Mart is HGSS's model.
