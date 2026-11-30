@@ -27,7 +27,7 @@ SPOTS = [  # (x, y, tag): review captures
     # depth: south of a building the player's head is over its wall; behind a roof, a lamp or a crown the player is under it
     (30, 20, 'depth-front-hall'), (38, 52, 'depth-front-warden'), (12, 33, 'depth-front-mart'), (25, 56, 'depth-front-center'),
     (11, 56, 'depth-front-gym'), (27, 28, 'depth-front-lamp'), (13, 27, 'depth-behind-mart-roof'), (27, 26, 'depth-behind-lamp'),
-    (57, 37, 'depth-behind-gate'), (24, 61, 'depth-behind-edge-tree'), (29, 20, 'depth-behind-notice-board'),
+    (57, 37, 'depth-behind-gate'), (24, 61, 'depth-behind-edge-tree'), (29, 20, 'depth-behind-notice-board'), (38, 47, 'depth-behind-warden-roof'), (42, 47, 'depth-behind-pink-roof'),
 ]
 
 def collision_tests():

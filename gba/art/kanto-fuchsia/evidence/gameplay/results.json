@@ -1,7 +1,7 @@
 {
  "exit_code": 0,
  "stderr": "",
- "observations": 240,
+ "observations": 244,
  "parity": [
   {
    "shot": "pal-park-hall",
@@ -139,6 +139,18 @@
    "shot": "depth-behind-notice-board",
    "x": 29,
    "y": 20,
+   "identical": 1.0
+  },
+  {
+   "shot": "depth-behind-warden-roof",
+   "x": 38,
+   "y": 47,
+   "identical": 1.0
+  },
+  {
+   "shot": "depth-behind-pink-roof",
+   "x": 42,
+   "y": 47,
    "identical": 1.0
   },
   {

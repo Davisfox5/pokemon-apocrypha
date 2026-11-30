@@ -184,7 +184,7 @@ hidden Nugget, the cut tree and Apricorn objects' scripts.
 
 `evidence/gate/KantoFuchsiaCity.gate.json`: build, glitch, budget, seams, warps, walk, porymap all pass.
 Budget: 780 of 1,024 tiles, 438 metatiles, 13 palettes; 93.2% of pixels keep their exact 5-bit colour
-(`evidence/pack.json`); the C06 Center is exact. Walk: 123 cells in `adapt_walk`, each kind explained in the
+(`evidence/pack.json`); the C06 Center is exact. Walk: 133 cells in `adapt_walk`, each kind explained in the
 gate file's notes.
 
 ## G5 Self-review
@@ -238,3 +238,6 @@ cut tree and Apricorn tree are not placed (objects, out of this pass).
   `evidence/depth-collision.json`, `evidence/collision-depth-map.png`, `evidence/depth-sheet.png`. Two trees
   planted on HGSS's woods cells (23-26, 62-63), which were blocked lawn. Still blocked plain lawn: the Route 19
   exit (19-20, 61) and (17-22, 62-63), until that gatehouse exists.
+- 2026-11-30: "Better." Last item: the cells right behind the two yard houses were solid. The roofs' back row
+  (36-44, 47) and the lawn beside the houses (36, 48-49), (45, 49) are open, the roofs drawn over the player
+  (`pack.YARD_BACK`; in game: `evidence/gameplay/depth-behind-warden-roof.png`, `depth-behind-pink-roof.png`).

@@ -157,7 +157,13 @@ def traversal(engine):
     for y in range(my + 1, my + 6):
         for x in range(mx, mx + 7):
             col[y, x], elev[y, x], beh[y, x] = 1, 0, 0
+    for x, y in YARD_BACK:
+        col[y, x], elev[y, x], beh[y, x] = 0, 3, 0
     return beh, col, elev
+
+# Behind the Warden's house and the pink house beside it (owner, 2026-11-30): the roofs' back row and the lawn
+# beside the houses are open, and the roofs are drawn over the player there.
+YARD_BACK = [(x, 47) for x in range(36, 45)] + [(36, 48), (36, 49), (45, 49)]
 
 NORMAL, COVERED = 0, 1                                     # metatile layer types: top layer over the player, or under
 
