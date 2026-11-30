@@ -1,0 +1,7576 @@
+{
+ "stops": 400,
+ "passed": 398,
+ "results": [
+  {
+   "tag": "BlackthornCenterUpstairs-w0",
+   "call": 1,
+   "group": 80,
+   "map": 93,
+   "want": [
+    80,
+    93
+   ],
+   "pos": [
+    1,
+    6
+   ],
+   "after_step": [
+    1,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "BlackthornCenterUpstairs-mid",
+   "call": 1,
+   "group": 80,
+   "map": 93,
+   "want": [
+    80,
+    93
+   ],
+   "pos": [
+    7,
+    5
+   ],
+   "after_step": [
+    7,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "BlackthornCity-w0",
+   "call": 1,
+   "group": 80,
+   "map": 91,
+   "want": [
+    80,
+    91
+   ],
+   "pos": [
+    34,
+    49
+   ],
+   "after_step": [
+    34,
+    51
+   ],
+   "passed": true
+  },
+  {
+   "tag": "BlackthornCity-w1",
+   "call": 1,
+   "group": 80,
+   "map": 91,
+   "want": [
+    80,
+    91
+   ],
+   "pos": [
+    27,
+    49
+   ],
+   "after_step": [
+    27,
+    51
+   ],
+   "passed": true
+  },
+  {
+   "tag": "BlackthornCity-w2",
+   "call": 1,
+   "group": 80,
+   "map": 91,
+   "want": [
+    80,
+    91
+   ],
+   "pos": [
+    57,
+    17
+   ],
+   "after_step": [
+    57,
+    19
+   ],
+   "passed": true
+  },
+  {
+   "tag": "BlackthornCity-w3",
+   "call": 1,
+   "group": 80,
+   "map": 91,
+   "want": [
+    80,
+    91
+   ],
+   "pos": [
+    32,
+    5
+   ],
+   "after_step": [
+    32,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "BlackthornCity-mid",
+   "call": 1,
+   "group": 80,
+   "map": 91,
+   "want": [
+    80,
+    91
+   ],
+   "pos": [
+    30,
+    35
+   ],
+   "after_step": [
+    30,
+    37
+   ],
+   "passed": true
+  },
+  {
+   "tag": "BlackthornMart-w0",
+   "call": 1,
+   "group": 80,
+   "map": 94,
+   "want": [
+    80,
+    94
+   ],
+   "pos": [
+    3,
+    7
+   ],
+   "after_step": [
+    3,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "BlackthornMart-w1",
+   "call": 1,
+   "group": 80,
+   "map": 94,
+   "want": [
+    80,
+    94
+   ],
+   "pos": [
+    4,
+    7
+   ],
+   "after_step": [
+    4,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "BlackthornMart-mid",
+   "call": 1,
+   "group": 80,
+   "map": 94,
+   "want": [
+    80,
+    94
+   ],
+   "pos": [
+    5,
+    4
+   ],
+   "after_step": [
+    5,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "BlackthornPokemonCenter-w0",
+   "call": 1,
+   "group": 80,
+   "map": 92,
+   "want": [
+    80,
+    92
+   ],
+   "pos": [
+    7,
+    8
+   ],
+   "after_step": [
+    7,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "BlackthornPokemonCenter-w1",
+   "call": 1,
+   "group": 80,
+   "map": 92,
+   "want": [
+    80,
+    92
+   ],
+   "pos": [
+    6,
+    8
+   ],
+   "after_step": [
+    6,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "BlackthornPokemonCenter-w2",
+   "call": 1,
+   "group": 80,
+   "map": 92,
+   "want": [
+    80,
+    92
+   ],
+   "pos": [
+    1,
+    6
+   ],
+   "after_step": [
+    1,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "BlackthornPokemonCenter-mid",
+   "call": 1,
+   "group": 80,
+   "map": 92,
+   "want": [
+    80,
+    92
+   ],
+   "pos": [
+    7,
+    4
+   ],
+   "after_step": [
+    7,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CherrygroveCenterUpstairs-w0",
+   "call": 1,
+   "group": 80,
+   "map": 8,
+   "want": [
+    80,
+    8
+   ],
+   "pos": [
+    15,
+    11
+   ],
+   "after_step": [
+    15,
+    11
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CherrygroveCenterUpstairs-mid",
+   "call": 1,
+   "group": 80,
+   "map": 8,
+   "want": [
+    80,
+    8
+   ],
+   "pos": [
+    8,
+    7
+   ],
+   "after_step": [
+    8,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CherrygroveMart-w0",
+   "call": 1,
+   "group": 80,
+   "map": 5,
+   "want": [
+    80,
+    5
+   ],
+   "pos": [
+    4,
+    11
+   ],
+   "after_step": [
+    51,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CherrygroveMart-w1",
+   "call": 1,
+   "group": 80,
+   "map": 5,
+   "want": [
+    80,
+    5
+   ],
+   "pos": [
+    5,
+    12
+   ],
+   "after_step": [
+    5,
+    12
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CherrygroveMart-mid",
+   "call": 1,
+   "group": 80,
+   "map": 5,
+   "want": [
+    80,
+    5
+   ],
+   "pos": [
+    8,
+    6
+   ],
+   "after_step": [
+    8,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CherrygrovePokemonCenter-w0",
+   "call": 1,
+   "group": 80,
+   "map": 6,
+   "want": [
+    80,
+    6
+   ],
+   "pos": [
+    8,
+    19
+   ],
+   "after_step": [
+    8,
+    19
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CherrygrovePokemonCenter-w1",
+   "call": 1,
+   "group": 80,
+   "map": 6,
+   "want": [
+    80,
+    6
+   ],
+   "pos": [
+    9,
+    19
+   ],
+   "after_step": [
+    9,
+    19
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CherrygrovePokemonCenter-w2",
+   "call": 1,
+   "group": 80,
+   "map": 6,
+   "want": [
+    80,
+    6
+   ],
+   "pos": [
+    15,
+    17
+   ],
+   "after_step": [
+    15,
+    17
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CherrygrovePokemonCenter-mid",
+   "call": 1,
+   "group": 80,
+   "map": 6,
+   "want": [
+    80,
+    6
+   ],
+   "pos": [
+    8,
+    11
+   ],
+   "after_step": [
+    8,
+    11
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CherrygroveRoute29Approach-mid",
+   "call": 1,
+   "group": 80,
+   "map": 9,
+   "want": [
+    80,
+    9
+   ],
+   "pos": [
+    51,
+    17
+   ],
+   "after_step": [
+    51,
+    17
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CherrygroveRoute30Approach-mid",
+   "call": 1,
+   "group": 80,
+   "map": 10,
+   "want": [
+    80,
+    10
+   ],
+   "pos": [
+    18,
+    52
+   ],
+   "after_step": [
+    18,
+    54
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CianwoodCenterUpstairs-w0",
+   "call": 1,
+   "group": 80,
+   "map": 122,
+   "want": [
+    80,
+    122
+   ],
+   "pos": [
+    1,
+    6
+   ],
+   "after_step": [
+    1,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CianwoodCenterUpstairs-mid",
+   "call": 1,
+   "group": 80,
+   "map": 122,
+   "want": [
+    80,
+    122
+   ],
+   "pos": [
+    7,
+    5
+   ],
+   "after_step": [
+    7,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CianwoodCity-w0",
+   "call": 1,
+   "group": 80,
+   "map": 120,
+   "want": [
+    80,
+    120
+   ],
+   "pos": [
+    27,
+    50
+   ],
+   "after_step": [
+    27,
+    52
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CianwoodCity-mid",
+   "call": 1,
+   "group": 80,
+   "map": 120,
+   "want": [
+    80,
+    120
+   ],
+   "pos": [
+    16,
+    32
+   ],
+   "after_step": [
+    16,
+    34
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CianwoodPokemonCenter-w0",
+   "call": 1,
+   "group": 80,
+   "map": 121,
+   "want": [
+    80,
+    121
+   ],
+   "pos": [
+    7,
+    8
+   ],
+   "after_step": [
+    7,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CianwoodPokemonCenter-w1",
+   "call": 1,
+   "group": 80,
+   "map": 121,
+   "want": [
+    80,
+    121
+   ],
+   "pos": [
+    6,
+    8
+   ],
+   "after_step": [
+    6,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CianwoodPokemonCenter-w2",
+   "call": 1,
+   "group": 80,
+   "map": 121,
+   "want": [
+    80,
+    121
+   ],
+   "pos": [
+    1,
+    6
+   ],
+   "after_step": [
+    1,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "CianwoodPokemonCenter-mid",
+   "call": 1,
+   "group": 80,
+   "map": 121,
+   "want": [
+    80,
+    121
+   ],
+   "pos": [
+    7,
+    4
+   ],
+   "after_step": [
+    7,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DarkCaveGrotto-w0",
+   "call": 1,
+   "group": 80,
+   "map": 99,
+   "want": [
+    80,
+    99
+   ],
+   "pos": [
+    19,
+    21
+   ],
+   "after_step": [
+    19,
+    24
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DarkCaveGrotto-mid",
+   "call": 1,
+   "group": 80,
+   "map": 99,
+   "want": [
+    80,
+    99
+   ],
+   "pos": [
+    20,
+    14
+   ],
+   "after_step": [
+    20,
+    14
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DarkCaveRoute31Side-w0",
+   "call": 1,
+   "group": 80,
+   "map": 98,
+   "want": [
+    80,
+    98
+   ],
+   "pos": [
+    26,
+    5
+   ],
+   "after_step": [
+    26,
+    5
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DarkCaveRoute31Side-w1",
+   "call": 1,
+   "group": 80,
+   "map": 98,
+   "want": [
+    80,
+    98
+   ],
+   "pos": [
+    55,
+    56
+   ],
+   "after_step": [
+    55,
+    56
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DarkCaveRoute31Side-mid",
+   "call": 1,
+   "group": 80,
+   "map": 98,
+   "want": [
+    80,
+    98
+   ],
+   "pos": [
+    32,
+    34
+   ],
+   "after_step": [
+    32,
+    35
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DarkCaveRoute45Side-w0",
+   "call": 1,
+   "group": 80,
+   "map": 97,
+   "want": [
+    80,
+    97
+   ],
+   "pos": [
+    6,
+    57
+   ],
+   "after_step": [
+    26,
+    4
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DarkCaveRoute45Side-w1",
+   "call": 1,
+   "group": 80,
+   "map": 97,
+   "want": [
+    80,
+    97
+   ],
+   "pos": [
+    60,
+    5
+   ],
+   "after_step": [
+    60,
+    5
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DarkCaveRoute45Side-mid",
+   "call": 1,
+   "group": 80,
+   "map": 97,
+   "want": [
+    80,
+    97
+   ],
+   "pos": [
+    32,
+    32
+   ],
+   "after_step": [
+    32,
+    35
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DarkCaveUnderwater-w0",
+   "call": 1,
+   "group": 80,
+   "map": 100,
+   "want": [
+    80,
+    100
+   ],
+   "pos": [
+    28,
+    34
+   ],
+   "after_step": [
+    28,
+    35
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DarkCaveUnderwater-mid",
+   "call": 1,
+   "group": 80,
+   "map": 100,
+   "want": [
+    80,
+    100
+   ],
+   "pos": [
+    29,
+    34
+   ],
+   "after_step": [
+    29,
+    36
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DragonsDen-w0",
+   "call": 1,
+   "group": 80,
+   "map": 119,
+   "want": [
+    80,
+    119
+   ],
+   "pos": [
+    28,
+    6
+   ],
+   "after_step": [
+    28,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DragonsDen-w1",
+   "call": 1,
+   "group": 80,
+   "map": 119,
+   "want": [
+    80,
+    119
+   ],
+   "pos": [
+    28,
+    5
+   ],
+   "after_step": [
+    28,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DragonsDen-mid",
+   "call": 1,
+   "group": 80,
+   "map": 119,
+   "want": [
+    80,
+    119
+   ],
+   "pos": [
+    32,
+    32
+   ],
+   "after_step": [
+    32,
+    35
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DragonsDen_Entrance-w0",
+   "call": 1,
+   "group": 80,
+   "map": 118,
+   "want": [
+    80,
+    118
+   ],
+   "pos": [
+    6,
+    9
+   ],
+   "after_step": [
+    6,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DragonsDen_Entrance-w1",
+   "call": 1,
+   "group": 80,
+   "map": 118,
+   "want": [
+    80,
+    118
+   ],
+   "pos": [
+    6,
+    5
+   ],
+   "after_step": [
+    6,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "DragonsDen_Entrance-mid",
+   "call": 1,
+   "group": 80,
+   "map": 118,
+   "want": [
+    80,
+    118
+   ],
+   "pos": [
+    9,
+    9
+   ],
+   "after_step": [
+    9,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "GoldenrodCity01-mid",
+   "call": 1,
+   "group": 80,
+   "map": 76,
+   "want": [
+    80,
+    76
+   ],
+   "pos": [
+    10,
+    19
+   ],
+   "after_step": [
+    10,
+    21
+   ],
+   "passed": true
+  },
+  {
+   "tag": "GoldenrodCity02-mid",
+   "call": 1,
+   "group": 80,
+   "map": 77,
+   "want": [
+    80,
+    77
+   ],
+   "pos": [
+    10,
+    14
+   ],
+   "after_step": [
+    10,
+    14
+   ],
+   "passed": true
+  },
+  {
+   "tag": "GoldenrodCity03-mid",
+   "call": 1,
+   "group": 80,
+   "map": 78,
+   "want": [
+    80,
+    78
+   ],
+   "pos": [
+    10,
+    7
+   ],
+   "after_step": [
+    10,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "GoldenrodCity04-mid",
+   "call": 1,
+   "group": 80,
+   "map": 79,
+   "want": [
+    80,
+    79
+   ],
+   "pos": [
+    16,
+    14
+   ],
+   "after_step": [
+    16,
+    15
+   ],
+   "passed": true
+  },
+  {
+   "tag": "GoldenrodCity05-mid",
+   "call": 1,
+   "group": 80,
+   "map": 80,
+   "want": [
+    80,
+    80
+   ],
+   "pos": [
+    10,
+    7
+   ],
+   "after_step": [
+    10,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "GoldenrodCity06-mid",
+   "call": 1,
+   "group": 80,
+   "map": 81,
+   "want": [
+    80,
+    81
+   ],
+   "pos": [
+    10,
+    7
+   ],
+   "after_step": [
+    10,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "GoldenrodCity07-mid",
+   "call": 1,
+   "group": 80,
+   "map": 82,
+   "want": [
+    80,
+    82
+   ],
+   "pos": [
+    10,
+    7
+   ],
+   "after_step": [
+    10,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "GoldenrodCity08-mid",
+   "call": 1,
+   "group": 80,
+   "map": 83,
+   "want": [
+    80,
+    83
+   ],
+   "pos": [
+    10,
+    7
+   ],
+   "after_step": [
+    10,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "GoldenrodCity09-mid",
+   "call": 1,
+   "group": 80,
+   "map": 84,
+   "want": [
+    80,
+    84
+   ],
+   "pos": [
+    10,
+    7
+   ],
+   "after_step": [
+    10,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "GoldenrodCity10-mid",
+   "call": 1,
+   "group": 80,
+   "map": 85,
+   "want": [
+    80,
+    85
+   ],
+   "pos": [
+    10,
+    6
+   ],
+   "after_step": [
+    10,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "GoldenrodCity11-mid",
+   "call": 1,
+   "group": 80,
+   "map": 86,
+   "want": [
+    80,
+    86
+   ],
+   "pos": [
+    10,
+    9
+   ],
+   "after_step": [
+    10,
+    11
+   ],
+   "passed": true
+  },
+  {
+   "tag": "GoldenrodCity12-mid",
+   "call": 1,
+   "group": 80,
+   "map": 87,
+   "want": [
+    80,
+    87
+   ],
+   "pos": [
+    10,
+    7
+   ],
+   "after_step": [
+    10,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_1F-w0",
+   "call": 1,
+   "group": 80,
+   "map": 110,
+   "want": [
+    80,
+    110
+   ],
+   "pos": [
+    11,
+    58
+   ],
+   "after_step": [
+    11,
+    58
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_1F-w1",
+   "call": 1,
+   "group": 80,
+   "map": 110,
+   "want": [
+    80,
+    110
+   ],
+   "pos": [
+    55,
+    40
+   ],
+   "after_step": [
+    55,
+    40
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_1F-w2",
+   "call": 1,
+   "group": 80,
+   "map": 110,
+   "want": [
+    80,
+    110
+   ],
+   "pos": [
+    55,
+    7
+   ],
+   "after_step": [
+    55,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_1F-w3",
+   "call": 1,
+   "group": 80,
+   "map": 110,
+   "want": [
+    80,
+    110
+   ],
+   "pos": [
+    55,
+    20
+   ],
+   "after_step": [
+    55,
+    22
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_1F-mid",
+   "call": 1,
+   "group": 80,
+   "map": 110,
+   "want": [
+    80,
+    110
+   ],
+   "pos": [
+    32,
+    32
+   ],
+   "after_step": [
+    32,
+    34
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B1F-w0",
+   "call": 1,
+   "group": 80,
+   "map": 111,
+   "want": [
+    80,
+    111
+   ],
+   "pos": [
+    6,
+    21
+   ],
+   "after_step": [
+    6,
+    22
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B1F-w1",
+   "call": 1,
+   "group": 80,
+   "map": 111,
+   "want": [
+    80,
+    111
+   ],
+   "pos": [
+    6,
+    20
+   ],
+   "after_step": [
+    6,
+    21
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B1F-w2",
+   "call": 1,
+   "group": 80,
+   "map": 111,
+   "want": [
+    80,
+    111
+   ],
+   "pos": [
+    25,
+    8
+   ],
+   "after_step": [
+    25,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B1F-w3",
+   "call": 1,
+   "group": 80,
+   "map": 111,
+   "want": [
+    80,
+    111
+   ],
+   "pos": [
+    27,
+    40
+   ],
+   "after_step": [
+    27,
+    41
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B1F-w4",
+   "call": 1,
+   "group": 80,
+   "map": 111,
+   "want": [
+    80,
+    111
+   ],
+   "pos": [
+    6,
+    42
+   ],
+   "after_step": [
+    6,
+    43
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B1F-w5",
+   "call": 1,
+   "group": 80,
+   "map": 111,
+   "want": [
+    80,
+    111
+   ],
+   "pos": [
+    6,
+    41
+   ],
+   "after_step": [
+    6,
+    42
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B1F-w6",
+   "call": 1,
+   "group": 80,
+   "map": 111,
+   "want": [
+    80,
+    111
+   ],
+   "pos": [
+    11,
+    10
+   ],
+   "after_step": [
+    11,
+    10
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B1F-w7",
+   "call": 1,
+   "group": 80,
+   "map": 111,
+   "want": [
+    80,
+    111
+   ],
+   "pos": [
+    10,
+    18
+   ],
+   "after_step": [
+    10,
+    19
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B1F-w8",
+   "call": 1,
+   "group": 80,
+   "map": 111,
+   "want": [
+    80,
+    111
+   ],
+   "pos": [
+    18,
+    7
+   ],
+   "after_step": [
+    18,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B1F-w9",
+   "call": 1,
+   "group": 80,
+   "map": 111,
+   "want": [
+    80,
+    111
+   ],
+   "pos": [
+    19,
+    19
+   ],
+   "after_step": [
+    19,
+    19
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B1F-mid",
+   "call": 1,
+   "group": 80,
+   "map": 111,
+   "want": [
+    80,
+    111
+   ],
+   "pos": [
+    21,
+    40
+   ],
+   "after_step": [
+    21,
+    42
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B2F-w0",
+   "call": 1,
+   "group": 80,
+   "map": 112,
+   "want": [
+    80,
+    112
+   ],
+   "pos": [
+    26,
+    11
+   ],
+   "after_step": [
+    26,
+    13
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B2F-w1",
+   "call": 1,
+   "group": 80,
+   "map": 112,
+   "want": [
+    80,
+    112
+   ],
+   "pos": [
+    26,
+    10
+   ],
+   "after_step": [
+    26,
+    11
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B2F-w2",
+   "call": 1,
+   "group": 80,
+   "map": 112,
+   "want": [
+    80,
+    112
+   ],
+   "pos": [
+    16,
+    17
+   ],
+   "after_step": [
+    16,
+    18
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B2F-w3",
+   "call": 1,
+   "group": 80,
+   "map": 112,
+   "want": [
+    80,
+    112
+   ],
+   "pos": [
+    50,
+    5
+   ],
+   "after_step": [
+    50,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B2F-w4",
+   "call": 1,
+   "group": 80,
+   "map": 112,
+   "want": [
+    80,
+    112
+   ],
+   "pos": [
+    43,
+    22
+   ],
+   "after_step": [
+    43,
+    24
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B2F-w5",
+   "call": 1,
+   "group": 80,
+   "map": 112,
+   "want": [
+    80,
+    112
+   ],
+   "pos": [
+    43,
+    21
+   ],
+   "after_step": [
+    43,
+    22
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B2F-w6",
+   "call": 1,
+   "group": 80,
+   "map": 112,
+   "want": [
+    80,
+    112
+   ],
+   "pos": [
+    12,
+    12
+   ],
+   "after_step": [
+    12,
+    13
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B2F-w7",
+   "call": 1,
+   "group": 80,
+   "map": 112,
+   "want": [
+    80,
+    112
+   ],
+   "pos": [
+    10,
+    21
+   ],
+   "after_step": [
+    10,
+    24
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B2F-w8",
+   "call": 1,
+   "group": 80,
+   "map": 112,
+   "want": [
+    80,
+    112
+   ],
+   "pos": [
+    20,
+    10
+   ],
+   "after_step": [
+    20,
+    13
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B2F-w9",
+   "call": 1,
+   "group": 80,
+   "map": 112,
+   "want": [
+    80,
+    112
+   ],
+   "pos": [
+    21,
+    23
+   ],
+   "after_step": [
+    21,
+    25
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B2F-mid",
+   "call": 1,
+   "group": 80,
+   "map": 112,
+   "want": [
+    80,
+    112
+   ],
+   "pos": [
+    28,
+    16
+   ],
+   "after_step": [
+    28,
+    19
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B3F-w0",
+   "call": 1,
+   "group": 80,
+   "map": 113,
+   "want": [
+    80,
+    113
+   ],
+   "pos": [
+    5,
+    11
+   ],
+   "after_step": [
+    5,
+    13
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B3F-w1",
+   "call": 1,
+   "group": 80,
+   "map": 113,
+   "want": [
+    80,
+    113
+   ],
+   "pos": [
+    5,
+    10
+   ],
+   "after_step": [
+    5,
+    11
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B3F-w2",
+   "call": 1,
+   "group": 80,
+   "map": 113,
+   "want": [
+    80,
+    113
+   ],
+   "pos": [
+    24,
+    12
+   ],
+   "after_step": [
+    24,
+    14
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B3F-w3",
+   "call": 1,
+   "group": 80,
+   "map": 113,
+   "want": [
+    80,
+    113
+   ],
+   "pos": [
+    24,
+    11
+   ],
+   "after_step": [
+    24,
+    12
+   ],
+   "passed": true
+  },
+  {
+   "tag": "IcePath_B3F-mid",
+   "call": 1,
+   "group": 80,
+   "map": 113,
+   "want": [
+    80,
+    113
+   ],
+   "pos": [
+    16,
+    14
+   ],
+   "after_step": [
+    16,
+    14
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoAzaleaTown-w0",
+   "call": 1,
+   "group": 80,
+   "map": 71,
+   "want": [
+    80,
+    71
+   ],
+   "pos": [
+    48,
+    15
+   ],
+   "after_step": [
+    48,
+    15
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoAzaleaTown-mid",
+   "call": 1,
+   "group": 80,
+   "map": 71,
+   "want": [
+    80,
+    71
+   ],
+   "pos": [
+    32,
+    16
+   ],
+   "after_step": [
+    32,
+    18
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w0",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    7,
+    0
+   ],
+   "after_step": [
+    7,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w1",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "after_step": [
+    8,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w2",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    9,
+    0
+   ],
+   "after_step": [
+    9,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w3",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    10,
+    0
+   ],
+   "after_step": [
+    10,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w4",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    11,
+    0
+   ],
+   "after_step": [
+    11,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w5",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    12,
+    0
+   ],
+   "after_step": [
+    12,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w6",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    13,
+    0
+   ],
+   "after_step": [
+    13,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w7",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    14,
+    0
+   ],
+   "after_step": [
+    14,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w8",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    15,
+    0
+   ],
+   "after_step": [
+    15,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w9",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    16,
+    0
+   ],
+   "after_step": [
+    16,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w10",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    17,
+    0
+   ],
+   "after_step": [
+    17,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w11",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    18,
+    0
+   ],
+   "after_step": [
+    18,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w12",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    19,
+    0
+   ],
+   "after_step": [
+    19,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w13",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    20,
+    0
+   ],
+   "after_step": [
+    20,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w14",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    21,
+    0
+   ],
+   "after_step": [
+    21,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w15",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    22,
+    0
+   ],
+   "after_step": [
+    22,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w16",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    23,
+    0
+   ],
+   "after_step": [
+    23,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w17",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    24,
+    0
+   ],
+   "after_step": [
+    24,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w18",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    25,
+    0
+   ],
+   "after_step": [
+    25,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w19",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    26,
+    0
+   ],
+   "after_step": [
+    26,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w20",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    27,
+    0
+   ],
+   "after_step": [
+    27,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w21",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    30,
+    0
+   ],
+   "after_step": [
+    30,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w22",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    31,
+    0
+   ],
+   "after_step": [
+    31,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w23",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    32,
+    0
+   ],
+   "after_step": [
+    32,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w24",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    33,
+    0
+   ],
+   "after_step": [
+    33,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w25",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    34,
+    0
+   ],
+   "after_step": [
+    34,
+    1
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w26",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    35,
+    0
+   ],
+   "after_step": [
+    35,
+    1
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w27",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    36,
+    0
+   ],
+   "after_step": [
+    36,
+    1
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w28",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    37,
+    0
+   ],
+   "after_step": [
+    37,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w29",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    40,
+    0
+   ],
+   "after_step": [
+    40,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w30",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    41,
+    0
+   ],
+   "after_step": [
+    41,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w31",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    42,
+    0
+   ],
+   "after_step": [
+    42,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w32",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    43,
+    0
+   ],
+   "after_step": [
+    43,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w33",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    44,
+    0
+   ],
+   "after_step": [
+    44,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w34",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    45,
+    0
+   ],
+   "after_step": [
+    45,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w35",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    46,
+    0
+   ],
+   "after_step": [
+    46,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w36",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    47,
+    0
+   ],
+   "after_step": [
+    47,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w37",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    48,
+    0
+   ],
+   "after_step": [
+    48,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w38",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    49,
+    0
+   ],
+   "after_step": [
+    49,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w39",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    50,
+    0
+   ],
+   "after_step": [
+    50,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w40",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    51,
+    0
+   ],
+   "after_step": [
+    51,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w41",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    52,
+    0
+   ],
+   "after_step": [
+    52,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w42",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    53,
+    0
+   ],
+   "after_step": [
+    53,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w43",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    54,
+    0
+   ],
+   "after_step": [
+    54,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w44",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    55,
+    0
+   ],
+   "after_step": [
+    55,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w45",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    56,
+    0
+   ],
+   "after_step": [
+    56,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w46",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    57,
+    0
+   ],
+   "after_step": [
+    57,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w47",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    58,
+    0
+   ],
+   "after_step": [
+    58,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w48",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    59,
+    0
+   ],
+   "after_step": [
+    59,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w49",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    60,
+    0
+   ],
+   "after_step": [
+    60,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w50",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    61,
+    0
+   ],
+   "after_step": [
+    61,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w51",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    62,
+    0
+   ],
+   "after_step": [
+    62,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-w52",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    63,
+    0
+   ],
+   "after_step": [
+    63,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakCity-mid",
+   "call": 1,
+   "group": 80,
+   "map": 72,
+   "want": [
+    80,
+    72
+   ],
+   "pos": [
+    36,
+    12
+   ],
+   "after_step": [
+    36,
+    12
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w0",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    7,
+    26
+   ],
+   "after_step": [
+    7,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w1",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    8,
+    26
+   ],
+   "after_step": [
+    8,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w2",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    9,
+    26
+   ],
+   "after_step": [
+    9,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w3",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    10,
+    26
+   ],
+   "after_step": [
+    10,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w4",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    11,
+    26
+   ],
+   "after_step": [
+    11,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w5",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    12,
+    26
+   ],
+   "after_step": [
+    12,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w6",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    13,
+    26
+   ],
+   "after_step": [
+    13,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w7",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    14,
+    26
+   ],
+   "after_step": [
+    14,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w8",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    15,
+    26
+   ],
+   "after_step": [
+    15,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w9",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    16,
+    26
+   ],
+   "after_step": [
+    16,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w10",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    17,
+    26
+   ],
+   "after_step": [
+    17,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w11",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    18,
+    26
+   ],
+   "after_step": [
+    18,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w12",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    19,
+    26
+   ],
+   "after_step": [
+    19,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w13",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    20,
+    26
+   ],
+   "after_step": [
+    20,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w14",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    21,
+    26
+   ],
+   "after_step": [
+    21,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w15",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    22,
+    26
+   ],
+   "after_step": [
+    22,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w16",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    23,
+    26
+   ],
+   "after_step": [
+    23,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w17",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    24,
+    26
+   ],
+   "after_step": [
+    24,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w18",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    25,
+    26
+   ],
+   "after_step": [
+    25,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w19",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    26,
+    26
+   ],
+   "after_step": [
+    26,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w20",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    27,
+    26
+   ],
+   "after_step": [
+    27,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w21",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    30,
+    26
+   ],
+   "after_step": [
+    30,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w22",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    31,
+    26
+   ],
+   "after_step": [
+    31,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w23",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    32,
+    26
+   ],
+   "after_step": [
+    32,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w24",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    33,
+    26
+   ],
+   "after_step": [
+    33,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w25",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    34,
+    26
+   ],
+   "after_step": [
+    34,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w26",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    35,
+    26
+   ],
+   "after_step": [
+    35,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w27",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    36,
+    26
+   ],
+   "after_step": [
+    36,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w28",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    37,
+    26
+   ],
+   "after_step": [
+    37,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w29",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    40,
+    26
+   ],
+   "after_step": [
+    40,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w30",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    41,
+    26
+   ],
+   "after_step": [
+    41,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w31",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    42,
+    26
+   ],
+   "after_step": [
+    42,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w32",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    43,
+    26
+   ],
+   "after_step": [
+    43,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w33",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    44,
+    26
+   ],
+   "after_step": [
+    44,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w34",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    45,
+    26
+   ],
+   "after_step": [
+    45,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w35",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    46,
+    26
+   ],
+   "after_step": [
+    46,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w36",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    47,
+    26
+   ],
+   "after_step": [
+    47,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w37",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    48,
+    26
+   ],
+   "after_step": [
+    48,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w38",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    49,
+    26
+   ],
+   "after_step": [
+    49,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w39",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    50,
+    26
+   ],
+   "after_step": [
+    50,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w40",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    51,
+    26
+   ],
+   "after_step": [
+    51,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w41",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    52,
+    26
+   ],
+   "after_step": [
+    52,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w42",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    53,
+    26
+   ],
+   "after_step": [
+    53,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w43",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    54,
+    26
+   ],
+   "after_step": [
+    54,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w44",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    55,
+    26
+   ],
+   "after_step": [
+    55,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w45",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    56,
+    26
+   ],
+   "after_step": [
+    56,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w46",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    57,
+    26
+   ],
+   "after_step": [
+    57,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w47",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    58,
+    26
+   ],
+   "after_step": [
+    58,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w48",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    59,
+    26
+   ],
+   "after_step": [
+    59,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w49",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    60,
+    26
+   ],
+   "after_step": [
+    60,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w50",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    61,
+    26
+   ],
+   "after_step": [
+    61,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w51",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    62,
+    26
+   ],
+   "after_step": [
+    62,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-w52",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    63,
+    26
+   ],
+   "after_step": [
+    63,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoEcruteakTempleDistrict-mid",
+   "call": 1,
+   "group": 80,
+   "map": 73,
+   "want": [
+    80,
+    73
+   ],
+   "pos": [
+    36,
+    13
+   ],
+   "after_step": [
+    36,
+    15
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoRoute31-w0",
+   "call": 1,
+   "group": 80,
+   "map": 29,
+   "want": [
+    80,
+    29
+   ],
+   "pos": [
+    6,
+    13
+   ],
+   "after_step": [
+    6,
+    14
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoRoute31-w1",
+   "call": 1,
+   "group": 80,
+   "map": 29,
+   "want": [
+    80,
+    29
+   ],
+   "pos": [
+    53,
+    14
+   ],
+   "after_step": [
+    53,
+    16
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoRoute31-w2",
+   "call": 1,
+   "group": 80,
+   "map": 29,
+   "want": [
+    80,
+    29
+   ],
+   "pos": [
+    6,
+    14
+   ],
+   "after_step": [
+    6,
+    14
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoRoute31-mid",
+   "call": 1,
+   "group": 80,
+   "map": 29,
+   "want": [
+    80,
+    29
+   ],
+   "pos": [
+    32,
+    16
+   ],
+   "after_step": [
+    32,
+    18
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoRoute32-w0",
+   "call": 1,
+   "group": 80,
+   "map": 59,
+   "want": [
+    80,
+    59
+   ],
+   "pos": [
+    25,
+    137
+   ],
+   "after_step": [
+    25,
+    139
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoRoute32-w1",
+   "call": 1,
+   "group": 80,
+   "map": 59,
+   "want": [
+    80,
+    59
+   ],
+   "pos": [
+    19,
+    149
+   ],
+   "after_step": [
+    19,
+    151
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoRoute32-mid",
+   "call": 1,
+   "group": 80,
+   "map": 59,
+   "want": [
+    80,
+    59
+   ],
+   "pos": [
+    20,
+    83
+   ],
+   "after_step": [
+    20,
+    86
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoRoute33-w0",
+   "call": 1,
+   "group": 80,
+   "map": 70,
+   "want": [
+    80,
+    70
+   ],
+   "pos": [
+    19,
+    11
+   ],
+   "after_step": [
+    19,
+    13
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoRoute33-mid",
+   "call": 1,
+   "group": 80,
+   "map": 70,
+   "want": [
+    80,
+    70
+   ],
+   "pos": [
+    17,
+    14
+   ],
+   "after_step": [
+    17,
+    16
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoRoute36-w0",
+   "call": 1,
+   "group": 80,
+   "map": 44,
+   "want": [
+    80,
+    44
+   ],
+   "pos": [
+    75,
+    20
+   ],
+   "after_step": [
+    75,
+    20
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoRoute36-mid",
+   "call": 1,
+   "group": 80,
+   "map": 44,
+   "want": [
+    80,
+    44
+   ],
+   "pos": [
+    41,
+    15
+   ],
+   "after_step": [
+    41,
+    15
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoRoute38-mid",
+   "call": 1,
+   "group": 80,
+   "map": 74,
+   "want": [
+    80,
+    74
+   ],
+   "pos": [
+    32,
+    16
+   ],
+   "after_step": [
+    32,
+    18
+   ],
+   "passed": true
+  },
+  {
+   "tag": "JohtoRoute39-mid",
+   "call": 1,
+   "group": 80,
+   "map": 75,
+   "want": [
+    80,
+    75
+   ],
+   "pos": [
+    17,
+    32
+   ],
+   "after_step": [
+    17,
+    34
+   ],
+   "passed": true
+  },
+  {
+   "tag": "LakeOfRage-mid",
+   "call": 1,
+   "group": 80,
+   "map": 107,
+   "want": [
+    80,
+    107
+   ],
+   "pos": [
+    48,
+    32
+   ],
+   "after_step": [
+    48,
+    35
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MahoganyCenterUpstairs-w0",
+   "call": 1,
+   "group": 80,
+   "map": 103,
+   "want": [
+    80,
+    103
+   ],
+   "pos": [
+    1,
+    6
+   ],
+   "after_step": [
+    1,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MahoganyCenterUpstairs-mid",
+   "call": 1,
+   "group": 80,
+   "map": 103,
+   "want": [
+    80,
+    103
+   ],
+   "pos": [
+    7,
+    5
+   ],
+   "after_step": [
+    7,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MahoganyPokemonCenter-w0",
+   "call": 1,
+   "group": 80,
+   "map": 102,
+   "want": [
+    80,
+    102
+   ],
+   "pos": [
+    7,
+    8
+   ],
+   "after_step": [
+    7,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MahoganyPokemonCenter-w1",
+   "call": 1,
+   "group": 80,
+   "map": 102,
+   "want": [
+    80,
+    102
+   ],
+   "pos": [
+    6,
+    8
+   ],
+   "after_step": [
+    6,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MahoganyPokemonCenter-w2",
+   "call": 1,
+   "group": 80,
+   "map": 102,
+   "want": [
+    80,
+    102
+   ],
+   "pos": [
+    1,
+    6
+   ],
+   "after_step": [
+    1,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MahoganyPokemonCenter-mid",
+   "call": 1,
+   "group": 80,
+   "map": 102,
+   "want": [
+    80,
+    102
+   ],
+   "pos": [
+    7,
+    4
+   ],
+   "after_step": [
+    7,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MahoganyTown-w0",
+   "call": 1,
+   "group": 80,
+   "map": 101,
+   "want": [
+    80,
+    101
+   ],
+   "pos": [
+    22,
+    24
+   ],
+   "after_step": [
+    22,
+    26
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MahoganyTown-w1",
+   "call": 1,
+   "group": 80,
+   "map": 101,
+   "want": [
+    80,
+    101
+   ],
+   "pos": [
+    12,
+    6
+   ],
+   "after_step": [
+    12,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MahoganyTown-w2",
+   "call": 1,
+   "group": 80,
+   "map": 101,
+   "want": [
+    80,
+    101
+   ],
+   "pos": [
+    13,
+    6
+   ],
+   "after_step": [
+    13,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MahoganyTown-mid",
+   "call": 1,
+   "group": 80,
+   "map": 101,
+   "want": [
+    80,
+    101
+   ],
+   "pos": [
+    16,
+    16
+   ],
+   "after_step": [
+    16,
+    18
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Back-w0",
+   "call": 1,
+   "group": 80,
+   "map": 115,
+   "want": [
+    80,
+    115
+   ],
+   "pos": [
+    19,
+    76
+   ],
+   "after_step": [
+    34,
+    31
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Back-w1",
+   "call": 1,
+   "group": 80,
+   "map": 115,
+   "want": [
+    80,
+    115
+   ],
+   "pos": [
+    41,
+    77
+   ],
+   "after_step": [
+    41,
+    77
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Back-w2",
+   "call": 1,
+   "group": 80,
+   "map": 115,
+   "want": [
+    80,
+    115
+   ],
+   "pos": [
+    66,
+    76
+   ],
+   "after_step": [
+    81,
+    31
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Back-w3",
+   "call": 1,
+   "group": 80,
+   "map": 115,
+   "want": [
+    80,
+    115
+   ],
+   "pos": [
+    11,
+    61
+   ],
+   "after_step": [
+    11,
+    63
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Back-w4",
+   "call": 1,
+   "group": 80,
+   "map": 115,
+   "want": [
+    80,
+    115
+   ],
+   "pos": [
+    11,
+    59
+   ],
+   "after_step": [
+    11,
+    60
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Back-w5",
+   "call": 1,
+   "group": 80,
+   "map": 115,
+   "want": [
+    80,
+    115
+   ],
+   "pos": [
+    54,
+    61
+   ],
+   "after_step": [
+    54,
+    63
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Back-w6",
+   "call": 1,
+   "group": 80,
+   "map": 115,
+   "want": [
+    80,
+    115
+   ],
+   "pos": [
+    54,
+    60
+   ],
+   "after_step": [
+    54,
+    61
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Back-w7",
+   "call": 1,
+   "group": 80,
+   "map": 115,
+   "want": [
+    80,
+    115
+   ],
+   "pos": [
+    19,
+    33
+   ],
+   "after_step": [
+    19,
+    35
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Back-w8",
+   "call": 1,
+   "group": 80,
+   "map": 115,
+   "want": [
+    80,
+    115
+   ],
+   "pos": [
+    12,
+    8
+   ],
+   "after_step": [
+    12,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Back-w9",
+   "call": 1,
+   "group": 80,
+   "map": 115,
+   "want": [
+    80,
+    115
+   ],
+   "pos": [
+    12,
+    7
+   ],
+   "after_step": [
+    12,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Back-mid",
+   "call": 1,
+   "group": 80,
+   "map": 115,
+   "want": [
+    80,
+    115
+   ],
+   "pos": [
+    37,
+    44
+   ],
+   "after_step": [
+    37,
+    46
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Entrance-w0",
+   "call": 1,
+   "group": 80,
+   "map": 114,
+   "want": [
+    80,
+    114
+   ],
+   "pos": [
+    20,
+    46
+   ],
+   "after_step": [
+    20,
+    46
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Entrance-w1",
+   "call": 1,
+   "group": 80,
+   "map": 114,
+   "want": [
+    80,
+    114
+   ],
+   "pos": [
+    45,
+    50
+   ],
+   "after_step": [
+    45,
+    50
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Entrance-w2",
+   "call": 1,
+   "group": 80,
+   "map": 114,
+   "want": [
+    80,
+    114
+   ],
+   "pos": [
+    59,
+    53
+   ],
+   "after_step": [
+    59,
+    53
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Entrance-w3",
+   "call": 1,
+   "group": 80,
+   "map": 114,
+   "want": [
+    80,
+    114
+   ],
+   "pos": [
+    70,
+    46
+   ],
+   "after_step": [
+    70,
+    46
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Entrance-w4",
+   "call": 1,
+   "group": 80,
+   "map": 114,
+   "want": [
+    80,
+    114
+   ],
+   "pos": [
+    34,
+    32
+   ],
+   "after_step": [
+    34,
+    33
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Entrance-w5",
+   "call": 1,
+   "group": 80,
+   "map": 114,
+   "want": [
+    80,
+    114
+   ],
+   "pos": [
+    56,
+    32
+   ],
+   "after_step": [
+    56,
+    33
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Entrance-w6",
+   "call": 1,
+   "group": 80,
+   "map": 114,
+   "want": [
+    80,
+    114
+   ],
+   "pos": [
+    81,
+    32
+   ],
+   "after_step": [
+    81,
+    34
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Entrance-w7",
+   "call": 1,
+   "group": 80,
+   "map": 114,
+   "want": [
+    80,
+    114
+   ],
+   "pos": [
+    26,
+    14
+   ],
+   "after_step": [
+    26,
+    16
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Entrance-w8",
+   "call": 1,
+   "group": 80,
+   "map": 114,
+   "want": [
+    80,
+    114
+   ],
+   "pos": [
+    69,
+    15
+   ],
+   "after_step": [
+    69,
+    17
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Entrance-w9",
+   "call": 1,
+   "group": 80,
+   "map": 114,
+   "want": [
+    80,
+    114
+   ],
+   "pos": [
+    45,
+    3
+   ],
+   "after_step": [
+    45,
+    5
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Entrance-w10",
+   "call": 1,
+   "group": 80,
+   "map": 114,
+   "want": [
+    80,
+    114
+   ],
+   "pos": [
+    45,
+    44
+   ],
+   "after_step": [
+    45,
+    46
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_1F_Entrance-mid",
+   "call": 1,
+   "group": 80,
+   "map": 114,
+   "want": [
+    80,
+    114
+   ],
+   "pos": [
+    48,
+    32
+   ],
+   "after_step": [
+    48,
+    35
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_2F-w0",
+   "call": 1,
+   "group": 80,
+   "map": 116,
+   "want": [
+    80,
+    116
+   ],
+   "pos": [
+    27,
+    55
+   ],
+   "after_step": [
+    45,
+    2
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_2F-w1",
+   "call": 1,
+   "group": 80,
+   "map": 116,
+   "want": [
+    80,
+    116
+   ],
+   "pos": [
+    9,
+    17
+   ],
+   "after_step": [
+    9,
+    18
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_2F-mid",
+   "call": 1,
+   "group": 80,
+   "map": 116,
+   "want": [
+    80,
+    116
+   ],
+   "pos": [
+    32,
+    33
+   ],
+   "after_step": [
+    32,
+    35
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_B1F-w0",
+   "call": 1,
+   "group": 80,
+   "map": 117,
+   "want": [
+    80,
+    117
+   ],
+   "pos": [
+    32,
+    71
+   ],
+   "after_step": [
+    32,
+    72
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_B1F-w1",
+   "call": 1,
+   "group": 80,
+   "map": 117,
+   "want": [
+    80,
+    117
+   ],
+   "pos": [
+    21,
+    14
+   ],
+   "after_step": [
+    21,
+    15
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_B1F-w2",
+   "call": 1,
+   "group": 80,
+   "map": 117,
+   "want": [
+    80,
+    117
+   ],
+   "pos": [
+    21,
+    13
+   ],
+   "after_step": [
+    21,
+    14
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_B1F-w3",
+   "call": 1,
+   "group": 80,
+   "map": 117,
+   "want": [
+    80,
+    117
+   ],
+   "pos": [
+    32,
+    70
+   ],
+   "after_step": [
+    32,
+    71
+   ],
+   "passed": true
+  },
+  {
+   "tag": "MtMortar_B1F-mid",
+   "call": 1,
+   "group": 80,
+   "map": 117,
+   "want": [
+    80,
+    117
+   ],
+   "pos": [
+    32,
+    48
+   ],
+   "after_step": [
+    32,
+    49
+   ],
+   "passed": true
+  },
+  {
+   "tag": "NewBarkTown-w0",
+   "call": 1,
+   "group": 80,
+   "map": 28,
+   "want": [
+    80,
+    28
+   ],
+   "pos": [
+    17,
+    10
+   ],
+   "after_step": [
+    17,
+    10
+   ],
+   "passed": true
+  },
+  {
+   "tag": "NewBarkTown-w1",
+   "call": 1,
+   "group": 80,
+   "map": 28,
+   "want": [
+    80,
+    28
+   ],
+   "pos": [
+    12,
+    21
+   ],
+   "after_step": [
+    12,
+    22
+   ],
+   "passed": true
+  },
+  {
+   "tag": "NewBarkTown-w2",
+   "call": 1,
+   "group": 80,
+   "map": 28,
+   "want": [
+    80,
+    28
+   ],
+   "pos": [
+    23,
+    23
+   ],
+   "after_step": [
+    23,
+    25
+   ],
+   "passed": true
+  },
+  {
+   "tag": "NewBarkTown-w3",
+   "call": 1,
+   "group": 80,
+   "map": 28,
+   "want": [
+    80,
+    28
+   ],
+   "pos": [
+    28,
+    12
+   ],
+   "after_step": [
+    28,
+    14
+   ],
+   "passed": true
+  },
+  {
+   "tag": "NewBarkTown-w4",
+   "call": 1,
+   "group": 80,
+   "map": 28,
+   "want": [
+    80,
+    28
+   ],
+   "pos": [
+    9,
+    32
+   ],
+   "after_step": [
+    9,
+    34
+   ],
+   "passed": true
+  },
+  {
+   "tag": "NewBarkTown-w5",
+   "call": 1,
+   "group": 80,
+   "map": 28,
+   "want": [
+    80,
+    28
+   ],
+   "pos": [
+    26,
+    33
+   ],
+   "after_step": [
+    26,
+    35
+   ],
+   "passed": true
+  },
+  {
+   "tag": "NewBarkTown-w6",
+   "call": 1,
+   "group": 80,
+   "map": 28,
+   "want": [
+    80,
+    28
+   ],
+   "pos": [
+    11,
+    40
+   ],
+   "after_step": [
+    11,
+    42
+   ],
+   "passed": true
+  },
+  {
+   "tag": "NewBarkTown-w7",
+   "call": 1,
+   "group": 80,
+   "map": 28,
+   "want": [
+    80,
+    28
+   ],
+   "pos": [
+    24,
+    42
+   ],
+   "after_step": [
+    24,
+    44
+   ],
+   "passed": true
+  },
+  {
+   "tag": "NewBarkTown-mid",
+   "call": 1,
+   "group": 80,
+   "map": 28,
+   "want": [
+    80,
+    28
+   ],
+   "pos": [
+    18,
+    26
+   ],
+   "after_step": [
+    18,
+    28
+   ],
+   "passed": true
+  },
+  {
+   "tag": "OlivineCenterUpstairs-w0",
+   "call": 1,
+   "group": 80,
+   "map": 125,
+   "want": [
+    80,
+    125
+   ],
+   "pos": [
+    1,
+    6
+   ],
+   "after_step": [
+    1,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "OlivineCenterUpstairs-mid",
+   "call": 1,
+   "group": 80,
+   "map": 125,
+   "want": [
+    80,
+    125
+   ],
+   "pos": [
+    7,
+    5
+   ],
+   "after_step": [
+    7,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "OlivineCity-w0",
+   "call": 1,
+   "group": 80,
+   "map": 123,
+   "want": [
+    80,
+    123
+   ],
+   "pos": [
+    16,
+    34
+   ],
+   "after_step": [
+    16,
+    36
+   ],
+   "passed": true
+  },
+  {
+   "tag": "OlivineCity-w1",
+   "call": 1,
+   "group": 80,
+   "map": 123,
+   "want": [
+    80,
+    123
+   ],
+   "pos": [
+    29,
+    34
+   ],
+   "after_step": [
+    29,
+    36
+   ],
+   "passed": true
+  },
+  {
+   "tag": "OlivineCity-mid",
+   "call": 1,
+   "group": 80,
+   "map": 123,
+   "want": [
+    80,
+    123
+   ],
+   "pos": [
+    34,
+    32
+   ],
+   "after_step": [
+    34,
+    34
+   ],
+   "passed": true
+  },
+  {
+   "tag": "OlivineMart-w0",
+   "call": 1,
+   "group": 80,
+   "map": 126,
+   "want": [
+    80,
+    126
+   ],
+   "pos": [
+    3,
+    7
+   ],
+   "after_step": [
+    3,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "OlivineMart-w1",
+   "call": 1,
+   "group": 80,
+   "map": 126,
+   "want": [
+    80,
+    126
+   ],
+   "pos": [
+    4,
+    7
+   ],
+   "after_step": [
+    4,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "OlivineMart-mid",
+   "call": 1,
+   "group": 80,
+   "map": 126,
+   "want": [
+    80,
+    126
+   ],
+   "pos": [
+    5,
+    4
+   ],
+   "after_step": [
+    5,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "OlivinePokemonCenter-w0",
+   "call": 1,
+   "group": 80,
+   "map": 124,
+   "want": [
+    80,
+    124
+   ],
+   "pos": [
+    7,
+    8
+   ],
+   "after_step": [
+    7,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "OlivinePokemonCenter-w1",
+   "call": 1,
+   "group": 80,
+   "map": 124,
+   "want": [
+    80,
+    124
+   ],
+   "pos": [
+    6,
+    8
+   ],
+   "after_step": [
+    6,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "OlivinePokemonCenter-w2",
+   "call": 1,
+   "group": 80,
+   "map": 124,
+   "want": [
+    80,
+    124
+   ],
+   "pos": [
+    1,
+    6
+   ],
+   "after_step": [
+    1,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "OlivinePokemonCenter-mid",
+   "call": 1,
+   "group": 80,
+   "map": 124,
+   "want": [
+    80,
+    124
+   ],
+   "pos": [
+    7,
+    4
+   ],
+   "after_step": [
+    7,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route32CenterUpstairs-w0",
+   "call": 1,
+   "group": 80,
+   "map": 61,
+   "want": [
+    80,
+    61
+   ],
+   "pos": [
+    1,
+    6
+   ],
+   "after_step": [
+    1,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route32CenterUpstairs-mid",
+   "call": 1,
+   "group": 80,
+   "map": 61,
+   "want": [
+    80,
+    61
+   ],
+   "pos": [
+    7,
+    5
+   ],
+   "after_step": [
+    7,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route32PokemonCenter-w0",
+   "call": 1,
+   "group": 80,
+   "map": 60,
+   "want": [
+    80,
+    60
+   ],
+   "pos": [
+    7,
+    8
+   ],
+   "after_step": [
+    7,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route32PokemonCenter-w1",
+   "call": 1,
+   "group": 80,
+   "map": 60,
+   "want": [
+    80,
+    60
+   ],
+   "pos": [
+    6,
+    8
+   ],
+   "after_step": [
+    6,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route32PokemonCenter-w2",
+   "call": 1,
+   "group": 80,
+   "map": 60,
+   "want": [
+    80,
+    60
+   ],
+   "pos": [
+    1,
+    6
+   ],
+   "after_step": [
+    1,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route32PokemonCenter-mid",
+   "call": 1,
+   "group": 80,
+   "map": 60,
+   "want": [
+    80,
+    60
+   ],
+   "pos": [
+    7,
+    4
+   ],
+   "after_step": [
+    7,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route42-w0",
+   "call": 1,
+   "group": 80,
+   "map": 109,
+   "want": [
+    80,
+    109
+   ],
+   "pos": [
+    20,
+    12
+   ],
+   "after_step": [
+    20,
+    14
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route42-w1",
+   "call": 1,
+   "group": 80,
+   "map": 109,
+   "want": [
+    80,
+    109
+   ],
+   "pos": [
+    48,
+    16
+   ],
+   "after_step": [
+    48,
+    18
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route42-w2",
+   "call": 1,
+   "group": 80,
+   "map": 109,
+   "want": [
+    80,
+    109
+   ],
+   "pos": [
+    50,
+    5
+   ],
+   "after_step": [
+    50,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route42-w3",
+   "call": 1,
+   "group": 80,
+   "map": 109,
+   "want": [
+    80,
+    109
+   ],
+   "pos": [
+    77,
+    12
+   ],
+   "after_step": [
+    77,
+    14
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route42-mid",
+   "call": 1,
+   "group": 80,
+   "map": 109,
+   "want": [
+    80,
+    109
+   ],
+   "pos": [
+    48,
+    16
+   ],
+   "after_step": [
+    48,
+    18
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route43-w0",
+   "call": 1,
+   "group": 80,
+   "map": 104,
+   "want": [
+    80,
+    104
+   ],
+   "pos": [
+    12,
+    61
+   ],
+   "after_step": [
+    4,
+    1
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route43-w1",
+   "call": 1,
+   "group": 80,
+   "map": 104,
+   "want": [
+    80,
+    104
+   ],
+   "pos": [
+    13,
+    62
+   ],
+   "after_step": [
+    13,
+    62
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route43-w2",
+   "call": 1,
+   "group": 80,
+   "map": 104,
+   "want": [
+    80,
+    104
+   ],
+   "pos": [
+    25,
+    48
+   ],
+   "after_step": [
+    25,
+    50
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route43-w3",
+   "call": 1,
+   "group": 80,
+   "map": 104,
+   "want": [
+    80,
+    104
+   ],
+   "pos": [
+    26,
+    48
+   ],
+   "after_step": [
+    26,
+    50
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route43-w4",
+   "call": 1,
+   "group": 80,
+   "map": 104,
+   "want": [
+    80,
+    104
+   ],
+   "pos": [
+    25,
+    39
+   ],
+   "after_step": [
+    4,
+    1
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route43-w5",
+   "call": 1,
+   "group": 80,
+   "map": 104,
+   "want": [
+    80,
+    104
+   ],
+   "pos": [
+    26,
+    40
+   ],
+   "after_step": [
+    26,
+    40
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route43-mid",
+   "call": 1,
+   "group": 80,
+   "map": 104,
+   "want": [
+    80,
+    104
+   ],
+   "pos": [
+    16,
+    32
+   ],
+   "after_step": [
+    16,
+    34
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route43Gatehouse-w0",
+   "call": 1,
+   "group": 80,
+   "map": 105,
+   "want": [
+    80,
+    105
+   ],
+   "pos": [
+    4,
+    13
+   ],
+   "after_step": [
+    25,
+    47
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route43Gatehouse-w1",
+   "call": 1,
+   "group": 80,
+   "map": 105,
+   "want": [
+    80,
+    105
+   ],
+   "pos": [
+    4,
+    2
+   ],
+   "after_step": [
+    4,
+    4
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route43Gatehouse-mid",
+   "call": 1,
+   "group": 80,
+   "map": 105,
+   "want": [
+    80,
+    105
+   ],
+   "pos": [
+    4,
+    7
+   ],
+   "after_step": [
+    4,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route43MahoganyGatehouse-w0",
+   "call": 1,
+   "group": 80,
+   "map": 106,
+   "want": [
+    80,
+    106
+   ],
+   "pos": [
+    4,
+    13
+   ],
+   "after_step": [
+    4,
+    13
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route43MahoganyGatehouse-w1",
+   "call": 1,
+   "group": 80,
+   "map": 106,
+   "want": [
+    80,
+    106
+   ],
+   "pos": [
+    4,
+    2
+   ],
+   "after_step": [
+    4,
+    4
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route43MahoganyGatehouse-mid",
+   "call": 1,
+   "group": 80,
+   "map": 106,
+   "want": [
+    80,
+    106
+   ],
+   "pos": [
+    4,
+    7
+   ],
+   "after_step": [
+    4,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route44-w0",
+   "call": 1,
+   "group": 80,
+   "map": 108,
+   "want": [
+    80,
+    108
+   ],
+   "pos": [
+    89,
+    10
+   ],
+   "after_step": [
+    89,
+    12
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route44-mid",
+   "call": 1,
+   "group": 80,
+   "map": 108,
+   "want": [
+    80,
+    108
+   ],
+   "pos": [
+    48,
+    15
+   ],
+   "after_step": [
+    48,
+    15
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route45-w0",
+   "call": 1,
+   "group": 80,
+   "map": 95,
+   "want": [
+    80,
+    95
+   ],
+   "pos": [
+    10,
+    7
+   ],
+   "after_step": [
+    10,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route45-mid",
+   "call": 1,
+   "group": 80,
+   "map": 95,
+   "want": [
+    80,
+    95
+   ],
+   "pos": [
+    16,
+    80
+   ],
+   "after_step": [
+    16,
+    81
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route46-w0",
+   "call": 1,
+   "group": 80,
+   "map": 96,
+   "want": [
+    80,
+    96
+   ],
+   "pos": [
+    20,
+    10
+   ],
+   "after_step": [
+    20,
+    12
+   ],
+   "passed": true
+  },
+  {
+   "tag": "Route46-mid",
+   "call": 1,
+   "group": 80,
+   "map": 96,
+   "want": [
+    80,
+    96
+   ],
+   "pos": [
+    17,
+    35
+   ],
+   "after_step": [
+    17,
+    37
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SandgemCenterUpstairs-w0",
+   "call": 1,
+   "group": 80,
+   "map": 19,
+   "want": [
+    80,
+    19
+   ],
+   "pos": [
+    1,
+    8
+   ],
+   "after_step": [
+    1,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SandgemCenterUpstairs-mid",
+   "call": 1,
+   "group": 80,
+   "map": 19,
+   "want": [
+    80,
+    19
+   ],
+   "pos": [
+    8,
+    6
+   ],
+   "after_step": [
+    8,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SandgemPokemonCenter-w0",
+   "call": 1,
+   "group": 80,
+   "map": 15,
+   "want": [
+    80,
+    15
+   ],
+   "pos": [
+    8,
+    10
+   ],
+   "after_step": [
+    8,
+    10
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SandgemPokemonCenter-w1",
+   "call": 1,
+   "group": 80,
+   "map": 15,
+   "want": [
+    80,
+    15
+   ],
+   "pos": [
+    9,
+    10
+   ],
+   "after_step": [
+    9,
+    10
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SandgemPokemonCenter-w2",
+   "call": 1,
+   "group": 80,
+   "map": 15,
+   "want": [
+    80,
+    15
+   ],
+   "pos": [
+    1,
+    8
+   ],
+   "after_step": [
+    1,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SandgemPokemonCenter-mid",
+   "call": 1,
+   "group": 80,
+   "map": 15,
+   "want": [
+    80,
+    15
+   ],
+   "pos": [
+    8,
+    6
+   ],
+   "after_step": [
+    8,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SlowpokeWell_B1F-w0",
+   "call": 1,
+   "group": 80,
+   "map": 89,
+   "want": [
+    80,
+    89
+   ],
+   "pos": [
+    42,
+    27
+   ],
+   "after_step": [
+    11,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SlowpokeWell_B1F-w1",
+   "call": 1,
+   "group": 80,
+   "map": 89,
+   "want": [
+    80,
+    89
+   ],
+   "pos": [
+    27,
+    21
+   ],
+   "after_step": [
+    27,
+    23
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SlowpokeWell_B1F-mid",
+   "call": 1,
+   "group": 80,
+   "map": 89,
+   "want": [
+    80,
+    89
+   ],
+   "pos": [
+    32,
+    16
+   ],
+   "after_step": [
+    32,
+    18
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SlowpokeWell_B2F-w0",
+   "call": 1,
+   "group": 80,
+   "map": 90,
+   "want": [
+    80,
+    90
+   ],
+   "pos": [
+    13,
+    20
+   ],
+   "after_step": [
+    13,
+    22
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SlowpokeWell_B2F-w1",
+   "call": 1,
+   "group": 80,
+   "map": 90,
+   "want": [
+    80,
+    90
+   ],
+   "pos": [
+    13,
+    19
+   ],
+   "after_step": [
+    13,
+    20
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SlowpokeWell_B2F-mid",
+   "call": 1,
+   "group": 80,
+   "map": 90,
+   "want": [
+    80,
+    90
+   ],
+   "pos": [
+    16,
+    16
+   ],
+   "after_step": [
+    16,
+    16
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SlowpokeWell_Entrance-w0",
+   "call": 1,
+   "group": 80,
+   "map": 88,
+   "want": [
+    80,
+    88
+   ],
+   "pos": [
+    17,
+    5
+   ],
+   "after_step": [
+    17,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SlowpokeWell_Entrance-w1",
+   "call": 1,
+   "group": 80,
+   "map": 88,
+   "want": [
+    80,
+    88
+   ],
+   "pos": [
+    11,
+    7
+   ],
+   "after_step": [
+    11,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SlowpokeWell_Entrance-mid",
+   "call": 1,
+   "group": 80,
+   "map": 88,
+   "want": [
+    80,
+    88
+   ],
+   "pos": [
+    16,
+    10
+   ],
+   "after_step": [
+    16,
+    10
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower1F-w0",
+   "call": 1,
+   "group": 80,
+   "map": 46,
+   "want": [
+    80,
+    46
+   ],
+   "pos": [
+    11,
+    24
+   ],
+   "after_step": [
+    39,
+    12
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower1F-w1",
+   "call": 1,
+   "group": 80,
+   "map": 46,
+   "want": [
+    80,
+    46
+   ],
+   "pos": [
+    12,
+    25
+   ],
+   "after_step": [
+    12,
+    25
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower1F-w2",
+   "call": 1,
+   "group": 80,
+   "map": 46,
+   "want": [
+    80,
+    46
+   ],
+   "pos": [
+    6,
+    11
+   ],
+   "after_step": [
+    6,
+    13
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower1F-w3",
+   "call": 1,
+   "group": 80,
+   "map": 46,
+   "want": [
+    80,
+    46
+   ],
+   "pos": [
+    20,
+    5
+   ],
+   "after_step": [
+    20,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower1F-w4",
+   "call": 1,
+   "group": 80,
+   "map": 46,
+   "want": [
+    80,
+    46
+   ],
+   "pos": [
+    2,
+    12
+   ],
+   "after_step": [
+    2,
+    14
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower1F-w5",
+   "call": 1,
+   "group": 80,
+   "map": 46,
+   "want": [
+    80,
+    46
+   ],
+   "pos": [
+    2,
+    11
+   ],
+   "after_step": [
+    2,
+    12
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower1F-w6",
+   "call": 1,
+   "group": 80,
+   "map": 46,
+   "want": [
+    80,
+    46
+   ],
+   "pos": [
+    6,
+    10
+   ],
+   "after_step": [
+    6,
+    11
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower1F-w7",
+   "call": 1,
+   "group": 80,
+   "map": 46,
+   "want": [
+    80,
+    46
+   ],
+   "pos": [
+    20,
+    4
+   ],
+   "after_step": [
+    20,
+    5
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower1F-mid",
+   "call": 1,
+   "group": 80,
+   "map": 46,
+   "want": [
+    80,
+    46
+   ],
+   "pos": [
+    11,
+    12
+   ],
+   "after_step": [
+    11,
+    12
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower2F-w0",
+   "call": 1,
+   "group": 80,
+   "map": 57,
+   "want": [
+    80,
+    57
+   ],
+   "pos": [
+    7,
+    10
+   ],
+   "after_step": [
+    7,
+    11
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower2F-w1",
+   "call": 1,
+   "group": 80,
+   "map": 57,
+   "want": [
+    80,
+    57
+   ],
+   "pos": [
+    20,
+    5
+   ],
+   "after_step": [
+    20,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower2F-w2",
+   "call": 1,
+   "group": 80,
+   "map": 57,
+   "want": [
+    80,
+    57
+   ],
+   "pos": [
+    2,
+    12
+   ],
+   "after_step": [
+    2,
+    14
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower2F-w3",
+   "call": 1,
+   "group": 80,
+   "map": 57,
+   "want": [
+    80,
+    57
+   ],
+   "pos": [
+    11,
+    23
+   ],
+   "after_step": [
+    11,
+    24
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower2F-mid",
+   "call": 1,
+   "group": 80,
+   "map": 57,
+   "want": [
+    80,
+    57
+   ],
+   "pos": [
+    11,
+    12
+   ],
+   "after_step": [
+    11,
+    12
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower3F-w0",
+   "call": 1,
+   "group": 80,
+   "map": 58,
+   "want": [
+    80,
+    58
+   ],
+   "pos": [
+    11,
+    23
+   ],
+   "after_step": [
+    11,
+    24
+   ],
+   "passed": true
+  },
+  {
+   "tag": "SproutTower3F-mid",
+   "call": 1,
+   "group": 80,
+   "map": 58,
+   "want": [
+    80,
+    58
+   ],
+   "pos": [
+    11,
+    12
+   ],
+   "after_step": [
+    11,
+    12
+   ],
+   "passed": true
+  },
+  {
+   "tag": "UnionCaveB1F-w0",
+   "call": 1,
+   "group": 80,
+   "map": 68,
+   "want": [
+    80,
+    68
+   ],
+   "pos": [
+    32,
+    35
+   ],
+   "after_step": [
+    32,
+    35
+   ],
+   "passed": true
+  },
+  {
+   "tag": "UnionCaveB1F-w1",
+   "call": 1,
+   "group": 80,
+   "map": 68,
+   "want": [
+    80,
+    68
+   ],
+   "pos": [
+    3,
+    48
+   ],
+   "after_step": [
+    3,
+    48
+   ],
+   "passed": true
+  },
+  {
+   "tag": "UnionCaveB1F-w2",
+   "call": 1,
+   "group": 80,
+   "map": 68,
+   "want": [
+    80,
+    68
+   ],
+   "pos": [
+    30,
+    46
+   ],
+   "after_step": [
+    30,
+    46
+   ],
+   "passed": true
+  },
+  {
+   "tag": "UnionCaveB1F-mid",
+   "call": 1,
+   "group": 80,
+   "map": 68,
+   "want": [
+    80,
+    68
+   ],
+   "pos": [
+    18,
+    28
+   ],
+   "after_step": [
+    18,
+    30
+   ],
+   "passed": true
+  },
+  {
+   "tag": "UnionCaveB2F-w0",
+   "call": 1,
+   "group": 80,
+   "map": 69,
+   "want": [
+    80,
+    69
+   ],
+   "pos": [
+    3,
+    5
+   ],
+   "after_step": [
+    3,
+    5
+   ],
+   "passed": true
+  },
+  {
+   "tag": "UnionCaveB2F-mid",
+   "call": 1,
+   "group": 80,
+   "map": 69,
+   "want": [
+    80,
+    69
+   ],
+   "pos": [
+    19,
+    23
+   ],
+   "after_step": [
+    19,
+    26
+   ],
+   "passed": true
+  },
+  {
+   "tag": "UnionCaveRoute32Entrance-w0",
+   "call": 1,
+   "group": 80,
+   "map": 67,
+   "want": [
+    80,
+    67
+   ],
+   "pos": [
+    28,
+    19
+   ],
+   "after_step": [
+    28,
+    19
+   ],
+   "passed": true
+  },
+  {
+   "tag": "UnionCaveRoute32Entrance-w1",
+   "call": 1,
+   "group": 80,
+   "map": 67,
+   "want": [
+    80,
+    67
+   ],
+   "pos": [
+    4,
+    5
+   ],
+   "after_step": [
+    4,
+    5
+   ],
+   "passed": true
+  },
+  {
+   "tag": "UnionCaveRoute32Entrance-w2",
+   "call": 1,
+   "group": 80,
+   "map": 67,
+   "want": [
+    80,
+    67
+   ],
+   "pos": [
+    8,
+    57
+   ],
+   "after_step": [
+    8,
+    57
+   ],
+   "passed": true
+  },
+  {
+   "tag": "UnionCaveRoute32Entrance-w3",
+   "call": 1,
+   "group": 80,
+   "map": 67,
+   "want": [
+    80,
+    67
+   ],
+   "pos": [
+    28,
+    58
+   ],
+   "after_step": [
+    28,
+    58
+   ],
+   "passed": true
+  },
+  {
+   "tag": "UnionCaveRoute32Entrance-mid",
+   "call": 1,
+   "group": 80,
+   "map": 67,
+   "want": [
+    80,
+    67
+   ],
+   "pos": [
+    17,
+    33
+   ],
+   "after_step": [
+    17,
+    33
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCenterUpstairs-w0",
+   "call": 1,
+   "group": 80,
+   "map": 51,
+   "want": [
+    80,
+    51
+   ],
+   "pos": [
+    15,
+    11
+   ],
+   "after_step": [
+    15,
+    11
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCenterUpstairs-mid",
+   "call": 1,
+   "group": 80,
+   "map": 51,
+   "want": [
+    80,
+    51
+   ],
+   "pos": [
+    8,
+    7
+   ],
+   "after_step": [
+    8,
+    9
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w0",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    73,
+    57
+   ],
+   "after_step": [
+    73,
+    58
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w1",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    6,
+    29
+   ],
+   "after_step": [
+    6,
+    30
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w2",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    39,
+    13
+   ],
+   "after_step": [
+    39,
+    15
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w3",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    57,
+    43
+   ],
+   "after_step": [
+    57,
+    45
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w4",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    31,
+    42
+   ],
+   "after_step": [
+    31,
+    44
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w5",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    21,
+    41
+   ],
+   "after_step": [
+    21,
+    43
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w6",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    49,
+    56
+   ],
+   "after_step": [
+    49,
+    58
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w7",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    11,
+    27
+   ],
+   "after_step": [
+    11,
+    29
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w8",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    10,
+    38
+   ],
+   "after_step": [
+    10,
+    40
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w9",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    26,
+    56
+   ],
+   "after_step": [
+    26,
+    58
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w10",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    36,
+    61
+   ],
+   "after_step": [
+    36,
+    63
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w11",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    56,
+    64
+   ],
+   "after_step": [
+    56,
+    66
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w12",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    73,
+    58
+   ],
+   "after_step": [
+    73,
+    58
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w13",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    6,
+    30
+   ],
+   "after_step": [
+    6,
+    30
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-w14",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    70,
+    43
+   ],
+   "after_step": [
+    70,
+    45
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletCity-mid",
+   "call": 1,
+   "group": 80,
+   "map": 43,
+   "want": [
+    80,
+    43
+   ],
+   "pos": [
+    40,
+    36
+   ],
+   "after_step": [
+    40,
+    38
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletEastGate-w0",
+   "call": 1,
+   "group": 80,
+   "map": 33,
+   "want": [
+    80,
+    33
+   ],
+   "pos": [
+    1,
+    5
+   ],
+   "after_step": [
+    1,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletEastGate-w1",
+   "call": 1,
+   "group": 80,
+   "map": 33,
+   "want": [
+    80,
+    33
+   ],
+   "pos": [
+    1,
+    5
+   ],
+   "after_step": [
+    1,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletEastGate-w2",
+   "call": 1,
+   "group": 80,
+   "map": 33,
+   "want": [
+    80,
+    33
+   ],
+   "pos": [
+    11,
+    5
+   ],
+   "after_step": [
+    11,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletEastGate-mid",
+   "call": 1,
+   "group": 80,
+   "map": 33,
+   "want": [
+    80,
+    33
+   ],
+   "pos": [
+    6,
+    4
+   ],
+   "after_step": [
+    6,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletHouse1-w0",
+   "call": 1,
+   "group": 80,
+   "map": 52,
+   "want": [
+    80,
+    52
+   ],
+   "pos": [
+    4,
+    8
+   ],
+   "after_step": [
+    11,
+    26
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletHouse1-mid",
+   "call": 1,
+   "group": 80,
+   "map": 52,
+   "want": [
+    80,
+    52
+   ],
+   "pos": [
+    5,
+    6
+   ],
+   "after_step": [
+    5,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletHouse2-w0",
+   "call": 1,
+   "group": 80,
+   "map": 53,
+   "want": [
+    80,
+    53
+   ],
+   "pos": [
+    4,
+    8
+   ],
+   "after_step": [
+    10,
+    37
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletHouse2-mid",
+   "call": 1,
+   "group": 80,
+   "map": 53,
+   "want": [
+    80,
+    53
+   ],
+   "pos": [
+    5,
+    5
+   ],
+   "after_step": [
+    5,
+    5
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletHouse3-w0",
+   "call": 1,
+   "group": 80,
+   "map": 54,
+   "want": [
+    80,
+    54
+   ],
+   "pos": [
+    4,
+    8
+   ],
+   "after_step": [
+    26,
+    55
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletHouse3-mid",
+   "call": 1,
+   "group": 80,
+   "map": 54,
+   "want": [
+    80,
+    54
+   ],
+   "pos": [
+    5,
+    5
+   ],
+   "after_step": [
+    5,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletHouse4-w0",
+   "call": 1,
+   "group": 80,
+   "map": 55,
+   "want": [
+    80,
+    55
+   ],
+   "pos": [
+    4,
+    8
+   ],
+   "after_step": [
+    36,
+    60
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletHouse4-mid",
+   "call": 1,
+   "group": 80,
+   "map": 55,
+   "want": [
+    80,
+    55
+   ],
+   "pos": [
+    5,
+    5
+   ],
+   "after_step": [
+    5,
+    7
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletHouse5-w0",
+   "call": 1,
+   "group": 80,
+   "map": 56,
+   "want": [
+    80,
+    56
+   ],
+   "pos": [
+    4,
+    8
+   ],
+   "after_step": [
+    56,
+    63
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletHouse5-mid",
+   "call": 1,
+   "group": 80,
+   "map": 56,
+   "want": [
+    80,
+    56
+   ],
+   "pos": [
+    5,
+    4
+   ],
+   "after_step": [
+    5,
+    4
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletHouse6-w0",
+   "call": 1,
+   "group": 80,
+   "map": 62,
+   "want": [
+    80,
+    62
+   ],
+   "pos": [
+    4,
+    8
+   ],
+   "after_step": [
+    70,
+    42
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletHouse6-mid",
+   "call": 1,
+   "group": 80,
+   "map": 62,
+   "want": [
+    80,
+    62
+   ],
+   "pos": [
+    5,
+    4
+   ],
+   "after_step": [
+    5,
+    4
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletLectureHall-w0",
+   "call": 1,
+   "group": 80,
+   "map": 48,
+   "want": [
+    80,
+    48
+   ],
+   "pos": [
+    8,
+    25
+   ],
+   "after_step": [
+    8,
+    25
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletLectureHall-mid",
+   "call": 1,
+   "group": 80,
+   "map": 48,
+   "want": [
+    80,
+    48
+   ],
+   "pos": [
+    8,
+    13
+   ],
+   "after_step": [
+    8,
+    15
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletMart-w0",
+   "call": 1,
+   "group": 80,
+   "map": 49,
+   "want": [
+    80,
+    49
+   ],
+   "pos": [
+    4,
+    11
+   ],
+   "after_step": [
+    4,
+    11
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletMart-w1",
+   "call": 1,
+   "group": 80,
+   "map": 49,
+   "want": [
+    80,
+    49
+   ],
+   "pos": [
+    5,
+    11
+   ],
+   "after_step": [
+    5,
+    11
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletMart-mid",
+   "call": 1,
+   "group": 80,
+   "map": 49,
+   "want": [
+    80,
+    49
+   ],
+   "pos": [
+    8,
+    6
+   ],
+   "after_step": [
+    8,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletPokemonCenter-w0",
+   "call": 1,
+   "group": 80,
+   "map": 50,
+   "want": [
+    80,
+    50
+   ],
+   "pos": [
+    8,
+    19
+   ],
+   "after_step": [
+    8,
+    19
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletPokemonCenter-w1",
+   "call": 1,
+   "group": 80,
+   "map": 50,
+   "want": [
+    80,
+    50
+   ],
+   "pos": [
+    9,
+    19
+   ],
+   "after_step": [
+    9,
+    19
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletPokemonCenter-w2",
+   "call": 1,
+   "group": 80,
+   "map": 50,
+   "want": [
+    80,
+    50
+   ],
+   "pos": [
+    15,
+    17
+   ],
+   "after_step": [
+    15,
+    17
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletPokemonCenter-mid",
+   "call": 1,
+   "group": 80,
+   "map": 50,
+   "want": [
+    80,
+    50
+   ],
+   "pos": [
+    8,
+    11
+   ],
+   "after_step": [
+    8,
+    11
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletUniversity-w0",
+   "call": 1,
+   "group": 80,
+   "map": 47,
+   "want": [
+    80,
+    47
+   ],
+   "pos": [
+    15,
+    11
+   ],
+   "after_step": [
+    15,
+    11
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletUniversity-mid",
+   "call": 1,
+   "group": 80,
+   "map": 47,
+   "want": [
+    80,
+    47
+   ],
+   "pos": [
+    13,
+    5
+   ],
+   "after_step": [
+    13,
+    5
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletWestGate-w0",
+   "passed": false
+  },
+  {
+   "tag": "VioletWestGate-w1",
+   "passed": false
+  },
+  {
+   "tag": "VioletWestGate-w2",
+   "call": 1,
+   "group": 80,
+   "map": 45,
+   "want": [
+    80,
+    45
+   ],
+   "pos": [
+    11,
+    5
+   ],
+   "after_step": [
+    11,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "tag": "VioletWestGate-mid",
+   "call": 1,
+   "group": 80,
+   "map": 45,
+   "want": [
+    80,
+    45
+   ],
+   "pos": [
+    6,
+    4
+   ],
+   "after_step": [
+    6,
+    6
+   ],
+   "passed": true
+  }
+ ]
+}

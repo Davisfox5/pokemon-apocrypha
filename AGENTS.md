@@ -113,9 +113,6 @@ rules above. Use the [detailed cleanup method](docs/GBA_MAP_RECONSTRUCTION.md#na
   below), not the original's own texture. Buildings are the exception: they are the
   original's own models and textures (see "Buildings and props" below). Repair joins
   locally. Retain texture detail during palette reduction.
-- Preserve the original wall/cap texture and shading treatment. Repair joins
-  locally and inspect the cap, front/side faces and corners as one continuous
-  surface. Retain texture detail during palette reduction.
 - Derive connected terrain levels from the original-game reference before choosing
   rock tiles. Record which side of every face is high and low. Opposite sides of
   the same raised surface must rise toward its interior; match directional side
@@ -136,9 +133,6 @@ rules above. Use the [detailed cleanup method](docs/GBA_MAP_RECONSTRUCTION.md#na
 - Fit reused art to the receiving location: width, height, baseline, wall depth,
   shoulders, approach and adjacent corners. Rebuild the complete join when needed.
   An approved entrance or building still needs local seam/footprint inspection.
-- Use original-game textures and accepted shared art. Preserve tree footprints
-  and complete canopies, coherent grass borders, cliff tops/faces, stair axis,
-  shore lips and dock grain. Reuse the approved Violet Center and shared Pokémart.
 - Tall grass defaults to the whole-cell piece: the Johto catalog's G15
   (`gba/art/johto-common/scenery/source/G15.png`) on every tall-grass cell. The
   edge pieces G00-G14 are trimmed on the sides with no tall grass beside them,
@@ -186,6 +180,7 @@ rules above. Use the [detailed cleanup method](docs/GBA_MAP_RECONSTRUCTION.md#na
 
 Owner rule (2026-11-25): read [docs/maps/GATEHOUSE_TREES.md](docs/maps/GATEHOUSE_TREES.md) before placing
 or changing trees near any gatehouse.
+
 ## Converting a Gen 4 map: convert elements, not pixels
 
 Owner-praised method, Blackthorn City, 2026-10-22: it reached near-acceptance in a few
