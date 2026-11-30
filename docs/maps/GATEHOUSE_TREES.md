@@ -47,3 +47,10 @@ showing it: capture the screen with the player on the stair cell.
   had no row under it until 2026-11-29 (`tools/gba/maps/gate_far_side/route31_under_row.py`).
 - Capture the player standing on each stair cell. The player must be drawn on top of the stairs: stair
   cells use the covered layer type, never normal.
+- Run `tools/gba/maps/gate_far_side/depth_check.py ENGINE OUT` for every gate exterior (add the gate to its
+  `GATES` list). It captures the player on each stair cell walking in, walked out of the gate, and turned
+  up and down, and fails if any pixel of the sprite is hidden by the map's top layer. The cell above the
+  upper stair holds the end of the gate's wing: it must be solid and use the covered layer type.
+- The same run walks up and down beside the gate, trying to walk toward it on every row, and fails if the
+  player reaches a cell inside the gate's block or the map's edge behind it. Cells that hold any part of
+  the gate (wing, stair top) are solid.
