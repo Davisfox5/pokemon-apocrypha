@@ -109,6 +109,11 @@ rules above. Use the [detailed cleanup method](docs/GBA_MAP_RECONSTRUCTION.md#na
   art, palettes and generators stay local to Union Cave. Visual acceptance remains
   with the owner.
 
+### Trees round a gatehouse
+
+Owner rule (2026-11-25): read [docs/maps/GATEHOUSE_TREES.md](docs/maps/GATEHOUSE_TREES.md) before placing
+or changing trees near any gatehouse.
+
 ## Ownership and autonomy
 
 - Owner: story, creative direction, visual review, playtesting, approval/revisions.
