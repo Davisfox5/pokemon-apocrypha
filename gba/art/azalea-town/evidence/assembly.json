@@ -349,46 +349,6 @@
       4
     ],
     [
-      40,
-      4
-    ],
-    [
-      42,
-      4
-    ],
-    [
-      44,
-      4
-    ],
-    [
-      46,
-      4
-    ],
-    [
-      48,
-      4
-    ],
-    [
-      50,
-      4
-    ],
-    [
-      52,
-      4
-    ],
-    [
-      54,
-      4
-    ],
-    [
-      56,
-      4
-    ],
-    [
-      58,
-      4
-    ],
-    [
       60,
       4
     ],
@@ -414,10 +374,6 @@
     ],
     [
       8,
-      6
-    ],
-    [
-      20,
       6
     ],
     [
@@ -441,22 +397,6 @@
       6
     ],
     [
-      40,
-      6
-    ],
-    [
-      54,
-      6
-    ],
-    [
-      56,
-      6
-    ],
-    [
-      58,
-      6
-    ],
-    [
       60,
       6
     ],
@@ -482,10 +422,6 @@
     ],
     [
       8,
-      8
-    ],
-    [
-      19,
       8
     ],
     [
@@ -509,22 +445,6 @@
       8
     ],
     [
-      40,
-      8
-    ],
-    [
-      54,
-      8
-    ],
-    [
-      56,
-      8
-    ],
-    [
-      58,
-      8
-    ],
-    [
       60,
       8
     ],
@@ -557,22 +477,6 @@
       10
     ],
     [
-      40,
-      10
-    ],
-    [
-      54,
-      10
-    ],
-    [
-      56,
-      10
-    ],
-    [
-      58,
-      10
-    ],
-    [
       60,
       10
     ],
@@ -585,22 +489,6 @@
       12
     ],
     [
-      40,
-      12
-    ],
-    [
-      54,
-      12
-    ],
-    [
-      56,
-      12
-    ],
-    [
-      58,
-      12
-    ],
-    [
       60,
       12
     ],
@@ -609,36 +497,12 @@
       12
     ],
     [
-      54,
-      14
-    ],
-    [
-      56,
-      14
-    ],
-    [
-      58,
-      14
-    ],
-    [
       60,
       14
     ],
     [
       62,
       14
-    ],
-    [
-      54,
-      16
-    ],
-    [
-      56,
-      16
-    ],
-    [
-      58,
-      16
     ],
     [
       60,
@@ -650,30 +514,6 @@
     ],
     [
       38,
-      18
-    ],
-    [
-      40,
-      18
-    ],
-    [
-      42,
-      18
-    ],
-    [
-      44,
-      18
-    ],
-    [
-      54,
-      18
-    ],
-    [
-      56,
-      18
-    ],
-    [
-      58,
       18
     ],
     [
@@ -709,30 +549,6 @@
       20
     ],
     [
-      40,
-      20
-    ],
-    [
-      42,
-      20
-    ],
-    [
-      44,
-      20
-    ],
-    [
-      54,
-      20
-    ],
-    [
-      56,
-      20
-    ],
-    [
-      58,
-      20
-    ],
-    [
       60,
       20
     ],
@@ -762,18 +578,6 @@
     ],
     [
       38,
-      22
-    ],
-    [
-      40,
-      22
-    ],
-    [
-      42,
-      22
-    ],
-    [
-      44,
       22
     ],
     [
@@ -1119,12 +923,158 @@
     [
       62,
       30
+    ],
+    [
+      0,
+      12
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      6,
+      12
+    ],
+    [
+      6,
+      14
+    ],
+    [
+      40,
+      4
+    ],
+    [
+      42,
+      4
+    ],
+    [
+      44,
+      4
+    ],
+    [
+      46,
+      4
+    ],
+    [
+      48,
+      4
+    ],
+    [
+      50,
+      4
+    ],
+    [
+      52,
+      4
+    ],
+    [
+      54,
+      4
+    ],
+    [
+      56,
+      4
+    ],
+    [
+      58,
+      4
+    ],
+    [
+      41,
+      6
+    ],
+    [
+      55,
+      6
+    ],
+    [
+      57,
+      6
+    ],
+    [
+      41,
+      8
+    ],
+    [
+      55,
+      8
+    ],
+    [
+      57,
+      8
+    ],
+    [
+      41,
+      10
+    ],
+    [
+      57,
+      10
+    ],
+    [
+      41,
+      12
+    ],
+    [
+      55,
+      12
+    ],
+    [
+      57,
+      12
+    ],
+    [
+      41,
+      14
+    ],
+    [
+      55,
+      14
+    ],
+    [
+      57,
+      14
+    ],
+    [
+      55,
+      16
+    ],
+    [
+      57,
+      16
+    ],
+    [
+      55,
+      18
+    ],
+    [
+      57,
+      18
+    ],
+    [
+      55,
+      20
+    ],
+    [
+      57,
+      20
     ]
   ],
-  "tree_count": 277,
+  "tree_count": 263,
   "overlapping_tree_roots": 0,
   "placements": [
     {
+      "name": "gate-P04",
+      "x": 112,
+      "y": 304,
+      "role": "Short shared rail joins gate base to the southern forest"
+    },
+    {
       "name": "tree",
       "x": 0,
       "y": 0,
@@ -1630,66 +1580,6 @@
     },
     {
       "name": "tree",
-      "x": 640,
-      "y": 64,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 672,
-      "y": 64,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 704,
-      "y": 64,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 736,
-      "y": 64,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 768,
-      "y": 64,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 800,
-      "y": 64,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 832,
-      "y": 64,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 864,
-      "y": 64,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 896,
-      "y": 64,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 928,
-      "y": 64,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
       "x": 960,
       "y": 64,
       "role": "aligned shared forest"
@@ -1727,12 +1617,6 @@
     {
       "name": "tree",
       "x": 128,
-      "y": 96,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 320,
       "y": 96,
       "role": "aligned shared forest"
     },
@@ -1768,30 +1652,6 @@
     },
     {
       "name": "tree",
-      "x": 640,
-      "y": 96,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 864,
-      "y": 96,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 896,
-      "y": 96,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 928,
-      "y": 96,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
       "x": 960,
       "y": 96,
       "role": "aligned shared forest"
@@ -1829,12 +1689,6 @@
     {
       "name": "tree",
       "x": 128,
-      "y": 128,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 304,
       "y": 128,
       "role": "aligned shared forest"
     },
@@ -1870,30 +1724,6 @@
     },
     {
       "name": "tree",
-      "x": 640,
-      "y": 128,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 864,
-      "y": 128,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 896,
-      "y": 128,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 928,
-      "y": 128,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
       "x": 960,
       "y": 128,
       "role": "aligned shared forest"
@@ -1942,30 +1772,6 @@
     },
     {
       "name": "tree",
-      "x": 640,
-      "y": 160,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 864,
-      "y": 160,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 896,
-      "y": 160,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 928,
-      "y": 160,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
       "x": 960,
       "y": 160,
       "role": "aligned shared forest"
@@ -1984,30 +1790,6 @@
     },
     {
       "name": "tree",
-      "x": 640,
-      "y": 192,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 864,
-      "y": 192,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 896,
-      "y": 192,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 928,
-      "y": 192,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
       "x": 960,
       "y": 192,
       "role": "aligned shared forest"
@@ -2020,24 +1802,6 @@
     },
     {
       "name": "tree",
-      "x": 864,
-      "y": 224,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 896,
-      "y": 224,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 928,
-      "y": 224,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
       "x": 960,
       "y": 224,
       "role": "aligned shared forest"
@@ -2046,24 +1810,6 @@
       "name": "tree",
       "x": 992,
       "y": 224,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 864,
-      "y": 256,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 896,
-      "y": 256,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 928,
-      "y": 256,
       "role": "aligned shared forest"
     },
     {
@@ -2081,42 +1827,6 @@
     {
       "name": "tree",
       "x": 608,
-      "y": 288,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 640,
-      "y": 288,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 672,
-      "y": 288,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 704,
-      "y": 288,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 864,
-      "y": 288,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 896,
-      "y": 288,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 928,
       "y": 288,
       "role": "aligned shared forest"
     },
@@ -2170,42 +1880,6 @@
     },
     {
       "name": "tree",
-      "x": 640,
-      "y": 320,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 672,
-      "y": 320,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 704,
-      "y": 320,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 864,
-      "y": 320,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 896,
-      "y": 320,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 928,
-      "y": 320,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
       "x": 960,
       "y": 320,
       "role": "aligned shared forest"
@@ -2249,24 +1923,6 @@
     {
       "name": "tree",
       "x": 608,
-      "y": 352,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 640,
-      "y": 352,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 672,
-      "y": 352,
-      "role": "aligned shared forest"
-    },
-    {
-      "name": "tree",
-      "x": 704,
       "y": 352,
       "role": "aligned shared forest"
     },
@@ -2785,6 +2441,48 @@
       "x": 992,
       "y": 480,
       "role": "aligned shared forest"
+    },
+    {
+      "name": "tree",
+      "x": 0,
+      "y": 192,
+      "role": "Aligned forest extension behind gate roof; clear of building wall footprint"
+    },
+    {
+      "name": "tree",
+      "x": 32,
+      "y": 192,
+      "role": "Aligned forest extension behind gate roof; clear of building wall footprint"
+    },
+    {
+      "name": "tree",
+      "x": 64,
+      "y": 192,
+      "role": "Aligned forest extension behind gate roof; clear of building wall footprint"
+    },
+    {
+      "name": "tree",
+      "x": 96,
+      "y": 192,
+      "role": "Aligned forest extension behind gate roof; clear of building wall footprint"
+    },
+    {
+      "name": "tree",
+      "x": 96,
+      "y": 224,
+      "role": "Aligned forest extension behind gate roof; clear of building wall footprint"
+    },
+    {
+      "name": "kurt-firewood",
+      "x": 272,
+      "y": 112,
+      "role": "Owner proposal: large rear firewood stack"
+    },
+    {
+      "name": "kurt-kiln",
+      "x": 256,
+      "y": 128,
+      "role": "Owner proposal: attached masonry kiln and chimney"
     },
     {
       "name": "kurt",
@@ -2823,34 +2521,10 @@
       "role": "shared building"
     },
     {
-      "name": "well",
-      "x": 736,
-      "y": 192,
-      "role": "Azalea local architecture"
-    },
-    {
-      "name": "logs",
-      "x": 280,
-      "y": 128,
-      "role": "HGSS woodpiles beside Kurt"
-    },
-    {
       "name": "boulder",
       "x": 136,
       "y": 192,
       "role": "exact native rock before foliage; two-layer encoding"
-    },
-    {
-      "name": "boulder",
-      "x": 648,
-      "y": 216,
-      "role": "exact native rock before foliage; two-layer encoding"
-    },
-    {
-      "name": "small-boulder",
-      "x": 728,
-      "y": 240,
-      "role": "stone foreground on source lawn"
     },
     {
       "name": "P09-native",
@@ -2868,12 +2542,6 @@
       "name": "P12",
       "x": 472,
       "y": 248,
-      "role": "shared town prop"
-    },
-    {
-      "name": "P13",
-      "x": 736,
-      "y": 256,
       "role": "shared town prop"
     },
     {
@@ -2931,24 +2599,6 @@
       "role": "shared flower cluster"
     },
     {
-      "name": "F01",
-      "x": 800,
-      "y": 304,
-      "role": "shared flower cluster"
-    },
-    {
-      "name": "F01",
-      "x": 816,
-      "y": 304,
-      "role": "shared flower cluster"
-    },
-    {
-      "name": "F01",
-      "x": 832,
-      "y": 304,
-      "role": "shared flower cluster"
-    },
-    {
       "name": "L11",
       "x": 160,
       "y": 208,
@@ -2967,404 +2617,259 @@
       "role": "south ledge"
     },
     {
-      "name": "L11",
-      "x": 720,
-      "y": 320,
-      "role": "south ledge"
+      "name": "tree",
+      "x": 640,
+      "y": 64,
+      "role": "HGSS woods / complete independent T01 roots"
     },
     {
-      "name": "L12",
+      "name": "tree",
+      "x": 672,
+      "y": 64,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 704,
+      "y": 64,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
       "x": 736,
-      "y": 320,
-      "role": "south ledge"
+      "y": 64,
+      "role": "HGSS woods / complete independent T01 roots"
     },
     {
-      "name": "L12",
-      "x": 752,
-      "y": 320,
-      "role": "south ledge"
-    },
-    {
-      "name": "L13",
+      "name": "tree",
       "x": 768,
-      "y": 320,
-      "role": "south ledge"
+      "y": 64,
+      "role": "HGSS woods / complete independent T01 roots"
     },
     {
-      "name": "L11",
+      "name": "tree",
       "x": 800,
-      "y": 320,
-      "role": "south ledge"
+      "y": 64,
+      "role": "HGSS woods / complete independent T01 roots"
     },
     {
-      "name": "L12",
-      "x": 816,
-      "y": 320,
-      "role": "south ledge"
+      "name": "tree",
+      "x": 832,
+      "y": 64,
+      "role": "HGSS woods / complete independent T01 roots"
     },
     {
-      "name": "L12",
+      "name": "tree",
+      "x": 864,
+      "y": 64,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 896,
+      "y": 64,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 928,
+      "y": 64,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 656,
+      "y": 96,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 880,
+      "y": 96,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 912,
+      "y": 96,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 656,
+      "y": 128,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 880,
+      "y": 128,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 912,
+      "y": 128,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 656,
+      "y": 160,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 912,
+      "y": 160,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 656,
+      "y": 192,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 880,
+      "y": 192,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 912,
+      "y": 192,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 656,
+      "y": 224,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 880,
+      "y": 224,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 912,
+      "y": 224,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 880,
+      "y": 256,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 912,
+      "y": 256,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 880,
+      "y": 288,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 912,
+      "y": 288,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 880,
+      "y": 320,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "tree",
+      "x": 912,
+      "y": 320,
+      "role": "HGSS woods / complete independent T01 roots"
+    },
+    {
+      "name": "well",
+      "x": 744,
+      "y": 184,
+      "role": "Existing transparent well master; front approaches HGSS cell49,8"
+    },
+    {
+      "name": "P13",
+      "x": 744,
+      "y": 296,
+      "role": "Original HGSS sign anchor48.5,13.5"
+    },
+    {
+      "name": "boulder",
+      "x": 648,
+      "y": 272,
+      "role": "Original HGSS rock01 boulder west of well"
+    },
+    {
+      "name": "well-small-stone",
+      "x": 736,
+      "y": 288,
+      "role": "Stone beside original southern wall / sign"
+    },
+    {
+      "name": "F01",
       "x": 832,
       "y": 320,
-      "role": "south ledge"
+      "role": "HGSS flower03 cell with shared native flowers"
     },
     {
-      "name": "L12",
+      "name": "F01",
       "x": 848,
       "y": 320,
-      "role": "south ledge"
+      "role": "HGSS flower03 cell with shared native flowers"
     },
     {
-      "name": "L13",
+      "name": "F01",
       "x": 864,
       "y": 320,
-      "role": "south ledge"
+      "role": "HGSS flower03 cell with shared native flowers"
+    },
+    {
+      "name": "F01",
+      "x": 832,
+      "y": 336,
+      "role": "HGSS flower03 cell with shared native flowers"
+    },
+    {
+      "name": "F01",
+      "x": 848,
+      "y": 336,
+      "role": "HGSS flower03 cell with shared native flowers"
+    },
+    {
+      "name": "F01",
+      "x": 864,
+      "y": 336,
+      "role": "HGSS flower03 cell with shared native flowers"
+    },
+    {
+      "name": "F01",
+      "x": 848,
+      "y": 352,
+      "role": "HGSS flower03 cell with shared native flowers"
+    },
+    {
+      "name": "F01",
+      "x": 864,
+      "y": 352,
+      "role": "HGSS flower03 cell with shared native flowers"
     }
   ],
-  "rock_placements": [
-    {
-      "tile": "R02",
-      "x": 43,
-      "y": 7,
-      "mirror": false
-    },
-    {
-      "tile": "R04",
-      "x": 44,
-      "y": 7,
-      "mirror": false
-    },
-    {
-      "tile": "R02",
-      "x": 45,
-      "y": 7,
-      "mirror": false
-    },
-    {
-      "tile": "R04",
-      "x": 46,
-      "y": 7,
-      "mirror": false
-    },
-    {
-      "tile": "R02",
-      "x": 47,
-      "y": 7,
-      "mirror": false
-    },
-    {
-      "tile": "R04",
-      "x": 48,
-      "y": 7,
-      "mirror": false
-    },
-    {
-      "tile": "R02",
-      "x": 49,
-      "y": 7,
-      "mirror": false
-    },
-    {
-      "tile": "R04",
-      "x": 50,
-      "y": 7,
-      "mirror": false
-    },
-    {
-      "tile": "R02",
-      "x": 51,
-      "y": 7,
-      "mirror": false
-    },
-    {
-      "tile": "R04",
-      "x": 52,
-      "y": 7,
-      "mirror": false
-    },
-    {
-      "tile": "R02",
-      "x": 53,
-      "y": 7,
-      "mirror": false
-    },
-    {
-      "tile": "R05",
-      "x": 43,
-      "y": 7,
-      "mirror": false
-    },
-    {
-      "tile": "R10",
-      "x": 53,
-      "y": 7,
-      "mirror": false
-    },
-    {
-      "tile": "R12",
-      "x": 43,
-      "y": 8,
-      "mirror": false
-    },
-    {
-      "tile": "R12",
-      "x": 53,
-      "y": 8,
-      "mirror": true
-    },
-    {
-      "tile": "R11",
-      "x": 43,
-      "y": 9,
-      "mirror": false
-    },
-    {
-      "tile": "R11",
-      "x": 53,
-      "y": 9,
-      "mirror": true
-    },
-    {
-      "tile": "R12",
-      "x": 43,
-      "y": 10,
-      "mirror": false
-    },
-    {
-      "tile": "R12",
-      "x": 53,
-      "y": 10,
-      "mirror": true
-    },
-    {
-      "tile": "R11",
-      "x": 43,
-      "y": 11,
-      "mirror": false
-    },
-    {
-      "tile": "R11",
-      "x": 53,
-      "y": 11,
-      "mirror": true
-    },
-    {
-      "tile": "R12",
-      "x": 43,
-      "y": 12,
-      "mirror": false
-    },
-    {
-      "tile": "R12",
-      "x": 53,
-      "y": 12,
-      "mirror": true
-    },
-    {
-      "tile": "R11",
-      "x": 43,
-      "y": 13,
-      "mirror": false
-    },
-    {
-      "tile": "R11",
-      "x": 53,
-      "y": 13,
-      "mirror": true
-    },
-    {
-      "tile": "R12",
-      "x": 43,
-      "y": 14,
-      "mirror": false
-    },
-    {
-      "tile": "R12",
-      "x": 53,
-      "y": 14,
-      "mirror": true
-    },
-    {
-      "tile": "R11",
-      "x": 43,
-      "y": 15,
-      "mirror": false
-    },
-    {
-      "tile": "R11",
-      "x": 53,
-      "y": 15,
-      "mirror": true
-    },
-    {
-      "tile": "R04",
-      "x": 44,
-      "y": 8,
-      "mirror": false
-    },
-    {
-      "tile": "R02",
-      "x": 45,
-      "y": 8,
-      "mirror": false
-    },
-    {
-      "tile": "R04",
-      "x": 46,
-      "y": 8,
-      "mirror": false
-    },
-    {
-      "tile": "R02",
-      "x": 47,
-      "y": 8,
-      "mirror": false
-    },
-    {
-      "tile": "R04",
-      "x": 48,
-      "y": 8,
-      "mirror": false
-    },
-    {
-      "tile": "R02",
-      "x": 49,
-      "y": 8,
-      "mirror": false
-    },
-    {
-      "tile": "R04",
-      "x": 50,
-      "y": 8,
-      "mirror": false
-    },
-    {
-      "tile": "R02",
-      "x": 51,
-      "y": 8,
-      "mirror": false
-    },
-    {
-      "tile": "R05",
-      "x": 44,
-      "y": 8,
-      "mirror": false
-    },
-    {
-      "tile": "R11",
-      "x": 44,
-      "y": 9,
-      "mirror": false
-    },
-    {
-      "tile": "R12",
-      "x": 44,
-      "y": 10,
-      "mirror": false
-    },
-    {
-      "tile": "R11",
-      "x": 44,
-      "y": 11,
-      "mirror": false
-    },
-    {
-      "tile": "R12",
-      "x": 44,
-      "y": 12,
-      "mirror": false
-    },
-    {
-      "tile": "R11",
-      "x": 44,
-      "y": 13,
-      "mirror": false
-    },
-    {
-      "tile": "R12",
-      "x": 44,
-      "y": 14,
-      "mirror": false
-    },
-    {
-      "tile": "R11",
-      "x": 44,
-      "y": 15,
-      "mirror": false
-    },
-    {
-      "tile": "R04",
-      "x": 46,
-      "y": 10,
-      "mirror": false
-    },
-    {
-      "tile": "R02",
-      "x": 47,
-      "y": 10,
-      "mirror": false
-    },
-    {
-      "tile": "R04",
-      "x": 48,
-      "y": 10,
-      "mirror": false
-    },
-    {
-      "tile": "R02",
-      "x": 49,
-      "y": 10,
-      "mirror": false
-    },
-    {
-      "tile": "R04",
-      "x": 50,
-      "y": 10,
-      "mirror": false
-    },
-    {
-      "tile": "R02",
-      "x": 51,
-      "y": 10,
-      "mirror": false
-    },
-    {
-      "tile": "R10",
-      "x": 51,
-      "y": 10,
-      "mirror": false
-    },
-    {
-      "tile": "R11",
-      "x": 51,
-      "y": 11,
-      "mirror": true
-    },
-    {
-      "tile": "R12",
-      "x": 51,
-      "y": 12,
-      "mirror": true
-    },
-    {
-      "tile": "R11",
-      "x": 51,
-      "y": 13,
-      "mirror": true
-    },
-    {
-      "tile": "R12",
-      "x": 51,
-      "y": 14,
-      "mirror": true
-    },
-    {
-      "tile": "R11",
-      "x": 51,
-      "y": 15,
-      "mirror": true
-    }
-  ],
+  "rock_placements": [],
   "buildings": [
     [
       "kurt",
@@ -3452,11 +2957,13 @@
     "small-boulder": 0
   },
   "palettes": 13,
-  "glyphs": 932,
-  "metatiles": 397,
+  "glyphs": 992,
+  "metatiles": 445,
   "limits": [
     "Exterior only; no building/well interiors or campaign NPCs invented.",
     "Route33/Ilex connections remain closed for separate integration; Route33 source untouched.",
     "Source occluded ground is inferred from adjacent materials."
-  ]
+  ],
+  "owner_adaptation": "Proposed ten-year Kurt property growth: attached kiln and chimney, tight end-on rear firewood stack, exactly two removed complete trees and connected side-yard path.",
+  "well_geometry": "source/well-scene/ledger.json"
 }

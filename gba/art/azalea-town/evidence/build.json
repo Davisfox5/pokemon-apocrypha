@@ -1,13 +1,13 @@
 {
-  "source_commit": "d822306675e15abe67c85235d9faf8d6e676d449",
+  "source_commit": "4d8fbbfa033a4703a3df5df4d6751c07fed10f4b",
   "source_branch": "codex/azalea-town",
   "base_engine": "eb15d8923401af86bb12670c6627c2bfba1e3d0a",
-  "ROM_sha256": "a4264c25005267d61e5b8965e2345fd753e9c02d2f47a8e0d082d1e1d9b1d913",
+  "ROM_sha256": "066d01f9fd3f8c3f410df5971ddf798cec4c6403f4676a0f17b7a4f11be566a9",
   "ROM_bytes": 33554432,
   "toolchain": "Debian Arm GNU14.2.1",
   "Porymap": "6.3.1 actual offscreen project export",
   "mGBA": "libmGBA0.10.5 headless",
-  "runtime_observations": 28,
+  "runtime_observations": 48,
   "phases": [
     {
       "phase": "write",
