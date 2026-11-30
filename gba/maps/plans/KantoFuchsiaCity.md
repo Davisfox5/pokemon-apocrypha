@@ -183,7 +183,7 @@ hidden Nugget, the cut tree and Apricorn objects' scripts.
 ## G4 Gate
 
 `evidence/gate/KantoFuchsiaCity.gate.json`: build, glitch, budget, seams, warps, walk, porymap all pass.
-Budget: 766 of 1,024 tiles, 426 metatiles, 13 palettes; 93.2% of pixels keep their exact 5-bit colour
+Budget: 780 of 1,024 tiles, 438 metatiles, 13 palettes; 93.2% of pixels keep their exact 5-bit colour
 (`evidence/pack.json`); the C06 Center is exact. Walk: 123 cells in `adapt_walk`, each kind explained in the
 gate file's notes.
 
@@ -229,3 +229,12 @@ cut tree and Apricorn tree are not placed (objects, out of this pass).
 - 2026-11-30: two things left, both done. Flower gardens: their ground is lawn in the hedge's shade (was a flat
   dark slab); the soil beds are planted in a stagger so the soil shows. Lamps: HGSS's model 333 has no post, so
   the 12 lamps are Rustboro's street lamp (Emerald, as in Saffron), one cell by two, foot cell solid.
+- 2026-11-30: owner asked for a full depth and collision check (buildings sat on the player's head; a review frame
+  showed the player on a tree). Found and fixed: every metatile was layer type NORMAL, so a building's wall was
+  drawn over the head of a player standing south of it. Now every solid cell is COVERED, and an open cell's
+  top-layer art is over the player only when its owner's foot row is further south (`pack.depth`). The tree
+  frame was a review capture placed on a blocked cell (42, 33); no open cell carries a tree. `runtime.py` now
+  refuses review spots on solid cells and walks into 54 solid cells of every kind. Audit of all 4,096 cells:
+  `evidence/depth-collision.json`, `evidence/collision-depth-map.png`, `evidence/depth-sheet.png`. Two trees
+  planted on HGSS's woods cells (23-26, 62-63), which were blocked lawn. Still blocked plain lawn: the Route 19
+  exit (19-20, 61) and (17-22, 62-63), until that gatehouse exists.

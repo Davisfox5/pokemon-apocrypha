@@ -1,7 +1,7 @@
 {
  "exit_code": 0,
  "stderr": "",
- "observations": 164,
+ "observations": 240,
  "parity": [
   {
    "shot": "pal-park-hall",
@@ -18,7 +18,7 @@
   {
    "shot": "east-pens",
    "x": 42,
-   "y": 33,
+   "y": 32,
    "identical": 1.0
   },
   {
@@ -73,6 +73,72 @@
    "shot": "east-pond",
    "x": 44,
    "y": 40,
+   "identical": 0.9971
+  },
+  {
+   "shot": "depth-front-hall",
+   "x": 30,
+   "y": 20,
+   "identical": 1.0
+  },
+  {
+   "shot": "depth-front-warden",
+   "x": 38,
+   "y": 52,
+   "identical": 1.0
+  },
+  {
+   "shot": "depth-front-mart",
+   "x": 12,
+   "y": 33,
+   "identical": 1.0
+  },
+  {
+   "shot": "depth-front-center",
+   "x": 25,
+   "y": 56,
+   "identical": 1.0
+  },
+  {
+   "shot": "depth-front-gym",
+   "x": 11,
+   "y": 56,
+   "identical": 1.0
+  },
+  {
+   "shot": "depth-front-lamp",
+   "x": 27,
+   "y": 28,
+   "identical": 1.0
+  },
+  {
+   "shot": "depth-behind-mart-roof",
+   "x": 13,
+   "y": 27,
+   "identical": 1.0
+  },
+  {
+   "shot": "depth-behind-lamp",
+   "x": 27,
+   "y": 26,
+   "identical": 1.0
+  },
+  {
+   "shot": "depth-behind-gate",
+   "x": 57,
+   "y": 37,
+   "identical": 1.0
+  },
+  {
+   "shot": "depth-behind-edge-tree",
+   "x": 24,
+   "y": 61,
+   "identical": 1.0
+  },
+  {
+   "shot": "depth-behind-notice-board",
+   "x": 29,
+   "y": 20,
    "identical": 1.0
   },
   {

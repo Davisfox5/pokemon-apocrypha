@@ -216,6 +216,8 @@ def put(dst, img, X, Y, depth=None, foot=0):
 # (17, 30-32), so it stands one cell west: door (12, 32), the road's (12, 33) before it.
 MART_ORIGIN = (10, 27)
 
+EDGE_TREES = ((23, 62), (25, 62))
+
 MIRRORED = ('hall', 'gym', 'route15_gate', 'house_pink')
 
 # name, sprite, left edge (px), the row its foot stands on
@@ -281,6 +283,11 @@ def compose(engine):
             items.append((int(z0), 1, 'lamp', lamp, int((x0 + x1) / 2) * 16, int(z0) * 16 + 16 - lamp.shape[0]))
     for name, img, X, row in places(engine):
         items.append((row, 1, name, img, X, (row + 1) * 16 - img.shape[0]))
+    # HGSS's woods run on along the south edge at x 23-26 (the ledger's 'o' cells: blocked, no root fitted).
+    # Two trees stand there; their crowns rise over the open lawn of row 61, so they go on the top layer and
+    # the player walks behind them.
+    for x, y in EDGE_TREES:
+        items.append((y + 1, 1, 'woods', tree, x * 16, (y + 2) * 16 - tree.shape[0]))
     for row, kind, name, img, X, Y in sorted(items, key=lambda i: (i[0], i[1], i[4])):
         if kind:
             base = name.rsplit('_', 1)[0] if name[-1].isdigit() else name
@@ -301,12 +308,12 @@ def compose(engine):
             bottom[y0:y1, x0:x1][under | over] = part[..., :3][under | over]
             fam[y0:y1, x0:x1][under | over] = TREE if name == 'tree' else FENCE
             top[y0:y1, x0:x1, :3][over] = part[..., :3][over]
-    return bottom, top, fam, tfam, names
+    return bottom, top, fam, tfam, names, depth
 
 def main(engine):
-    bottom, top, fam, tfam, names = compose(engine)
+    bottom, top, fam, tfam, names, foot = compose(engine)
     (SRC / 'compose').mkdir(parents=True, exist_ok=True)
-    np.savez_compressed(SRC / 'compose/compose.npz', bottom=bottom, top=top, fam=fam, tfam=tfam, names=np.array(names))
+    np.savez_compressed(SRC / 'compose/compose.npz', bottom=bottom, top=top, fam=fam, tfam=tfam, names=np.array(names), foot=foot)
     pic = bottom.copy()
     m = top[..., 3] > 0
     pic[m] = top[..., :3][m]

@@ -21,10 +21,34 @@ sys.path[:0] = [str(HERE.parent), str(ROOT / 'tools/hoennconv')]
 A, B, RIGHT, LEFT, UP, DOWN = 1, 2, 16, 32, 64, 128
 
 SPOTS = [  # (x, y, tag): review captures
-    (30, 20, 'pal-park-hall'), (20, 28, 'west-pens'), (42, 33, 'east-pens'), (16, 34, 'mart'),
+    (30, 20, 'pal-park-hall'), (20, 28, 'west-pens'), (42, 32, 'east-pens'), (16, 34, 'mart'),
     (22, 42, 'west-path'), (16, 57, 'gym-row'), (40, 52, 'warden-house'), (54, 38, 'route15-gate'),
     (20, 60, 'route19-gate'), (5, 52, 'west-walkway'), (2, 42, 'west-exit'), (44, 40, 'east-pond'),
+    # depth: south of a building the player's head is over its wall; behind a roof, a lamp or a crown the player is under it
+    (30, 20, 'depth-front-hall'), (38, 52, 'depth-front-warden'), (12, 33, 'depth-front-mart'), (25, 56, 'depth-front-center'),
+    (11, 56, 'depth-front-gym'), (27, 28, 'depth-front-lamp'), (13, 27, 'depth-behind-mart-roof'), (27, 26, 'depth-behind-lamp'),
+    (57, 37, 'depth-behind-gate'), (24, 61, 'depth-behind-edge-tree'), (29, 20, 'depth-behind-notice-board'),
 ]
+
+def collision_tests():
+    """For each kind of solid cell in the ledger, up to three places where an open cell touches one: the player
+    stands on the open cell, steps at the solid one and must not move. Read from the packed layout."""
+    import compose as Cm
+    z = np.load(ROOT / 'gba/art/kanto-fuchsia/source/compose/pack.npz')
+    col, elev = z['col'], z['elev']
+    g = Cm.grid()
+    out, seen = [], {}
+    for y in range(1, 63):
+        for x in range(1, 63):
+            if col[y, x] or elev[y, x] != 3 or z['beh'][y, x]:
+                continue
+            for key, (dx, dy) in ((UP, (0, -1)), (DOWN, (0, 1)), (LEFT, (-1, 0)), (RIGHT, (1, 0))):
+                k = g[y + dy][x + dx]
+                blocked = col[y + dy, x + dx] or elev[y + dy, x + dx] == 1
+                if blocked and seen.get(k, 0) < 3 and not any(o[:2] == (x, y) for o in out):
+                    seen[k] = seen.get(k, 0) + 1
+                    out.append((x, y, key, f'solid-{"pond" if k == "~" else k}-{x + dx}-{y + dy}'))
+    return out
 WALK = ([(DOWN, 'S')] * 22 + [(LEFT, 'W')] * 28 + [(RIGHT, 'E')] * 28 + [(UP, 'N')] * 3 + [(RIGHT, 'E')] * 26)
 WALK_START = (30, 20)
 BLOCKS = [  # (x, y, key, tag): the player stands at x, y and must not move
@@ -82,7 +106,11 @@ def generate(engine):
         x, y = x + dx, y + dy
         tag = f'walk-{i:03d}'
         walk.append(f'step({k});at({x},{y},"{tag}");need(overworld()&&!locked(),"walk-no-interruption");' + (f'shot("{tag}");' if i % 10 == 9 else ''))
+    sys.path.insert(0, str(HERE))
+    col = np.load(ROOT / 'gba/art/kanto-fuchsia/source/compose/pack.npz')['col']
+    assert not [s for s in SPOTS if col[s[1], s[0]]], 'a review spot stands on a solid cell'
     blocks = ''.join(f'go({x},{y});step({k});at({x},{y},"{t}");shot("{t}");\n ' for x, y, k, t in BLOCKS)
+    blocks += ''.join(f'go({x},{y});step({k});at({x},{y},"{t}");\n ' for x, y, k, t in collision_tests())
     src = (TEMPLATE.replace('@RUNTIME_C@', str(ROOT / 'tools/gba/maps/runtime.c'))
            .replace('@DEFINES@', f'#define FI {fi}\n#define FMAP {fmap}\n#define WX {WALK_START[0]}\n#define WY {WALK_START[1]}\n#define NWALK {len(WALK)}')
            .replace('@SPOTS@', spots).replace('@WALK@', '\n '.join(walk)).replace('@BLOCKS@', blocks))

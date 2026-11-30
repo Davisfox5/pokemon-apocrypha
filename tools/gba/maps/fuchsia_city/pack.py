@@ -52,7 +52,7 @@ def dist(a, b):
 # Palette banks, each seeded with a job (the bottom layer's families, then the buildings).
 BOTTOM_BANK = {0: 0, 1: 1, 2: 2, 3: 3, 4: 4}             # ground, trees, hedges and ponds, rock, fences and lights and soil beds
 TOP_BANK = dict(pokemon_center=(5, 6), mart=7, hall=8, gym=9, route15_gate=10, house_red=11, house_pink=11, warden_house=12,
-                lamp=4, notice_board=4, city_sign=4, house_sign=4, gym_sign=4)
+                lamp=4, woods=1, notice_board=4, city_sign=4, house_sign=4, gym_sign=4)
 
 def tile_bank(fam_tile, table, ground=None):
     v, n = np.unique(fam_tile, return_counts=True)
@@ -159,6 +159,45 @@ def traversal(engine):
             col[y, x], elev[y, x], beh[y, x] = 1, 0, 0
     return beh, col, elev
 
+NORMAL, COVERED = 0, 1                                     # metatile layer types: top layer over the player, or under
+
+def depth(top, foot, fam, col, elev, beh):
+    """Each cell's layer type from what stands on it, and the audit of every cell.
+
+    A sprite is 16 x 32: the player's head is in the cell north of the one stood on. So a solid cell's art
+    (a wall, a door, a lamp's foot) must be under the player, or it sits on the head of a player standing
+    south of it: COVERED. An open cell's top-layer art is drawn over the player only when it belongs to
+    something whose foot row is further south (a roof's overhang, a lamp's head, a crown): NORMAL. Art in an
+    open cell that belongs to something standing on or north of that row goes under the player: COVERED."""
+    g = Cm.grid()
+    layer = np.zeros((H, W), np.int32)
+    a = dict(walkable_cells_with_standing_art=[], open_cells_drawn_in_front_of_the_player=[], open_cells_drawn_over_the_player=[],
+             solid_cells_with_art_under_the_player=0, solid_cells_showing_plain_ground=[])
+    for y in range(H):
+        for x in range(W):
+            sl = np.s_[y * 16:y * 16 + 16, x * 16:x * 16 + 16]
+            art = top[sl][..., 3] > 0
+            stand = float((fam[sl] != Cm.GROUND).mean())
+            solid = bool(col[y, x])
+            water = elev[y, x] == 1
+            if solid:
+                layer[y, x] = COVERED
+                a['solid_cells_with_art_under_the_player'] += int(art.any())
+                if stand < 0.1 and art.mean() < 0.1 and g[y][x] not in 'b':
+                    a['solid_cells_showing_plain_ground'].append([x, y, g[y][x]])
+            else:
+                if stand > 0.25 and not water and not beh[y, x]:
+                    a['walkable_cells_with_standing_art'].append([x, y, g[y][x]])
+                if art.any():
+                    f = int(np.bincount(foot[sl][art]).argmax())
+                    if f > y:
+                        a['open_cells_drawn_over_the_player'].append([x, y, f])
+                    else:
+                        layer[y, x] = COVERED
+                        if art.mean() > 0.25:
+                            a['open_cells_drawn_in_front_of_the_player'].append([x, y, f])
+    return layer, a
+
 def main(engine):
     engine = Path(engine)
     z = np.load(SRC / 'compose/compose.npz')
@@ -194,12 +233,15 @@ def main(engine):
         return (len(tiles) - 1) | (bank << 12)
 
     beh, col, elev = traversal(engine)
+    layer, audit = depth(z['top'], z['foot'], z['fam'], col, elev, beh)
+    (EV / 'depth-collision.json').write_text(json.dumps(audit, indent=1) + '\n')
+    assert not audit['walkable_cells_with_standing_art'] and not audit['open_cells_drawn_in_front_of_the_player'], audit
     metas, meta_id, grid_ids = [], {}, np.zeros((H, W), np.int32)
     for y in range(H):
         for x in range(W):
             e = [entry(qb, y * 16 + (q // 2) * 8, x * 16 + (q % 2) * 8) for q in range(4)] + \
                 [entry(qt, y * 16 + (q // 2) * 8, x * 16 + (q % 2) * 8) for q in range(4)]
-            k = (tuple(e), int(beh[y, x]))
+            k = (tuple(e), int(beh[y, x]) | (int(layer[y, x]) << 12))
             if k not in meta_id:
                 meta_id[k] = len(metas); metas.append(k)
             grid_ids[y, x] = meta_id[k]
@@ -241,7 +283,7 @@ def main(engine):
     (ld / 'map.bin').write_bytes(struct.pack('<%dH' % len(vals), *vals))
     border = [int(grid_ids[y, x]) | 0x400 for y in (4, 5) for x in (2, 3)]
     (ld / 'border.bin').write_bytes(struct.pack('<4H', *border))
-    np.savez_compressed(SRC / 'compose/pack.npz', bottom=qb, top=qt, ids=grid_ids, col=col, elev=elev, beh=beh)
+    np.savez_compressed(SRC / 'compose/pack.npz', bottom=qb, top=qt, ids=grid_ids, col=col, elev=elev, beh=beh, layer=layer)
     # the packed picture, for the review sheet
     pic = np.zeros((H * 16, W * 16, 3), np.uint8)
     for a in (qb, qt):
