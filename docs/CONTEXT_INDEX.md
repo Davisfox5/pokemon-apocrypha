@@ -3,6 +3,7 @@ Current Olivine work: [native exterior from Gen 3 elements](../gba/art/olivine-e
 Current Cianwood work: [native exterior from Gen 3 elements](../gba/art/cianwood-elements/README.md), engine PR #27, second pass after the owner's first review (buildings at C06's angle, rounded shore corners). One map on CherrygrovePrimary; interiors other than the Center and connections unbuilt; owner acceptance pending.
 
 Current Blackthorn work: [native exterior from Gen 3 elements](../gba/art/blackthorn-city/README.md), engine PR #26. One map on CherrygrovePrimary; Gym, houses and connections unbuilt; owner acceptance pending.
+Current Cianwood work: [first native HGSS-based exterior](../gba/art/cianwood-city/README.md), engine PR #25. Exterior and shared Center verified; other interiors/connections and owner acceptance remain pending.
 
 Current Cherrygrove work: [B/C/E detail refinement](../gba/art/cherrygrove-synthesis/README.md). Latest revision centers the Pokemon Center doorway/animation, runs dirt to the dock, and uses tighter wall footprints with native roof overlap.
 
