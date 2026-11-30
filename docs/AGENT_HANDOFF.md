@@ -1,3 +1,17 @@
+## Latest: complete Routes 38 and 39, fresh HGSS reconstruction (October 25)
+
+Owner explicitly chose complete routes after rejecting the terrain-only attempts. Fresh engine baseline is the
+accepted Ecruteak revision before all rejected Route 38/39 work. Source `codex/routes3839-complete`, commit
+`7cf7ce296f2cf8fc51bc2ad0181d24efab7908ac`; native maps 80.53/54, shared private banks, original dimensions.
+Trees, fences, tall grass, directional ledges, stairs, pasture and original-model farm buildings are included.
+Latest shared Johto catalog routines and Porytiles used. Porymap/native pixels match; local build, a continuous
+344-step tour, 79 ledges, 365 obstacle cases, signs, ordinary saves and cold Continue pass. Twenty-one real game
+frames match 719,840 native RGB555 pixels after explicit exclusions. Owner visual review remains pending.
+
+Read [complete-route evidence](../gba/art/routes3839-complete/README.md). Farm interiors, Ecruteak gatehouse,
+Olivine connection and campaign actors/rewards remain unwired; this is full outdoor architecture. Prior drafts
+and saves preserved. Do not replay the authoring scripts over the committed native maps.
+
 ## Latest: Routes 30 and 31 by the Mahogany/Route 43 process (October 25)
 
 Owner: "do the routes between Cherrygrove and Violet City in the same manner" as Route 29. Both are HGSS
@@ -144,6 +158,372 @@ sheets and gameplay frames; known limits are listed there. Do not replay the
 generator over Porymap edits on the branch.
 
 ## Previous: Route 29 rebuilt from HGSS slices as a Porymap tileset (superseded draft)
+## Dragon's Den and Slowpoke Well (November 11, owner review pending)
+
+Both built by a shared Johto cave kit, `tools/gba/maps/johto_caves/` (Mt. Mortar's method as a library: render, events, assemble, pack, install, check, runtime, porymap, review), each cave's specifics in its own `cave.py` (`tools/gba/maps/dragons_den/`, `tools/gba/maps/slowpoke_well/`, thin entry scripts beside it). Engine `claude/dragons-den` (on `claude/mt-mortar`) adds `DragonsDen_Entrance` (id 70, 32x32) and `DragonsDen` (71, 64x64) from HGSS D44R0101-0102 (area bank 86), wired to Blackthorn (32, 4), metatile 521; the shrine, its deck, the pier, the wreck and the whirlpool keep HGSS's own pixels (each group in 15 colours), the whirlpool is solid (no Whirlpool in Gen 3), the shrine's interior is not built (door solid, its warp left out), the moss terraces take `d17_rdr1`'s green. Engine `claude/slowpoke-well` (on `codex/azalea-town`, the other session's Azalea) adds `SlowpokeWell_Entrance` (51), `_B1F` (52, 64x32), `_B2F` (53) from D26R0101-0103 (bank 84), wired to Azalea's well ladder (48, 14), metatile 208; puddles are Emerald's own (MB_PUDDLE); the Strength boulder on B1F is placed. Both lossless with exact banks; audit (reach equals HGSS's), headless mGBA and Porymap 6.3.1 pass; the towns change no pixel. Read `gba/art/dragons-den/README.md` and `gba/art/slowpoke-well/README.md`.
+
+## Mt. Mortar (November 5, owner review pending)
+
+Engine branch `claude/mt-mortar` (stacked on `claude/ice-path`) adds `MtMortar_1F_Entrance` (id 66, 96x64), `_1F_Back` (67, 75x88: HGSS's 96x96 cropped of its void margin, because Gen 3 loads a map only while (w+15)*(h+14) <= 10240), `_2F` (68, 64x64) and `_B1F` (69, 64x96) from HGSS zones D38R0101-0104 (area bank 79) by the cave method: `mt_mortar/assemble.py` uses Dark Cave's layout code and recolours to HGSS's Mt. Mortar textures. New in this cave: the 1F falls as MB_WATERFALL in HGSS's own pixels (as Route 45's cascades), Rock Climb walls as MB_ROCK_CLIMB with HGSS's holds pasted on the normal wall (AGENTS.md), east ledges (the routes' west ledge unmirrored), 1F back's brown hall in `droad02`'s tones; Ice Path's owner reviews carried over (north edges drop, up-ladders top over foot). Lossless pack: 523 tiles, 295 metatiles. HGSS's warps index for index; two Strength boulders placed. Route 42: native wiring only (its four mouths become doors; no pixel changes). Audit (field-move reach equals HGSS's on every floor), headless mGBA (41 captures: all mouths, every warp, the falls' current, the Waterfall and Rock Climb prompts, east and west ledges, save/continue) and Porymap 6.3.1 pass. Owner review November 6: one stair throughout (Ice Path's Seafoam 644, east-west flights turned on their side, each climbing the way HGSS's floor says), Dark Cave's cave water, no south face on a wall HGSS shows facing north, and the falls as Emerald's own animated waterfall (`InitTilesetAnim_MtMortar` in tileset_anims.c, tiles 506-511) with the upper pool kept as water. Owner review November 8: east-west flights as the routes' side stairs (S04/S05) down each wall tier; doors are Union Cave's own arch light, cut from its native `UnionCaveRoute32Entrance` into `gba/art/mt-mortar/source/union-cave/door-light.png` by the owner's direction, on a straight rim, and holes are that arch in darks set into a levelled wall (196 metatiles). Not placed: NPCs, items, encounters. Read `gba/art/mt-mortar/README.md`.
+
+## Ice Path (November 3, owner review pending)
+
+Engine branch `claude/ice-path` joins the Mahogany stack (`claude/route-42`) and the Blackthorn stack (`claude/dark-cave`) in one merge (only registration lists conflicted; both sides kept), then adds `IcePath_1F` (id 62, 64x64), `_B1F` (63, 32x64), `_B2F` (64, 64x32), `_B3F` (65, 32x32) from HGSS zones D39R0101-0104 (area bank 76) by Dark Cave's method: `ice_path/assemble.py` maps each floor from HGSS's data and draws it with Dark Cave's layout code (the Johto route rock and road), recoloured to HGSS's Ice Path; FRLG Icefall Cave's slide ice (843, MB_ICE), pillar (2x2 clusters), crystal and ice rock, holes and ladders recoloured the same way; HGSS's nine stair flights as FRLG Seafoam's ice stairs (644; owner review November 4: they had been left out). Owner review November 5: raised floors' north edges are drops with HGSS's pale lip, not cliff faces looking south (`assemble.py` limits Dark Cave's back-slope rule to floor that is really lower); up-ladders are Seafoam's top (654) over its foot (662), not the foot twice. HGSS's warps index for index; B1F's four script holes are MB_MT_PYRE_HOLE; Strength boulders drop to B2F as FRLG Seafoam's (flags 0x4E7-0x4EF named for it; 1F hides the B2F copies once). Lossless pack: 209 tiles, 68 metatiles. Route 44 (89,9) and Blackthorn (57,16): native wiring edits only, no pixel changes. Audit (reach equals HGSS's on every floor), headless mGBA (35 captures: doors, every ladder and stair flight, a hole drop, ice slides, a boulder pushed into a hole) and Porymap 6.3.1 pass. Not placed: NPCs, items, encounters. Read `gba/art/ice-path/README.md`.
+
+## Dark Cave (November 3, owner-accepted: ten years on, the mine, Dive)
+
+Owner direction (November 2-3): make the cave read as ten years later with bigger changes, dig a new mine section, use existing art from the repo's games (new tiles only when unavoidable), and add a Dive spot in the lake to an underwater path and a new cave section built from scratch. `decade.py` edits the mapped ledger before drawing: the Route 31 side's mine (drift from the west cavern at (14-15, 26), gallery closed by a rockfall, ore and quartz stopes, crosscut, lower gallery, barricaded drift, loading room; rock rings like HGSS's), a sign (13, 26); the Route 45 side's lake two cells higher (no one-cell fingers), a 3x3 Dive spot (37-39, 31-33) in Emerald Cave's dive water recoloured, a rockfall across the east shore path (48-51, 39-40), camps, moss rocks spread one at a time without cutting reach, debris heaps (FRLG Power Plant 693), a worn track, the Johto grade. Props are Slateport crates, Mauville's log stack, the route sign, FRLG boulders in ore and quartz tones. No lamps or rails (no existing art). New maps: `DarkCaveGrotto` (id 51, 40x30, `grotto.py`, a creative proposal: pool, terrace, quartz chamber, two stair flights) and `DarkCaveUnderwater` (id 52, 64x64 in the Route 45 side's coordinates, `underwater.py`: Emerald's underwater pieces by rule, recoloured). Dive connection Route 45 side to the path, emerge back (only under the spot); the path's water door (28, 33) warps into the grotto's pool; the grotto dives back to (28, 34) by ON_RESUME setdivewarp. All four maps pack losslessly into `gTileset_DarkCavePrimary` (330 tiles, 176 metatiles). The audit proves reach against HGSS: added cells are only the mine, lost cells only the decade's blocked cells, exits join as in HGSS on foot and with Surf, every HGSS item and NPC cell is still reached, the Dive spot equals the emerge cells. Headless mGBA 54 captures (Dive with Gen 3's TrySetDiveWarp/DoDiveWarp both ways, the door, the grotto's dive back) and Porymap 6.3.1 pass. **Owner accepted and locked all four maps on 2026-11-03** (engine `0ce719368e`): edit their native source, never regenerate them; `install.py` refuses to run over them.
+
+Sixth pass (November 1): engine branch `claude/dark-cave` (stacked on `claude/route-46`) has `DarkCaveRoute45Side` (id 49) and `DarkCaveRoute31Side` (id 50), 64x64 each in HGSS coordinates, in the owner's chosen style, HGSS's own cave textures (no Union Cave assets). Owner review (October 31): no HGSS render pixels, no blended tiles. `assemble.py` maps the cave cell by cell from HGSS's data (floor heights and tier tops from its mesh, stairs, ledges, water, boulders) and draws it with the routes' own pieces (FRLG rock via `rock_frlg`, the routes' road and shore, FRLG ledges and boulders, catalog flights S01-S05; HGSS's void is rock), then swaps every colour for HGSS's cave colours. Later reviews (October 31, November 1): ponds are FRLG General's rock-edged pond, one brown lip only where water meets ground; HGSS's 2x2 rock piles are small route-rock formations and its moss rocks FRLG's boulder in HGSS's moss tones; `regularise` cleans the mapped shapes (floor-height noise, far outer tiers, free-standing and narrow formations, spines, bumps, nubs). Traversal is HGSS's permission grid (MB_CAVE floor, pond water, one-way ledges, arrow-warp exits, the hole as a non-animated door); underground, Flash required. Doors pair as in HGSS: Route 45 (10,6) with the Route 45 side, its south exit with the Route 31 side's hole, the Route 31 side's exit with Route 46 (20,9). Routes 45 and 46 stay locked: native wiring edits only (mouth metatile behaviour, collision, one warp), no pixel changes. Route 31's exit stays solid (another agent's maps). Rock Smash rocks and the Strength boulder are placed; NPC, items and encounters are not. Read `gba/art/dark-cave/README.md`.
+
+## Route 46 (October 29, owner-accepted)
+
+Engine branch `claude/route-46` (stacked on `claude/route-45`, engine PR #43) has `Route46` (id 48, 32x70) west of Route 45's foot, from decoded HGSS land_data 113-114 and the top six rows of Route 29's chunk below by Route 45's method: Blackthorn's FRLG rock terraces, the Dark Cave mouth (solid; Dark Cave not built) and FRLG boulders, HGSS's Rock Climb wall as cliff with its pegs (solid; Gen 3 has no Rock Climb), S01-S03 flights, T01, G15, P14/P13, and the Route 29 gatehouse as the whole G01a (doorways solid; the gatehouse and Route 29's side are not built in this style). Owner review (October 29): the woods close on the gate, two lattice trees behind its roof narrowing the road to its doorway, and the map ends under the gate so its border never shows. Route 45 is locked, so `pack_fixed.py` packs Route 46 beside Route 45's tilesets: Route 45 keeps every pixel and gains its connection west (offset 128) and 18 appended metatiles (892-909) and 7 tiles (992-998) no Route 45 cell uses. The seam opens on exactly HGSS's rows: Route 45's west-edge stairs (0, 138-140) onto Route 46's lawn (31, 10-12), and the dirt plateau (29-31, 20-23), unreached as in HGSS without Rock Climb. Foot reach equals HGSS's from Route 45's stairs plus the road under HGSS's taller gate. Audits (0 material mismatches), headless mGBA (33 captures, seam crossed both ways on all three rows, mid-step included) and Porymap 6.3.1 pass. **Owner accepted and locked it on 2026-10-30** (engine `f4d5ab678a`): edit its native source, never regenerate it. Read `gba/art/route-46/README.md`. Not placed: trainers, Apricorn trees, the X Speed, wild encounters.
+
+## Route 45 (October 28, owner-accepted)
+
+Engine branch `claude/route-45` (stacked on `claude/blackthorn-city`, engine PR #26) has `Route45` (id 47, 32x160) south of Blackthorn, from decoded HGSS land_data 108-112 by Route 42's method: Blackthorn's FRLG rock, its cave mouth on Dark Cave (solid; its Route 45 side is not built) and FRLG boulders; the river and pond in CherrygrovePrimary's animated sea (Blackthorn's lake water) inside Route 43's natural bank; Blackthorn's plank bridge turned east-west on HGSS's seven decks; HGSS's own three cascades (Waterfall cells); S01-S03 straight and S04/S05 diagonal stairs (and stairs down to the river at both ends of the Surf route); T01, G15, P14/P13. Packed beside Blackthorn's tilesets (`pack_fixed.py`): Blackthorn keeps every pixel and its tilesets, and gains its south connection. For the 512-metatile budget the ground is one material per cell with lawn, road and rim wave repeating every 16 px; the road is Cherrygrove's sand, as Blackthorn's. Foot reach equals HGSS's plus the owner's new ground (Route 46's dirt pocket and two woods pockets unreached, as there). Owner review (October 25): the river banks read as raised spikes because ground sat at level 0 under every wall; ground and water now take their HGSS heights, so a wall shows a face only toward lower ground and its top is the ground beside it (north-facing slopes stay rock); bridges meet the banks flush, the step walls fall in line with the cascades, the cascades span the river with a bright lip, the diagonal stairs keep their whole cliff, the sign cells are road. Owner review (October 26): the river is walled in rock faces; Surf starts only from a lawn shore at the foot (18-21, 150) and ends at a sand landing below Blackthorn (20-21, 11); decks are bridges over the sea (elevation 15) and the cascades Waterfall cells, so the river is the return route past the ledges; the road round the row 47 ledge's east end is closed; `check3.py` proves ledges one-way and walks the Surf route. Owner review (October 27): the walls on the river's south banks face the water (FRLG's south face and corners turned north, `assemble.north_faces`); side walls are FRLG's side piece whole, face band and rock top (topping them with the road left stripes in the sand); S04 stairs lead down to the landing. Owner review (October 28): the landing has an S04 flight in each level of the bank, (21, 10-12) and (20, 11-13); the shore at the foot is S01-S03; the 60 deck cells over the river carry the deck on the top layer (layer type normal), so a surfer passes under and a walker is drawn over, both checked in mGBA (a warp onto water starts Surf). Audits, headless mGBA (42 captures, mid-crossing included; the harness rewrites the warp row past 127) and Porymap 6.3.1 pass. **Owner accepted and locked it on 2026-10-26** (engine `cc8ecc5324`): edit its native source, never regenerate it. Read `gba/art/route-45/README.md`. Not placed: NPCs, items, hidden items, wild encounters; Route 46 and Dark Cave not built.
+
+## Route 42 (October 25, owner review pending)
+
+Engine branch `claude/route-42` (stacked on `claude/route-44`) has `Route42` (id 51, 96x32) west of Mahogany, from decoded HGSS land_data 82-84 by Route 44's method: G02 east-west gatehouse on HGSS's Ecruteak gate, the four Mt. Mortar mouths (HGSS pixels), S04 stairs, two ponds with water at the rock's foot, T01 woods on regular lattices, G15 tall grass, Blackthorn's FRLG rock, the Cherrygrove painter. Packed onto Mahogany's tilesets (`pack_fixed.py`, now also adding tiles to Mahogany's secondary tile sheet where its vocabulary lacks a quadrant); Mahogany keeps every pixel and gains its west connection, 11 metatiles and 18 tiles no Mahogany cell uses. Adaptations: the east route sign two cells west, the tall grass's last column lawn, Rock Climb drawn as cliff; Mt. Mortar and the gate interior not built (solid), so the middle and west are reached by Surf. Owner review fixes (October 25): the stairs stand on an unbroken one-cell cliff; the Mt. Mortar ledge is cave-floor dirt edge to edge, with that dirt past the rock edges round it; the woods overlap the Ecruteak gate as on the owner-approved Route 36 gate surround, trees behind its top rows and crowns on its foundation, its footprint and both sides solid (new AGENTS.md rule: woods close tight on gates and buildings); HGSS's boulders are FRLG's boulder in the rock ramp, rock levels count every HGSS step (the Mt. Mortar slope had one too few), and the Rock Climb wall is FRLG face with HGSS's pegs. Audits, headless mGBA (35 captures, mid-crossing included) and Porymap 6.3.1 pass. Read `gba/art/route-42/README.md`.
+
+## Route 44 (October 25, owner review pending)
+
+Engine branch `claude/route-44` (stacked on `claude/lake-of-rage`) has `Route44` (id 50, 96x32) east of Mahogany, from decoded HGSS land_data 101-103 by Mahogany's process: T01 woods, G15 tall grass, S01/S03 stairs, P14/P13 signs, Blackthorn's FRLG rock and ledges, the Cherrygrove painter, Route 30's HGSS water inside Route 43's natural bank, and HGSS's own bridge, Ice Path mouth and boulders. Mahogany is locked and HGSS joins the two directly, so `pack_fixed.py` packs Route 44 onto Mahogany's tilesets: Mahogany's primary, a secondary carrying exact copies of what Mahogany's visible edge uses, and the part of Route 44 Mahogany's tilesets draw built from Mahogany's own metatiles. Mahogany keeps every pixel; its only changes are the connection east and two appended metatiles (672-673) no Mahogany cell uses. Crossing swaps the secondary tileset at the start of the step with the old view on screen, so the trailing column counts too (checked in mGBA mid-step). Owner review: the woods were staggered; each woods block now takes one regular 2x2 tree lattice (`elements.tree_footprints`). Audits (0 seam differences either way, 3 material mismatches at the declared pond corner), headless mGBA (35 captures at VRAM parity, seam crossed on all three road rows) and Porymap 6.3.1 pass. Read `gba/art/route-44/README.md`. Not placed: NPCs, items, hidden Elixir, wild encounters; Ice Path not built.
+
+## Lake of Rage (October 24, owner review pending)
+
+Engine branch `claude/lake-of-rage` (stacked on `claude/route-43`) has `LakeOfRage` (id 49, 96x64) from decoded HGSS land_data 89-94 by Route 43's process: T01 woods (non-overlapping roots), P13 signs, Mahogany's accepted house, Blackthorn's FRLG rock, the Cherrygrove painter, Route 30's HGSS water inside Route 43's natural bank (shore noise periodic along each edge for the tile budget), and HGSS's own flooded-tree crowns, shadow blobs and driftwood. HGSS joins it to Route 43 with no gatehouse, so `pack_pair.py` packs both maps with a shared primary (seam strips only use shared tiles, palettes 0-5 and metatiles 0-511) and both maps use the Lake's woods border; Route 43 keeps every pixel and gains its up connection (offset -32). Audits (both maps exact, both seams exact under the other map's tilesets, 0 material mismatches), headless mGBA (29 captures at VRAM parity, the seam walked both ways at both openings) and Porymap 6.3.1 pass. Read `gba/art/lake-of-rage/README.md`. Not placed: NPCs, items, Cut trees, wild encounters; house interiors not built.
+
+## Route 43 (October 24, owner review round 1 fixed)
+
+Engine branch `claude/route-43` (stacked on `claude/mahogany-town`) has `Route43` (id 46, 32x64) and two gatehouses (`Route43Gatehouse` 47, `Route43MahoganyGatehouse` 48 on Emerald's `LAYOUT_BATTLE_FRONTIER_RECEPTION_GATE`), built by Mahogany's accepted process from decoded HGSS land_data 87-88: Cherrygrove painter ground, G15 tall grass, Route 30's HGSS pond water with natural local banks, T01 woods (136 non-overlapping roots; 34 crown-overhang cells open), L11-L13 ledge, P14/P16 signs, G01a toll gate and the top of Mahogany's gatehouse, Blackthorn's FRLG rock terraces; lossless pack (571 tiles, 9 exact banks). Owner review: overlapping trees fixed; tall grass is G15, the whole-cell piece, on every tall-grass cell; pond banks redrawn rough and natural (`assemble.pond`). Both rules added to `AGENTS.md`. Mahogany's gate doorway (12,5)/(13,5) now warps into the Mahogany gatehouse (native-source edit; no Mahogany pixel changed). No map connection: Gen 3 draws a connected map with the current map's tilesets and the two maps have their own pairs. Native and material audits, headless mGBA (32 captures at VRAM parity, gatehouses both ways, ledge, tall grass, signs, save/reload/Continue) and Porymap 6.3.1 pass. Read `gba/art/route-43/README.md`. Not placed: trainers, item ball, Apricorn and Cut trees, wild encounters; Lake of Rage edge unwired.
+
+## Mahogany Town, Blackthorn-style rock (October 24, owner-accepted)
+
+Engine branch `claude/mahogany-town` at `02dc6b15` (draft PR #28 against `apocrypha`) has `MahoganyTown` (ids 43-45 with the Center and its upstairs) rebuilt to `docs/GBA_MAP_RECONSTRUCTION.md`. After the third draft the owner found the rock faces still wrong and named Blackthorn as the reference: rock is now Blackthorn's FRLG terraces (`elements.rock_frlg`), one terrace per HGSS height layer, one face per metatile. Ground is the approved Cherrygrove painter on an 8 px grid from HGSS's flat colours; shared catalog ledges, T01, signs, C06, G01a; local HGSS houses, Gym, towers, antenna tree. Lossless pack (901 tiles, 13 exact banks). Native and material audits, headless mGBA (31 captures at VRAM parity, ledges, barriers, signs, Center, save/reload/Continue) and Porymap 6.3.1 pass. Read `gba/art/mahogany-town/README.md`; findings in `evidence/review3/findings.json`. Doors to unbuilt interiors are solid; no connections. **Owner accepted and locked it on 2026-10-24**: edit its native source, never regenerate it. Map ids collide with Blackthorn's PR #26 (both append 43+).
+
+## Earlier: Mahogany Town, third draft (October 24, rock replaced)
+
+Third draft at engine `8c60a820`: same pipeline with R02/R12 rock courses on HGSS's projected faces.
+
+## Earlier: Mahogany Town, HGSS's own art converted (October 23, rejected)
+
+Engine branch `claude/mahogany-town` (draft PR #28 against `apocrypha`) has `MahoganyTown` (ids 43-45 with the Center and its upstairs) converted from HGSS's own art on its own tileset pair: `gTileset_MahoganyPrimary` (512 tiles) and `gTileset_MahoganyTown` (488 tiles, C06 Center). The owner rejected the first draft (Gen 3 element build: "done from scratch", flat textures, wrong house textures, wrong rock depth). This draft keeps HGSS's ground, cliffs, walls, ledges, trees, houses, Gym, gate, towers, antenna tree and signposts at HGSS's heights; only the Center is C06. Generator `tools/gba/maps/mahogany/convert.py`; read `gba/art/mahogany-town/README.md`. Audit, headless mGBA (31 captures at VRAM parity, save/reload/Continue) and Porymap 6.3.1 round trip pass. Doors to unbuilt interiors are solid; no connections. Owner visual review pending. Map ids collide with Blackthorn's PR #26 (both append 43+).
+## Latest: Olivine City, second pass (October 23)
+
+Answers the owner's first review of the element-built Olivine (engine `claude/olivine-city`, now `20fbdb8d`). Objects have no background: everything that stands draws in painter's order by its own pixels, and where two palette families share a tile the art behind goes whole on the bottom layer (`elements.split`), replacing the rule that let a building delete tree, fence and rock pixels (the grass boxes round the Lighthouse's lantern, gaps at the fences). Trees are Cherrygrove's (HGSS's `tree01_re` at 1:1, 32x48), crowns rising over the row behind; rock corners onto lower rock show its top instead of grass; boulders take one terrace; the north-gate flag line, which hangs past the map edge, is left out. To fit, the derived primary has its own sea callback, `InitTilesetAnim_OlivinePrimary`, playing Cherrygrove's sea frames into tiles 1-16 only (Olivine draws no other sea tile), which frees slots 17-92; bank 3 gains the plain greens in two slots no Cherrygrove tile draws. 854 tiles (423/496 secondary), every pixel exact; audit, 41-frame headless run, Porymap round trip and determinism pass; ROM `33d5e5a6`. Read `gba/art/olivine-elements/README.md`; AGENTS.md and the playbook carry the new rules.
+
+## Latest: Olivine City from Gen 3 elements (October 23)
+
+Engine branch `claude/olivine-city` (on `claude/cianwood-city`) adds Olivine as one ordinary 64x64 map, `OlivineCity` (ids 50-53 with the Center, its upstairs and the Mart, `MAPSEC_OLIVINE_CITY`), built by the element method from HGSS's map header 77 (land_data 58-61, zone T26). Codex's three-district screenshot trace (`codex/olivine-city`, maps `JohtoOlivine*`) is untouched; only one Olivine should merge. The town needs 838 tiles, so it runs on `gTileset_OlivinePrimary`, derived from CherrygrovePrimary (its tile 0, 92 animated sea tiles and every tile Olivine draws at their own indices, banks 0, 1, 3 and the animation callback kept; 384 slots and banks 2, 4, 5 learned) plus `gTileset_OlivineCity` (454/496 tiles). Vocabulary: FRLG rock in the HGSS ramp, Cherrygrove grass, sea and path, Slateport's paving in HGSS's cobble blues, pier planks and quay in one harbour-grey ramp, HGSS's own trees, fences, sea rocks, boulders and rock-climb holds; HGSS's buildings at C06's angle (the Gym a civic hall without emblem or sign: no Gym in canon), C06 Center and shared Mart pixel exact. Every pixel exact; audit, 41-frame headless run with zero VRAM mismatches, Porymap round trip and determinism pass. Engine `6314c7da`, local ROM `7164b7aa`. Read `gba/art/olivine-elements/README.md` (45 adaptations, limits). Owner visual review pending; tools in `tools/gba/maps/olivine_elements/`.
+
+## Latest: Cianwood City from Gen 3 elements, second pass (October 23)
+
+Engine PR #27 (`claude/cianwood-city`, on top of `claude/blackthorn-city`) adds Cianwood as one ordinary 32x64 map, `CianwoodCity` (ids 47-49 with the Center and its upstairs), on `gTileset_CherrygrovePrimary` plus one secondary (493/496 tiles, 304/512 metatiles, every pixel exact). Same method as Blackthorn: layout cell for cell from HGSS's decoded heights and permissions; FRLG mountain set in the rock ramp; FRLG ledges south and east; the owner-locked C06 Center pixel exact in banks 8-9. The second pass answers the owner's first review: every building is HGSS's own model and textures rendered at C06's angle (38 degrees, fitted from HGSS's Center model, `evidence/elements/c06-angle.png`), so roofs and doors match the Center; the sea's inner corners curve into the beach; grass meets sand on rounded edges; the beach is Gen 3-style sand with decals; tufts, stones and sea rocks redrawn; after the second review the Gym's roof shells have their own wood ramp and HGSS's two plank seams back. Read `gba/art/cianwood-elements/README.md` ("After the first review", then the vocabulary, 34 adaptations, audit, headless, VRAM-parity and Porymap evidence). Engine `3b3a06c6` (with Blackthorn's C06-angle houses and Gym merged in), local ROM `71ed4263`. Three tiles spare: further art must free tiles first. Gym, Pharmacy, houses, studio and the Cliff Edge Gate are unbuilt (solid). Codex's earlier attempt (engine #25, hub #22) is untouched; both install `CianwoodCity`, so only one engine branch can merge. Owner visual review pending; tools in `tools/gba/maps/cianwood_elements/`.
+
+## Latest: Blackthorn City from Gen 3 elements (October 22)
+
+Engine PR #26 against `apocrypha` now adds Blackthorn as one ordinary 64x64 map, `BlackthornCity` (ids 43-46 with the Center, its upstairs and the Mart), on `gTileset_CherrygrovePrimary` plus one secondary (465/496 tiles, 345/512 metatiles). It replaces the earlier three-section build and its city view. Layout is cell for cell from HGSS's decoded height map and permissions; the art is Gen 3 elements: FRLG's mountain set recoloured to Blackthorn's HGSS ramp as a top-layer overlay (whole inner-corner pieces, over-rock edges for stacked terraces, FRLG ledges joined into the cliffs), Cherrygrove ground and water, Route 30's pond rim carrying the lake's own water, the Gym and houses rendered from HGSS's own models and textures at C06's angle (`hgss_camera.view`), redrawn gate posts and stone, all on the top layer (walk-behind), shared Violet Center and the owner-locked Johto Mart (M01, `e53f3450`) pixel exact. Two other rock treatments were built for comparison (HGSS pieces compressed, over budget; Emerald rock recoloured). Read `gba/art/blackthorn-city/README.md` for the element vocabulary, adaptations, audit, headless, VRAM-parity and Porymap evidence. Engine `64a8b9e8`, local ROM `45b126c7`. Gym, houses, Ice Path, Dragon's Den and Route 45 are unbuilt (solid). Owner visual review pending. Until the owner edits or accepts it, the map is regenerated from `tools/gba/maps/blackthorn/` each round (AGENTS.md, "Converting a Gen 4 map"); after that, edit natively in Porymap.
+## Latest: Cianwood native exterior (October 21)
+
+Engine PR #25 against `apocrypha` adds the HGSS-based Cianwood exterior and shared Center. Read `gba/art/cianwood-city/README.md` for exact source/ROM identities, reference adaptations, grids, Porymap exports and headless save/movement evidence. Final source: `4e3b27c1a15ed52a81ee1f28285cf8cebcbf294c`. Existing IDs/maps/art preserved. Other interiors and Route 41/western connections are unwired. Owner visual review remains pending; no CI run was available, so the PR is a draft. Edit native source; do not replay generators over owner changes.
+## Latest: Olivine inward corners / extra coastal tier removed — 2026-10-24
+
+Current engine `0e47f9cc35cfe8f3c43764fa43109e092622d3e0`, same branch/draft PR23.
+Read `gba/art/olivine-city/evidence/corner-revision/README.md` first. Owner approved
+straight-face directions and external corners, requested correction of all inward
+corners and removal of the unnecessary lowest coastal grass/rock tier.
+
+Correct native mountain joins are 089 (SW), 074 (SE), 0BF (NE), established from
+actual original Emerald Route 111 placements. Fifteen retained inward bends were
+replaced. Removed 69 coastal cells (20 formerly open), with native ocean directly
+beneath the remaining wall. The retained straight/convex rock pixels and all
+pixels outside 127 recorded edit cells remain unchanged. No palette or renderer
+changes. Native additions preserve old entries/IDs: 243 catalog entries/481 stored
+glyphs; 225 active metatiles/468 viewport glyphs, peak 268/1008.
+
+All 13 actual Porymap views, 2,057 open cells /8,228 movement attempts, 2,057 pixel-exact
+BG/sprite comparisons, save/reload/Continue, prior Olivine/Goldenrod saves and
+7,459 protected previous native files pass. Updated 2:04 recorded walk. Local build;
+no hosted CI or second compilation claimed. Stairs remain removed; city/pier has
+1,076 ordinary reachable cells and six separately qualified terrace components.
+
+`corner_revision.py` is guarded to a clean df08620e and records this additive
+installation; never replay over newer edits. Current direction model is in
+`elevation.py`; historical first installer uses frozen `foundation_elevation.py`.
+Current engine files remain authoritative. Next: owner review, then only requested
+local changes. Preserve the approved faces/external corners; do not add stairs,
+objects, services or route connections unless requested.
+
+## Historical: Olivine native terrain foundation / directional cliffs — 2026-10-21
+
+Current engine `df08620e053e1a437557370399cac39667bbd2a4`, same branch/draft PR23.
+Read `gba/art/olivine-city/evidence/base-terrain/README.md` first. The owner removed
+all trees, buildings, fences, flags, parasols, boats and stairs, then corrected
+the cliff methodology: derive levels from HGSS and use matching directional
+Gen 3 faces/corners. Generated concept contours and undirected border textures
+are superseded. Original HGSS overview is the geometry authority; relative
+height interpretation and 16px adaptations are explicit, not extracted DS data.
+
+Actual native terrain has 220 reusable metatiles /471 glyphs, 351 directional
+cliff cells, 3,510 native cells, zero stairs/foreground objects. All 2,077 open
+cells /8,308 directional attempts pass, with pixel-exact backgrounds/sprite
+composites. The 1,090-cell city/pier component is ordinary reachable; stairless
+terraces require separate test placements. There is a 2:04 continuous city walk.
+Save/reload/Continue, prior Olivine/Goldenrod saves, Porymap, local build and
+7,459 protected native files pass. Native atlas peak 268/1008. No hosted CI claim.
+
+Opening the cleared ground exposed a T-junction incoming-map bug: inclusive end
+selected the preceding section one row out of bounds. Olivine alone now uses
+exclusive end bounds. Its native camera border also continues each terrain
+course. Preserve those corrections and the previous stripe-release renderer fix.
+
+Engine map/tileset files are current editing authority. `elevation.py` records
+relative planes and directional donors; `base_terrain.py` is guarded baseline
+installation provenance, not a replay tool over current native edits. Old
+features/building metadata and earlier runtime/overlay proof are historical.
+Next: owner review of this base; apply requested local fixes without reintroducing
+objects or stairs. Do not merge, add services/routes, or expand the design.
+
+## Latest: full Olivine collision and foreground audit — 2026-10-20
+
+Owner authorized redesigned flags and every-tile collision/overlay inspection.
+Engine `c1363f3f147e4b61028da9f8a86f9ababda10280`, same branch/draft PR23.
+Read `gba/art/olivine-city/evidence/interaction-audit/README.md` for the current
+map, 4:19 continuous recording, clean cutouts and full cell/physical ledger.
+All three strings use new maritime bunting; all three parasols have transparent
+cloth overlays and solid tables. Building floors, fences, posts, signs, terrace
+trunks and ramp guards have explicit footprints; 182 collision cells corrected.
+HGSS terrain and shared architecture remain, with local receiving repairs.
+
+All 877 open cells /3,508 directional attempts pass; 868 ordinary reachable and
+nine separately qualified decorative west pavement cells. 877 standing BG and
+actual sprite-layer comparisons have zero errors, including semitransparent OBJ
+shadows. Another1,012 mid-scroll samples are pixel exact. A real scrolling cache
+overflow was caught and fixed by releasing the complete outgoing stripe before
+allocating replacements; final peak1,005/1,008. Local build, actual Porymap,
+save/reload/Continue, prior Olivine/Goldenrod saves and clean source/atlas guards
+pass. 47 generated native/atlas files reproduce exactly. No second clean build
+or hosted CI success claimed; previous7,459 native files unchanged.
+
+`city_interactions.py` requires clean engine dc3c5bf1 and hub c82106e source
+layers; never rerun on current art. Exterior services/interiors/routes remain
+unwired; owner visual review remains pending. Preserve the independent remote
+Olivine/Ecruteak branch. Earlier flag passes below are historical.
+
+## Historical: flag alpha backgrounds corrected — 2026-10-20
+
+Owner found that the prior foreground masks still contained grass/pavement.
+Current engine `dc3c5bf1fe54365b65e2839b01d50fcd7f6a4e41` fixes the actual alpha, restores local receiving
+street/lawn and preserves post heads/shafts exactly. Read
+`gba/art/olivine-city/evidence/flag-alpha-cleanup/README.md`.1,367 terrain pixels
+removed from masks;1,769 cloth/rope pixels retained. No collision/elevation,
+palette, map ID or renderer code changes. Two local native sections edited.
+
+The updated2:41 continuous recording adds direct passes beneath both orange
+emblems. Four real sprite poses verify both retained flags and visible player
+pixels through removed backing. Checkerboard cutouts and post preservation
+proofs are included. Full Porymap/native,134 BG capture, save/reload/Continue,
+previous Olivine/Goldenrod saves, clean source/atlas guards and guarded native
+reproduction pass. Peak959/1,008 slots. No hosted CI or second clean compilation
+claimed. Owner may still provide diagram-based art cleanup; do not expand scope.
+
+Earlier flag-layering proofs are historical: they did not detect bad alpha.
+`refine_flag_alpha.py` is an isolated83936f1b baseline patch, not a current editor.
+
+## Historical first layering pass — alpha was incomplete — 2026-10-20
+
+Owner authorized the repair after the recorded review. Current engine `83936f1b20920137a816535dd900e7429928a79f`
+on the same branch/PR23. Read `gba/art/olivine-city/evidence/flag-underpasses/README.md`.
+Both hanging flag spans now use exact transparent cloth/rope masks on the native
+split foreground layer. No collision, elevation, palette, geography or renderer
+code changes. Town composite stays pixel-identical; source background remains
+below the foreground mask. Atlas generation omits only fully hidden background
+quadrants (all64 foreground pixels opaque), preserving ordinary native source.
+Peak cache999/1,008 slots. Guarded `flags.py` is an86b1e47e-baseline provenance edit,
+not a current-map editor. Do not replay it over newer source.
+
+Same2:32 recorded route now passes under both flag strings, both directions.
+Physical barriers still block. Exact real-sprite occlusion checks pass for both
+spans; player pixels remain visible outside the masks. Full Porymap/native parity,
+134 BG frames, save/reload/Continue and previous Olivine/Goldenrod saves pass.
+New video and before/after GIF are preserved beside the unchanged old recording.
+No second clean compilation or hosted CI success claimed. Owner may provide an
+annotated diagram for further art cleanup; do not expand this fix's scope.
+
+## Historical before-repair review: recorded Olivine walk — 2026-10-20
+
+Owner requested a recorded collision/layering review before sending annotated art
+corrections. `gba/art/olivine-city/evidence/walking-tour/` contains a continuous
+2:32 real mGBA recording, flag preview, input/coordinate logs and timestamps.
+Current engine/ROM remain unchanged from the receiving-context pass below.
+Both flag spans permit movement but the player draws OVER the flags. Foreground
+mask/layer repair remains outstanding; do not claim underpass occlusion works.
+The west support, fences, lamp and waterfront barriers block as expected.
+Owner may provide an annotated diagram next. Preserve this before-repair recording.
+
+## Latest: Olivine HGSS receiving-context repair — 2026-10-20
+
+The owner clarified the desired middle ground: keep Goldenrod's HGSS terrain
+character and the polished Olivine buildings; completely remove superseded
+objects and rebuild all hidden fences/ground before fitting replacements.
+The independent generic terrain pass below was rejected. AGENTS and the city
+playbook now reflect the clarification. Do not return to generic wholesale
+terrain replacement or unresolved prefab stamping.
+
+Current engine `86b1e47e0305596bb76fd1a1ff94f3b47947e47d`, branch
+`codex/olivine-goldenrod-playbook-20261019`, draft PR23. Read
+`gba/art/olivine-city/evidence/middle-ground/README.md`. The current native map
+retains repaired HGSS terrain, groves and shoreline with polished transparent
+architecture. No144-tree layout. Full old contact shadows and small support/
+window remnants were removed. Hidden west-house/service/Gym/quay fences are
+complete before placement. The Mart shifts5px right to clear the original lamp;
+only two lamp collision cells change from81697. Native table padding fixes
+neighbor attribute lookups during section crossings; mirrored atlas sharing
+preserves every decoded native quadrant. Section IDs/topology stay fixed.
+
+Local ROM build, actual Porymap3510-cell parity, all approaches, continuous
+walking/barriers, SaveMapView/cold reload/title Continue, prior Olivine and
+Goldenrod saves pass.134 BG captures /5,145,600 pixels have zero errors. Four
+walking clips and source/clean-ground/final contexts are published. Clean source
+and both atlas guards pass; guarded native reproduction hashes agree. Previous
+7459 native files remain unchanged. No second clean compilation or hosted CI
+success claimed. ROM SHA256 `d5aa20b933f2040c7bd3b52a576fa3ec76234b150dcb99eb4f3c729ef170eb97`.
+
+Owner visual acceptance remains pending. Exterior only; services/interiors/ferry/
+routes remain unwired. Preserve the independent remote Olivine/Ecruteak branch.
+Never replay old author/rebuild tools over current source. `middle_ground.py`
+is an isolated clean81697-baseline provenance edit, not a general current editor.
+
+## Historical rejected generic-terrain pass: Olivine independent-asset reconstruction — 2026-10-20
+
+The owner rejected the overview-based first pass as prefabs pasted over the
+original map. They authorized reconstruction from individual assets. Read
+`gba/art/olivine-city/evidence/rebuild/README.md` and the owner correction in
+`docs/GBA_CITY_BUILDING_PLAYBOOK.md`. AGENTS now explicitly disallows treating
+full-overview palette conversion as a completed city-art reconstruction.
+
+Current engine `81697bbe0f9582ca30567604c748f22d0166a458`, same distinct branch
+`codex/olivine-goldenrod-playbook-20261019`, draft PR23. All architecture except
+canonical service prefabs is newly prepared standalone art. Terrain and props
+are independently drawn modules; no overview raster is sampled by the assembler.
+All original conifers are replaced with144 complete shared trees. Blue glass,
+cliff caps/faces, fan paving, yellow/blue flags, prop spacing, forest/roof palette
+overlap, source festival-gate opening and upper stair joins received local review.
+
+Same section IDs/dimensions, previous native cities intact. Twenty-four cells
+repair the rejected trace's cliff/railing bypasses, stair shoulders and moved
+lamp/sign footprints. Elevation and save schema are unchanged. Source-cache
+restoration and queued static tile DMA on fast Return/Continue are bypassed only
+for the static Olivine exterior; player state remains intact.
+
+Local build, actual Porymap parity over3510 cells, all building approaches,
+continuous walking/barriers, ordinary view-snapshot save/cold reload/Continue,
+old Olivine save with new physical lamp check, old Goldenrod save and exact
+Goldenrod return scenery pass.134 BG views /5,145,600 pixels have zero errors;
+there are four walking clips. Clean source hash/atlas guards and guarded art
+reproduction over340 native/derived files pass. No second clean compilation or
+hosted CI success claimed. ROM20f7acf35a45e6dd611cc172b352369d49db5dd481cd0d902a5b6cf88cae1a77.
+
+Owner visual acceptance is pending. Exterior only; no services/interiors/ferry
+operation/routes. The pre-existing remote Olivine/Ecruteak branch remains
+preserved and requires reconciliation before merging. Never replay `author.py`;
+it is rejected historical provenance. `rebuild.py` is a guarded c996146b/8fb82f73
+baseline patch only, not an editor for current native work.
+
+## Latest: city playbook and separate Olivine review pass — 2026-10-19
+
+The owner accepted Goldenrod's carnival result and requested a full retrospective
+as the template for every city, then an Olivine pass. Read
+[GBA_CITY_BUILDING_PLAYBOOK.md](GBA_CITY_BUILDING_PLAYBOOK.md), now linked from
+AGENTS, the context index and reconstruction workflow. It covers initial HGSS
+registration, native hardware/layers, all building/tree/equipment revisions,
+transparent Center receiving-context diagnosis, concept iterations, carnival
+modules, owner constraints and independent validation.
+
+Olivine exterior evidence: `gba/art/olivine-city/README.md`. This work is on
+`codex/olivine-goldenrod-playbook-20261019` in both repos. Engine source
+`c996146b286add8b16f434346a4eed376e6c2b6e`,
+[draft PR #23](https://github.com/Davisfox5/pokeemerald-expansion/pull/23), stacked
+on Goldenrod `eb63c24c`. Thirteen new native sections append map IDs63–75.
+All prior native maps/layout IDs remain exact relative to that baseline.
+
+Important: publication discovered a PRE-EXISTING remote `codex/olivine-city`
+branch, head `506860f6`, containing later Ecruteak/Olivine work. It was preserved
+unchanged. The local pass was published under the distinct name above. Do not
+merge or replay either onto the other without reconciling geography, IDs, engine
+adapters and owner review history. This pass does not supersede that work.
+PR22 was an accidental branch-target mismatch, closed without a merge.
+
+The Olivine pass retains HGSS geography, canonical transparent Center/Mart,
+126 complete shared trees plus isolated original cliff-pocket trees, coherent
+native material palettes, nine building context comparisons, actual Porymap
+parity over3,510 cells and118 exact gameplay BG views (4,531,200 pixels).
+Continuous walking found a private-metatile/diagonal-void overlay bug; only
+Olivine camera transitions skip stale `MoveMapViewToBackup` after InitMap.
+Goldenrod transition behavior is preserved. Production build, movement/barriers,
+ordinary save/cold reload/Continue, prior Goldenrod save, exact Goldenrod return
+scenery, four walking clips and independent clean-source hash/atlas checks pass.
+ROM `48e52dffd193ed7619a428c3ecc5ec4da5a84121f9f52486ecdc5374de1ce1b0`.
+Fresh worktree source equality is verified; no separate fresh compilation claimed.
+Hosted Actions remains disabled. Owner visual review of this pass is pending.
+No interiors, services, NPCs, operational ferry or route exits are implemented.
+Native maps are authoritative; never replay first-authoring helpers over them.
+
+## Latest: Goldenrod carnival boardwalk — 2026-10-19
+
+Owner approved the Coney Island-style map concept and authorized native building.
+Read `gba/art/goldenrod-city/evidence/boardwalk/README.md`. Engine source is
+`eb63c24cb7e28c7de1eddd7db0b693a6510b29d4` on `codex/goldenrod-city`,
+[draft PR #20](https://github.com/Davisfox5/pokeemerald-expansion/pull/20),
+based on pending Azalea `d8223066`. The area delta remains 525 files; this update
+changes 59 Goldenrod native/script/derived files. Previous areas and stable IDs
+remain intact. Do not replay guarded one-shot authors over current native maps.
+
+Built: timber carnival pier northwest of the black-roofed station annex, complete
+Ferris wheel, three stalls, continuous two-cell gangway, railings/piles/lamps,
+station departures/kiosk, broadcast sign/bench and structurally joined planting
+beds. No bikes or Department Store enlargement. The rear aisle is deep enough
+for a full-wheel view at normal game zoom. Native map extent and twelve sections
+are unchanged. Four unused foliage-palette entries are extended; all existing
+used colors, 49 tree contexts, canonical Center and Radio equipment are unchanged.
+
+Scenery/traversal pass only: six readable attraction/counter descriptions, static
+wheel, no ride operation, vendors, trading or train service. Local build, Porymap
+parity over 4,704 cells, independent traversal, actual walking/barriers/messages,
+ordinary save/cold reload/Continue, previous-build proof-save load, 91 exact BG
+comparisons and separate-worktree native/atlas reproduction pass. Buffered views
+use at most 904 of 1,008 slots. Fresh-checkout hashes pass; source/ROM identities and
+five walking clips are retained. Latest visual acceptance remains with the owner.
+
+`boardwalk.py` expects clean engine `fdaf387b` plus immutable hub `bcfb58b5` metadata;
+use a separate baseline worktree for reproduction. `boardwalk_art.py --reproduce`
+checks master hashes first. Future Porymap edits require only `stream.py` adapter
+regeneration. Preserve prior refinements and saves. GitHub Actions is disabled;
+hosted CI is blocked. Broader interiors/services/route/campaign work remains
+unwired. No original owner save was provided or modified. Source checkouts remain
+`/workspace/apocrypha-src` and `/workspace/pokemon-apocrypha`.
+## Latest: Route33 exposed rock/depth review; trees intentionally removed
+
+Engine `codex/route33-hgss` at `74e91ff1ea5fa45637ec0d798f0226ced284fcb1`, draft PR10.
+Read `gba/art/route33-hgss/README.md` and the current tree-free reference comparison.
+The owner rejected6e4d438b and explicitly requested removal of trees while fixing
+rock depth/levels with the completed other-thread catalog. All88 large trees and
+both Apricorns plus border repetitions are absent. Collision remains reserved;
+this is a tree-free review build, not a claim that open lawn is traversable.
+New source: ddafe9de common R02 COMPLETE tiles, superseding separate rim pieces.
+156 whole master placements; preserve24px mountain profiles via8px local bevels
+fitted to shared stone ramp plus16px unmodified wall bodies. Northern three fronts
+and southeast two-level formation exposed; no height flattening or scaling.
+Actual Porymap equality, exact nine-file native reproduction,27 headless observations
+and copied6e4d ordinary-save compatibility pass. No native collision, elevation,
+attributes or warp changes. Four foliage-rim pixels removed from boulder silhouettes.
+Native source and source/terrain-depth layers are current; old shared/marked repair
+images/tools are rejected history. Owner visual acceptance and CI remain pending.
+
+## Latest: Route 29 rebuilt from HGSS slices as a Porymap tileset (proposal)
 
 First map done the shared-source way: the HGSS Route 29 vocabulary (tall grass,
 ledges, gate, Apricorn tree, flowers, light lawn, sign) sliced at 16 px into one
@@ -1265,3 +1645,256 @@ Do not apply again in this already-patched checkout. Use `git apply --reverse
 dirty `disasm/pokeheartgold`, `tools/omni/`, `tools/omni-editor` and other existing
 work. The staged submodule/gitmodules additions predate this handoff. Avoid
 committing ROMs, saves, binaries or ignored toolchain/log directories.
+
+
+## Azalea exterior — 2026-10-18
+
+Owner moved this thread to Azalea; leave Route33 refinement to the other thread.
+New exterior engine source: `codex/azalea-town` at `a322750485`, based on
+`eb15d89234`; source/evidence entry: [Azalea](../gba/art/azalea-town/README.md).
+Hub evidence branches from main, without altering Route33 evidence. Map ID50
+appended; no prior IDs or unrelated art changed. HGSS overview registered at
++64,+16; shared Center/Mart/gate/trees/props, native terrain, missing local
+Azalea architecture. Porymap/native2112-cell equality, full tree footprints,
+headless movement/ledges/barriers/closed approaches and ordinary save/reload/
+Continue verified; a copied prior Route33 save remains compatible. Source is
+authoritative: never replay first-authoring tools over the committed map.
+Interiors, Slowpoke Well descent, Ilex/Route33 connections and campaign actors
+remain pending; visual approval stays with the owner.
+
+### Azalea individual house cleanup, 2026-10-18
+
+Engine `codex/azalea-town` commit `76a8e5f16b` refines Kurt’s house and the southeast house separately. Evidence and full commit are in `gba/art/azalea-town/README.md`; per-house before/after images are under its evidence directory. The guarded `tools/gba/maps/azalea_town/house_cleanup.py` is a narrow direct native patch against the preserved a322750485 baseline, not a layout generator. Two redundant house outline shades were consolidated to restore violet window glass without spending another palette. Southeast vents, chimney and stray cutout edges are corrected. Porymap/native RGB match, unchanged collision/elevation, zero changed pixels outside the two house regions, and headless walking/save/cold-reload/Continue pass. Route33 and shared building/tree art are untouched. Exterior only; interiors and adjacent-map integration remain pending.
+
+Kurt-only eave follow-up: `8beab42d99def1e39eb37ba076e837d1be13da31` on codex/azalea-town. Attached log fragments removed and side smoothed; separate logs and owner-approved regular house untouched. See azalea-town/evidence/kurt-edge-before-after.png and guarded kurt_edge_cleanup.py. Native/Porymap and headless save/reload pass.
+
+Kurt structure follow-up: engine `0c0d2cff899438dcf0663762c2b2675e8d6cea5c` restores clipped upper roof and full left column/stone footing. Current comparison: `gba/art/azalea-town/evidence/kurt-structure-original-current.png`. Narrow guarded native patch `kurt_structure_cleanup.py`; no collision or visible outside-house changes. Porymap/native and headless save/reload pass. Regular house remains approved and untouched.
+
+Kurt roof correction supersedes rejected structure patch: `e365b1821260897eea1463485fdadea741658510`. User rejected the additive yellow extension over the old outline. `kurt_roof_rebuild.py` replaces the whole upper section using clean HGSS same-plane thatch donors, excluding canopy colors; retains central ridge and a single outside border. Current comparison `gba/art/azalea-town/evidence/kurt-roof-original-current.png`; owner visual acceptance pending. No visible changes outside the upper roof; Porymap/native and headless save/reload pass.
+
+Kurt texture/contrast pass: engine `d822306675e15abe67c85235d9faf8d6e676d449`. Same roof silhouette, isolated thatch speckle cleanup, original crossed-log gray facets restored with existing native charcoal palette and separated native layers. Source/previous/current close-up `gba/art/azalea-town/evidence/kurt-texture-detail.png`; guarded patch `kurt_roof_texture.py`, baseline e365b18212. No changed palette, collision or visible pixels outside the roof. Porymap/native plus headless save/reload pass. Owner visual approval pending.
+
+Kurt property growth proposal: `38200410b559a842e4b4c7ef17e5dc8e77164f9a` on codex/azalea-town. User refined the initial lower-thatched-wing idea into a kiln/chimney and tight end-facing logs. Current assets: kurt-kiln, kurt-firewood; original house exact. Two whole trees removed and side-yard path connected. Current review `gba/art/azalea-town/evidence/kurt-property-current.png`; before/after and runtime frames alongside. 995 glyphs, 412 metatiles, 13 unchanged palettes; 40 native files reproduce from d822306675. Porymap/native, side-yard/wall/pile/forest collision, save/cold reload/Continue and copied previous save pass. Exterior design only, owner visual review pending. No Route33 changes. Prior thatched-wing proposal and all baseline source are preserved in source/kurt-extension/.
+
+Slowpoke Well/gate repair: engine `d41fc5718c2205cc284792d7c2a5849549ecd73e`, codex/azalea-town. Complete shared R02 structures now use matched 24px outer / tapered lower /16px inner courses, corrected side/corner orientation, complete gray stairs and a lower down-only return. Five full trees behind the gate plus a short lower rail and correct front-wall collision seal both bypasses; approach remains open. Current comparisons in azalea-town/evidence/well-repair-comparison.png and gate-repair-comparison.png. Porymap/native, both stair axes/directions, wall/ledge/barrier checks, saves and copied older save pass;40 native files reproduce. Kurt unchanged. Source/input snapshots and guarded well_gate_art/install.py retained. IMPORTANT: static Azalea now uses all1024 tile slots; both callbacks NULL and events/warps empty. Repack <=1008 before adding animated doors (field_door reserves last16). Interiors remain pending; owner visual acceptance pending.
+
+
+Current Azalea correction supersedes the rejected d41 well art and its tile-budget note: engine `9de3b41845`, codex/azalea-town. Whole shared16px rock modules replace stretched24px/tapered12/8px faces. Authored relative contour plan and measurements: azalea-town/source/well-elevation-rebuild/elevation-plan.json; visual review: evidence/well-elevation-plan.png and well-elevation-comparison.png. Levels are overview-inferred, not decoded DS data; northern slope is quantized, existing stair placeholders retained. Lossless private-bank packing now987/1008 static glyphs,21 spare plus full16-door reserve. NULL tileset callbacks do not protect field_door’s reserve. No visible changes outside well; gate/Kurt exact. Porymap/native, headless movement/barriers/save/Continue and copied d41 save pass. All42 tracked native source files reproduce. Rejected drafts retained. Owner visual acceptance pending; interiors/connections unwired.
+
+
+October25, fresh well scene supersedes ALL previous well geometry/positive-level plans: engine **4d8fbbfa033a4703a3df5df4d6751c07fed10f4b**, codex/azalea-town. Authority is now decoded HGSS mesh/materials/permissions, header74 area4, matrix[12,14], native=HGSS+(-1,+7). Town Y1, court Y-2 => relative-3. Original spiral access restored; invented southern stairs removed. Existing Blackthorn/Mahogany directional native rock modules in Johto palette, T01 forest, shared ground/props; original tiny stone decoded. Current review: azalea-town/evidence/well-scene-comparison.png, well-scene-grid.png, well-scene-heights.png, well-scene-corners.png; source/well-scene/ledger.json. All102 wall cells,332 collision cells (three closed well entrance exceptions), native/Porymap/shared assets, roots/canopies, headless spiral both directions/gates/saves/Continue and copied9de save pass. Native art,42 tracked native files and raw HGSS-derived height/material arrays reproduce.992 static tiles,16 spare +16-door reserve,445 metatiles,13 unchanged palettes. Other buildings/Kurt/gate exact; only five engine source files change. Rejected annotation images/layouts remain historical. Interiors/connections unwired; owner visual approval pending.
+## 2026-10-15 — Union Cave first floor
+
+Owner moved from Route32 to Union Cave. First-floor reconstruction replaces the small entrance proof room, preserving map/layout IDs and the Route32 exterior. Engine `codex/union-cave-1f`, commit `6abf7e84e27828356c1bb390b048611c1997d4e4`, depends on Route32 PR #8. Evidence/tooling: `codex/union-cave-evidence`; read [the cave review](../gba/art/union-cave-1f/README.md). Hub main has the required all-model map workflow; this task applies it.
+
+Actual HGSS overview registered at 1:1 to 34x60 cells, separate floor/rock/water/void/foreground and foot collision. Original characters/items removed with context-specific wall/shore repairs. Private five-palette tilesets use 1008 static glyphs and 924 metatiles; no shared art/Route32 edits. Complete connected stalagmites retain dark centers; only base rows block, heads draw above the player. Region-map section appended for Union Cave/Johto; existing named location IDs preserved, generated NONE/COUNT terminal sentinels advance.
+
+Local build, actual Porymap pixel equality, Porytiles representative material round-trip, 218 native runtime observations, Route32 entry through both cells and return, full main passage, blocked rock/water/roots, foreground overlap and fresh save/cold reload/title Continue pass. A copy of the preceding Route32 proof save also reloads/continues. Original saves untouched, no ROM/save/tool binaries committed, no desktop game. Material audit exposes 25 RGB-majority disagreements in mixed shore, shadow, prop, staircase and exit cells; do not claim 2040 exact visual matches. Source is visually traced, not DS collision. Prior room and original reference preserved. Source generators are provenance, protected by owned-file guard; do not replay over owner edits.
+
+Review remains with owner. B1F/B2F, Route33 exterior wiring, encounters/campaign actors, dynamic cave water and campaign Surf/field-move qualifications remain pending. Old proof saves inside the replaced 14x12 cave room are not automatically migrated to the new geometry.
+
+Union Cave PR #9: exact landing on `(28,19)` and walking onto `(28,18)` are tested through both Route32 doorway cells; interior exit uses the native south-arrow behavior, not an animated house door. Latest native gameplay evidence includes this correction.
+
+## 2026-10-15 — Union Cave detail refinement and both basements
+
+Owner liked the first pass and requested precise entrances, accurate rock shapes,
+wall/ground/water transitions, then both other floors. Engine work is pushed on
+`codex/union-cave-1f` at `de6922a964721aceb11147bcac6acadc477d4538`, draft PR #9;
+evidence remains `codex/union-cave-evidence`, draft PR #13. Read the current
+[shared cave review](../gba/art/union-cave-1f/README.md), with links to B1F/B2F.
+This section supersedes the previous first-floor-only limitations above.
+
+Complete foreground rock silhouettes now retain their dark cores instead of
+being turned into floor or approximate glyphs. Beige boulders, lighted entrances,
+shore/outside boundaries and clean native Emerald ladder art are protected in
+packing. Six private palettes per floor; shared Cherrygrove and Route32 unchanged.
+All native backgrounds remain opaque; layered Porytiles round-trips pass on each
+floor. Background interior texture reuse remains explicit, not pixel-exact art.
+
+Actual original HGSS event records are preserved. The beige formations previously
+mistaken for stairs are boulders. The working native pairs are 1F north `(5,5)` ↔
+B1F main `(31,35)`, 1F water-separated south `(7,57)` ↔ B1F lower west `(4,48)`,
+and B1F lower east `(29,46)` ↔ B2F northwest `(4,5)`. Image scenes are projected and
+cropped: DS world X/Z cannot be pasted into the 16px screenshot grid. Registration
+uses original warp anchors and actor/item/branch-end landmarks; accepted first-floor
+proportions remain. B1F is 36×52; B2F 40×47, with eight bottom padding pixels.
+Existing map/layout/named-section IDs remain; B1F/B2F append as group80 maps47/48.
+
+Native water was corrected to collision0/elevation1 with MB_POND_WATER; ordinary
+land is elevation3. Earlier walking-only proof did not qualify Surf. Two B2F low
+shore lips are walkable banks, preserving actual landing access. 5,792 cells audit
+against the reviewed model with no physics/layer errors; actual Porymap exports
+match all three floors pixel-for-pixel. 398 native observations across nine phases
+cover original walking barriers, all stairs both ways, controlled existing-engine
+Surf movement/disembark, and separate normal 128KiB saves/cold reload/title Continue
+on every floor. Copies of preceding cave and Route32 proof saves also load and
+Continue. Original saves untouched, no desktop game and no ROM/save/tool binaries
+committed. Visual acceptance remains with owner.
+
+Preserve `source/previous-6abf7e84/` and `evidence/previous-6abf7e84/`; current
+commands are `trace.py`, `trace_basements.py`, `refine.py`, `register_floors.py`,
+`runtime_all.py`, `review_all.py`, `publish_all.py`. Old first-pass packer is guarded
+against reverting expanded cave work. Fingerprints protect current owned source;
+exact preserved baseline can be used only for authorized isolated reproduction.
+Do not replay provenance over owner edits.
+
+Still pending: Route33 exterior; upper Alph transit rooms named by DS warps but
+not pictured in these references (two B1F markers intentionally unwired); Strength
+pushing (barrier retained); water animation; campaign actors/items/Lapras/encounters
+and Surf badge/party activation. Proof Surf setup initializes existing engine state
+on water; it does not grant campaign progression or claim field unlock coverage.
+
+## Union Cave correction — 2026-10-15, southern rim / stone steps
+
+Engine `ab04d9792ea5c36233a3ef2ff0c410b46b6658b6` on `codex/union-cave-1f`, pushed; draft PR9 remains
+against apocrypha with Route32 PR8 as its dependency. Hub evidence stays on
+`codex/union-cave-evidence` / draft PR13; never push map work directly to main.
+See `gba/art/union-cave-1f/README.md` for current renders and exact commands.
+
+Owner rejected a literal north-to-south entrance paste: the local southern rim
+baseline differs by four pixels and the northern west corner turns downward.
+The replacement fits the approved light to the southern baseline and rebuilds
+straight shoulders/full rim, with no copied back wall, hanging pillar or stacked
+border. Northern protected 48x32 threshold artwork stays pixel-identical.
+All eight markers now use actual HGSS Union Cave d_level01 stone-step textures,
+not Emerald wooden ladder art. Original source textures/provenance are retained.
+Rocks/walls receive bounded same-material shading cleanup. Native substitution
+is now constrained by exact material masks and shared wall palette ramps.
+3,448 wall-containing cells have coordinate-labelled reference/native sheets;
+all 23,168 actual background quadrants validate their tile bytes/material masks.
+The 5,792 collision/elevation cells, warp IDs, room layout and shared art stay
+unchanged. Finite interior texture approximation remains explicit.
+
+Local build, Porymap equality, three Porytiles layered round-trips and 405
+native observations pass, including all three stairs both ways, water movement
+and disembark, fitted southern threshold/barrier, and separate 128KiB saves / cold
+reload / Continue on each floor. Three prior proof-save copies reload/Continue;
+originals untouched. Byte-identical repeated packing verified across 117 files.
+No desktop game or ROM/save/tool-binary commits. Visual acceptance remains owner
+review; CI status must be checked separately, not inferred from the local build.
+
+Preserve all `previous-de6922a/` source/evidence snapshots and older 6abf snapshots.
+For isolated reproduction of THIS correction use exact de6922a + polish.py then
+refine.py on each floor; do not run the old trace/register sequence afterwards.
+Guards reject owner edits. Source native layouts remain the editor authority.
+Route33 exterior, unpictured Alph rooms/two unwired markers, Strength pushing,
+animated water and campaign content/Surf unlock remain separate pending work.
+
+## Basement finish review and shared cleanup rule — 2026-10-15
+
+Owner approved the first-floor entrance as the quality benchmark and requested
+the same visual review for B1F/B2F plus a standing AGENTS.md rule and an outdoor
+refinement prompt. Both floors already had the material/palette cleanup; this
+follow-up adds 20 focused original/before/native corner regions, 2,109 wall-cell
+coverage and 18 fresh controlled native camera sites. Ordinary saves also pass
+in the fresh review. Controlled camera placement is not a traversal claim.
+
+The review found remaining trainer pixels in the B1F corner at cells (23,16) /
+(23,17): the old raw donor touched an actor boundary. Final repair cleans 29
+pixels in unique native glyphs 708/712, preserving the entire face/base ramp.
+Current source `988e0287216410698481d313e73d6cf99f650b76` on codex/union-cave-1f; net change
+from ab04d979 is only the private B1F secondary tiles.png. B2F and first-floor
+source, all layout/collision/elevation entries, palette/metatile IDs and warps
+remain unchanged. Build, actual Porymap equality, native material/physics and
+B1F Porytiles checks pass; the full 405-observation stair/Surf/per-floor-save
+tour was rerun. Three prior proof-save copies still reload/Continue.
+
+Use direct native edits as authority. B1F native-edit-lock blocks replay of the
+packer and polish generator. Reproduction: fix_b1f_junction.py on an isolated
+exact ab04d979 baseline; previous-ab04d979 preserves editable source. Reproduced
+output matches all 117 final native files with palette line endings normalized.
+See the updated cave READMEs, finish-review/ findings and exact source/ROM hashes.
+
+The cleanup standard and outdoor prompt are being published as shared hub main
+rules (AGENTS.md, GBA_MAP_RECONSTRUCTION.md and GBA_OUTDOOR_REFINEMENT_PROMPT.md),
+with the feature branch brought up to date afterward. Preserve existing Grok
+rules and owner layouts. Specifically verify donors are actor/item-free across
+their full bounds, not only at the sampled center. Owner acceptance for basement
+visuals remains pending. Previously documented Route33/Alph/Strength/campaign/
+water-animation limits remain. No ROMs, saves or tool binaries committed.
+
+## Owner stair and wall/cap correction — 2026-10-15
+
+Latest source `fc1017fecad147879de460fcb9727ff63862598b`, pushed on codex/union-cave-1f / draft PR9.
+The owner rejected the added floor stair squares and the broad simplified
+wall/cap shading. All eight floor markers are now removed; restore ordinary
+ground there. The ORIGINAL embedded stairwells carry the six wired entries:
+1F(4,5) <-> B1F(32,35), 1F(8,57) <-> B1F(3,48), B1F(30,46) <-> B2F(3,5).
+Warp pair IDs/destinations and map/layout IDs are stable. Exactly six formerly
+blocked cells open for the real stair entries; all other collision/elevation
+stays unchanged. Extra represented B1F stairs stay unwired and blocked.
+
+Original textured native HGSS wall/cap appearance is restored from de6922a;
+keep its detail and 14-shade wall ramp instead of broad flattened bands. Mixed
+wall/ground/water edges share exact wall shades in banks 6-9; bank10 preserves
+local original 24x16 upper-tread/head joins. The accepted southern light/rim and
+B1F actor-removal fix remain. All prior source/evidence is retained under
+previous-988e0287 and older snapshots. Direct native source is authoritative;
+never replay the old packers. New guarded isolated provenance is the sequence
+restore_reference_finish.py + blend_reference_caps.py + patch_embedded_stair_heads.py
+from exact 988e0287 with a read-only de6922a reference. Reproduced output matches
+126 owned source files with palette line endings normalized.
+
+Local build, actual Porymap equality, three Porytiles RGB/alpha checks and 420
+native observations pass: all stairs both ways, surrounding blocked walls,
+unwired stairs, Route32, Surf/disembark, southern threshold and per-floor normal
+128KiB save/cold reload/Continue. Three prior proof-save copies still load and
+Continue. Fresh controlled native framing covers 18 basement positions; this
+is separate from traversal proof. See current cave READMEs and source/ROM hashes.
+No desktop game or ROM/save/tool-binary commits. Latest visuals require owner
+review; CI is separate from local verification. Route33, remaining transit
+destinations, Strength pushing, water animation and campaign/Surf unlock remain
+pending. Shared main AGENTS cleanup rule and outdoor prompt are published after
+this correction so future instances retain original texture treatment, align
+real stair warps and perform local close-up review. Preserve existing Grok rules.
+
+## Route33 detailed first pass — 2026-10-15
+
+Owner accepted current Union Cave for now and requested the next route with all
+AGENTS rules applied before presenting a draft. Route33 is built in a new source
+worktree/branch `codex/route33-hgss`, head `224ee13c392888780bdcaeb7053487f42a9ab731`,
+engine PR10, dependent on UnionCave PR9/Route32 PR8. Preserve all earlier worktrees.
+Actual HGSS overview is the geography authority, origin0/0 at16px, native34×29.
+Private route art retains original cliff contours/cap texture, accepted Cherrygrove
+full trees/ground, coherent grass, native Emerald directional ledges, two boulders,
+apricorn silhouettes, fitted cave threshold and rain. Separate material/physics
+ledgers and original/native/close-up/gameplay sheets are in gba/art/route33-hgss.
+Only UnionCave's unique south threshold behavior and appended warp3 change there;
+all cave artwork, layout/collision and existing warp pairs remain untouched.
+Native map ID49 is appended. Local build,986-cell Porymap/ledger checks, representative
+Porytiles RGB/alpha, headless travel both ways, directional ledges/barriers/grass,
+normal saves/cold reload/Continue and a copied prior cave save pass.52 source files
+reproduce. No ROM/save/binary commits. CI/visual acceptance remain separate.
+Azalea approach stays closed until the town exists. Apricorn harvest, actors,
+encounters/sign dialogue/campaign are not introduced. Flower decoration simplified;
+eastern inaccessible water framing static. Native source is now the editor authority;
+never replay provenance packers over it. Shared main map rules remain in force.
+
+## Route33 rejection, rollback and source-matched correction — 2026-10-16
+
+Owner rejected the broad first correction and explicitly directed a return to the
+prior map with tile-by-tile HGSS visual matching. Reverted39cb3e5d/b1c633b9/87934186
+at515d80c7. Current source214e38cfb94309965e0cc58d09460e58737e00a6 on
+codex/route33-hgss / PR10 preserves224ee13c mountain geometry, cap/wall textures,
+collision/elevation and original tree positions. No custom enlarged cap, repeated
+extended wall or extra trees from the rejected revision remain. Do not revive them.
+
+Owner supplied hub3d593788873f5e3446e2d032764bc1b43c1ffcbc. Read its AGENTS object
+rule and gba/art/johto-common/trees/scenery catalogs. Current route inputs are
+unchanged locked T01/T03/T04 and L11/L12/L13 masters from that commit, with local
+terrain beneath; two land boulders are clean HGSS source cutouts. Full tree checks
+passed in the pinned read-only checkout; local selected-master hashes pass.
+Do not restore superseded tree cutouts. RGBA masters remain unchanged;19combined
+Apricorn shades merge to15in the route native bank. Existing interaction IDs stay.
+
+Only BG edits: gray in the visible original arch -> black, and actual source
+coast/foam pixels in x504:512. reference-scope.json verifies zero native background
+changes outside these bounds and zero collision/elevation changes across986cells.
+Actual Porymap/native equality, Porytiles RGB/alpha,25native observations and fresh
+save/cold reload/Continue pass. Prior224ee13c route-save copy loads/Continues;
+original unchanged.11repair files reproduce from224ee13c with guarded
+match_reference_cells.py, not the initial map generator. Maxglyph987;414metatiles.
+See original/restored/current comparison and specific source/native close-ups.
+No ROM/save/tool binaries committed. Azalea, actors/encounters/dialogue/campaign,
+Apricorn harvest, flower detail and animated inaccessible sea remain as documented.
+This is a corrected proposal, not owner visual acceptance or a CI-green claim.
