@@ -245,6 +245,22 @@ def places(engine):
     out.append(('mart', m01, MART_ORIGIN[0] * 16, MART_ORIGIN[1] + 5))   # 7x6, its door tile (2, 5)
     return out
 
+def street_lamp(engine):
+    """Rustboro's street lamp (Emerald), one cell by two, as Saffron uses it: its paving, the paving's speckles
+    and its cast shadow left behind, so it stands on lawn. HGSS's model 333 is a lamp with no post."""
+    E = Path(engine) / 'data/tilesets'
+    ts = MT.Tileset(E / 'primary/general', E / 'secondary/rustboro')
+    t = np.concatenate([ts.meta(0x212), ts.meta(0x21A)], 0)
+    c = t[..., :3].astype(int)
+    t[(c[..., 0] > c[..., 2] + 8) & (c[..., 1] > c[..., 2] + 8), 3] = 0
+    t[(c == (205, 213, 230)).all(-1), 3] = 0
+    shadow = (c == (131, 131, 139)).all(-1)
+    shadow[:27] = False
+    shadow[27:, :10] = False
+    shadow[30:] = (c[30:] == (131, 131, 139)).all(-1)
+    t[shadow, 3] = 0
+    return t
+
 def compose(engine):
     bottom, fam = ground(engine)
     top = np.zeros((H * 16, W * 16, 4), np.uint8)
@@ -253,7 +269,7 @@ def compose(engine):
     depth = np.full((H * 16, W * 16), -1, np.int32)
     tree = np.array(Image.open(ROOT / 'gba/art/cherrygrove-synthesis/refined/tree.png').convert('RGBA'))
     tree[..., 3] = np.where(tree[..., 3] >= 128, 255, 0)
-    lamp = np.array(Image.open(SRC / 'local-art/buildings/lamp.png').convert('RGBA'))
+    lamp = street_lamp(engine)
     items = []
     roots = {tuple(r) for r in json.loads((SRC / 'trace/trees.json').read_text())['roots']}
     between = {(x + 1, y + 1) for x, y in roots if {(x + 2, y), (x, y + 2), (x + 2, y + 2)} <= roots}   # the staggered rows
@@ -262,7 +278,7 @@ def compose(engine):
     for o in json.loads((SRC / 'trace/objects.json').read_text())['models']:
         if o['model'] == 333:
             x0, z0, x1, z1 = o['footprint']
-            items.append((int(z0), 0, 'lamp', lamp, int(round((x0 + x1) * 8 - lamp.shape[1] / 2)), int(z0) * 16 + 16 - lamp.shape[0]))
+            items.append((int(z0), 1, 'lamp', lamp, int((x0 + x1) / 2) * 16, int(z0) * 16 + 16 - lamp.shape[0]))
     for name, img, X, row in places(engine):
         items.append((row, 1, name, img, X, (row + 1) * 16 - img.shape[0]))
     for row, kind, name, img, X, Y in sorted(items, key=lambda i: (i[0], i[1], i[4])):

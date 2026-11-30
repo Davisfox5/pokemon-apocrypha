@@ -14,7 +14,8 @@ General and Fuchsia tilesets in the engine checkout), read as palette indices so
     hedges    Fuchsia's pen hedge (0x290-0x295, 0x29B, 0x29C) in sek_teien's greens, composed per quadrant
               so the back hedge is one cell deep, as HGSS's is
     fences    FireRed's grey fence (0x336 runs, 0x0F4/0x0F5 columns, corners) in fence_a's greys
-    pen beds  HGSS's soil (f_dodai_a) in a frame of its planks (f_dodai), or its dark bed; a flower to a cell
+    pen beds  HGSS's soil (f_dodai_a) in a frame of its planks (f_dodai), planted in a stagger; the flower
+              gardens are lawn in the hedge's shade, a flower to a cell
 """
 from __future__ import annotations
 import numpy as np
@@ -241,6 +242,8 @@ FLOWER_PENS = ((22, 25, 23, 25), (44, 48, 23, 25))          # the dark beds of o
 def beds(out, fam, P, g, flowers, pick):
     tex = P.tex
     plank, soil = tex['f_dodai'][..., :3], tex['f_dodai_a'][..., :3]
+    lawn = P.ts.meta(0x001)[..., :3]
+    shaded = np.array([LAWN_DARK.get(tuple(c), tuple(c)) for c in lawn.reshape(-1, 3).tolist()], np.uint8).reshape(16, 16, 3)
     for x0, x1, y0, y1 in SOIL_PENS:
         for y in range(y0, y1 + 1):
             for x in range(x0, x1 + 1):
@@ -250,15 +253,16 @@ def beds(out, fam, P, g, flowers, pick):
                 if x == x1: d[:, 12:] = plank[:, 12:]
                 if y == y0: d[:4, :] = plank[:, :4].transpose(1, 0, 2)
                 if y == y1: d[12:, :] = plank[:, 12:].transpose(1, 0, 2)
-                f = flowers[2]
-                a = f[..., 3] > 0
-                d[a] = f[..., :3][a]
+                if (x - x0 + y - y0) % 2 == 0:             # planted in a stagger, so the soil shows between the plants
+                    f = flowers[2]
+                    a = f[..., 3] > 0
+                    d[a] = f[..., :3][a]
                 fam[y * 16:y * 16 + 16, x * 16:x * 16 + 16] = FENCE     # soil, planks and pink petals sit with the signs' browns and the lamps' pinks
-    for x0, x1, y0, y1 in FLOWER_PENS:
+    for x0, x1, y0, y1 in FLOWER_PENS:                     # the flower gardens grow on lawn, in the hedge's shade
         for y in range(y0, y1 + 1):
             for x in range(x0, x1 + 1):
                 d = out[y * 16:y * 16 + 16, x * 16:x * 16 + 16]
-                d[:] = BED
+                d[:] = shaded
                 f = flowers[pick(x, y)]
                 a = f[..., 3] > 0
                 d[a] = f[..., :3][a]

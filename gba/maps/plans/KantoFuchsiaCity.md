@@ -183,7 +183,7 @@ hidden Nugget, the cut tree and Apricorn objects' scripts.
 ## G4 Gate
 
 `evidence/gate/KantoFuchsiaCity.gate.json`: build, glitch, budget, seams, warps, walk, porymap all pass.
-Budget: 777 of 1,024 tiles, 421 metatiles, 13 palettes; 93.2% of pixels keep their exact 5-bit colour
+Budget: 766 of 1,024 tiles, 426 metatiles, 13 palettes; 93.2% of pixels keep their exact 5-bit colour
 (`evidence/pack.json`); the C06 Center is exact. Walk: 123 cells in `adapt_walk`, each kind explained in the
 gate file's notes.
 
@@ -208,7 +208,7 @@ Checked and fixed (cells):
   refuse the player.
 - Porymap 6.3.1 export equals the native render (`evidence/porymap.png`).
 
-Known and left for the owner: the light glows (model 333) read as pink lamps; signs have no text yet; the
+Known and left for the owner: signs have no text yet; the
 cut tree and Apricorn tree are not placed (objects, out of this pass).
 
 ## G6 Owner review log
@@ -226,3 +226,6 @@ cut tree and Apricorn tree are not placed (objects, out of this pass).
 - 2026-11-29, second note: "Road is better." Two fixes: the road keeps its border along every building front
   (it runs in only under the hall's and the gatehouse's steps), and the one-cell road spur at (7, 55) beside the
   Gym is drawn as lawn; the Mart is the shared M01, not HGSS's model.
+- 2026-11-30: two things left, both done. Flower gardens: their ground is lawn in the hedge's shade (was a flat
+  dark slab); the soil beds are planted in a stagger so the soil shows. Lamps: HGSS's model 333 has no post, so
+  the 12 lamps are Rustboro's street lamp (Emerald, as in Saffron), one cell by two, foot cell solid.

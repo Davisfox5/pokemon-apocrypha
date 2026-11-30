@@ -52,7 +52,7 @@ def dist(a, b):
 # Palette banks, each seeded with a job (the bottom layer's families, then the buildings).
 BOTTOM_BANK = {0: 0, 1: 1, 2: 2, 3: 3, 4: 4}             # ground, trees, hedges and ponds, rock, fences and lights and soil beds
 TOP_BANK = dict(pokemon_center=(5, 6), mart=7, hall=8, gym=9, route15_gate=10, house_red=11, house_pink=11, warden_house=12,
-                notice_board=4, city_sign=4, house_sign=4, gym_sign=4)
+                lamp=4, notice_board=4, city_sign=4, house_sign=4, gym_sign=4)
 
 def tile_bank(fam_tile, table, ground=None):
     v, n = np.unique(fam_tile, return_counts=True)
